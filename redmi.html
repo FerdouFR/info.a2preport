@@ -609,6 +609,20 @@ mark{background:#fde68a}
 #page-mnp .mp2-tip{margin-top:10px;font-size:12px;color:#5b6478;text-align:center}
 .a2p-tbl{border-collapse:collapse;width:100%;font-size:13px}.a2p-tbl th,.a2p-tbl td{border:1px solid #cfd4e2;padding:7px 9px;vertical-align:top;text-align:left}.a2p-tbl th{background:#e8ecfb;position:sticky;top:0}.a2p-tbl tr:nth-child(even) td{background:#fafbff}.a2p-tbl td div{margin:1px 0}
 </style>
+<style id="dy-light">
+.dy-report{filter:none!important}
+.dy-report .dy-head strong{color:#0b1b4d}.dy-report .dy-head span{color:#2f5fd0}
+.dy-report h2{color:#06102b!important}
+.dy-report .dy-period{background:none!important;border:0!important;padding:0!important;color:#33415c!important;display:block}
+.dy-report .dy-table th,.dy-report .dy-table td{border:1.5px solid #c5d6f2!important;color:#06102b}
+.dy-report .dy-table thead th,.dy-report .dy-table tbody th{background:#e8f1ff!important;color:#06102b!important}
+.dy-report .dy-table tbody td,.dy-report .dy-table .dy-gt{background:#fff!important}
+.dy-report .dy-table .dy-late{color:#e8590c!important}
+.dy-report .dy-table tr.dy-tot th,.dy-report .dy-table tr.dy-tot td{background:#e8f1ff!important;color:#06102b!important;border-top:1.5px solid #c5d6f2!important}
+.dy-report .dy-table .dy-ok{color:#07903f}.dy-report .dy-table .dy-hi{color:#e8590c}
+.dy-report .dy-status{background:none;color:#07903f;padding:0}
+</style>
+
 </head>
 <body>
 <div class="app">
@@ -693,14 +707,14 @@ mark{background:#fde68a}
 <h3 style="margin:0 0 10px">View Settings (Report Type / CSV Columns / Mapping)</h3>
 <div class="grid">
 <div class="field"><label>Report Type</label><select id="r9ReportType" style="width:100%;padding:9px"><option value="matrix">Client × Response Code (pivot table)</option><option value="summary">Response Code Summary (code, message, solution, count)</option></select></div>
-<div class="field"><label>Show mapping message under code headers (pivot)</label><select id="r9ShowDesc" style="width:100%;padding:9px"><option value="yes" selected>Yes</option><option value="no">No</option></select></div>
+<div class="field"><label>Show mapping message under code headers (pivot)</label><select id="r9ShowDesc" style="width:100%;padding:9px"><option value="yes">Yes</option><option value="no" selected>No</option></select></div>
 </div>
 <h4 style="margin:14px 0 8px">CSV Columns (header names in your CSV)</h4>
 <div class="grid">
 <div class="field"><label>Client column</label><input id="r9ColClient" placeholder="clientId"></div>
 <div class="field"><label>Response code column</label><input id="r9ColCode" placeholder="a2pResponseCode"></div>
 <div class="field"><label>Timestamp column</label><input id="r9ColTime" placeholder="@timestamp"></div>
-<div class="field"><label>High count threshold</label><input id="r9HighLimit" type="number" min="1" placeholder="100"></div>
+<div class="field"><label>High count threshold (client Grand Total, 9xxx + 1xxx)</label><input id="r9HighLimit" type="number" min="1" placeholder="1000"></div>
 </div>
 <h4 style="margin:14px 0 8px">Mapping (one per line: <code>code = message | solution</code>)</h4>
 <textarea id="r9Mapping" rows="14" style="width:100%;font-family:monospace;font-size:12px;padding:8px;box-sizing:border-box"></textarea>
@@ -726,7 +740,7 @@ mark{background:#fde68a}
   <div id="r1Settings" style="display:none;padding:14px;border-bottom:1px solid #ddd">
    <h3 style="margin:0 0 10px">1xxx Settings — MNO &amp; IPTSP</h3>
    <div class="grid"><div class="field"><label>Report Type</label><select id="r1ReportType" style="width:100%;padding:9px"><option value="matrix">Client × Response Code (pivot table)</option><option value="summary">Response Code Summary (code, message, count)</option></select></div><div class="field"><label>Show mapping message under code headers</label><select id="r1ShowDesc" style="width:100%;padding:9px"><option value="yes">Yes</option><option value="no">No</option></select></div></div>
-   <h4 style="margin:14px 0 8px">CSV Columns (header names in your CSV)</h4><div class="grid"><div class="field"><label>Client column</label><input id="r1ColClient" value="clientId"></div><div class="field"><label>Response code column</label><input id="r1ColCode" value="ansResponseCode"></div><div class="field"><label>Timestamp column</label><input id="r1ColTime" value="@timestamp"></div><div class="field"><label>Gateway column (optional)</label><input id="r1ColGateway" value="applicableSmsGateway"></div><div class="field"><label>🔥 High count threshold</label><input id="r1HighLimit" type="number" min="1" value="1000" placeholder="1000"></div></div>
+   <h4 style="margin:14px 0 8px">CSV Columns (header names in your CSV)</h4><div class="grid"><div class="field"><label>Client column</label><input id="r1ColClient" value="clientId"></div><div class="field"><label>Response code column</label><input id="r1ColCode" value="ansResponseCode"></div><div class="field"><label>Timestamp column</label><input id="r1ColTime" value="@timestamp"></div><div class="field"><label>Gateway column (optional)</label><input id="r1ColGateway" value="applicableSmsGateway"></div><div class="field"><label>🔥 High count threshold (client Grand Total, 9xxx + 1xxx)</label><input id="r1HighLimit" type="number" min="1" value="1000" placeholder="1000"></div></div>
    <h4 style="margin:14px 0 8px">1xxx Error Mapping (copied from DLR Report)</h4><p class="small-note">Format: <b>code=description</b> (one per line). This mapping is copied from DLR Report. You can edit it separately here.</p><textarea id="r1Mapping" rows="10" style="width:100%;font-family:monospace;font-size:12px;padding:8px;box-sizing:border-box"></textarea>
    <div class="actions" style="margin-top:10px"><button class="btn" onclick="r1SaveCfg()">Save Settings</button><button class="btn secondary" onclick="r1ResetMap()">Reset Mapping from DLR</button></div><div id="r1CfgStatus" class="small-note"></div>
   </div>
@@ -2187,41 +2201,15 @@ function showImageFallback(canvas,type,why){
         }catch(e){m.style.color="#dc2626";m.textContent="Browser still blocks it. Please right-click the image and choose Copy image.";}
     };
 }
-async function copyImage(type){
+function copyImage(type){
     const msg=$("message");
-    try{
-        if(!reportData[type])throw new Error("Please generate the "+type.toUpperCase()+" report first.");
-        updateReportInformation();
-        msg.textContent="Copying "+type.toUpperCase()+" image ...";
-        let canvas=null;
-        const blobPromise=createReportCanvas(type).then(c=>{canvas=c;return canvasToBlob(c);}).then(bl=>{
-            if(!bl||bl.size<3000)throw new Error("Image was created empty. Please click Generate again, then Copy.");
-            return bl;
-        });
-        let done=false,why="";
-        /* Real image copy = Clipboard API only. (The old execCommand trick copies HTML, not an image, so paste showed nothing - removed.) */
-        if(!window.isSecureContext){
-            why="This page is opened over plain http. Browsers block image copy on http; open it with https:// (e.g. GitHub Pages) or localhost.";
-        }else if(!(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write)){
-            why="This browser does not support image copy. Please update Chrome/Edge.";
-        }else{
-            try{await navigator.clipboard.write([new ClipboardItem({"image/png":blobPromise})]);done=true;}
-            catch(e){
-                if(e&&/empty/i.test(e.message||""))throw e;
-                try{const bl=await blobPromise;await navigator.clipboard.write([new ClipboardItem({"image/png":bl})]);done=true;}
-                catch(e2){why="Browser refused clipboard access ("+((e2&&e2.name)||"error")+"). If this page is inside another page (iframe/embed), open it directly in its own tab.";}
-            }
-        }
-        await blobPromise;
-        if(!done){
-            showImageFallback(canvas,type,why);
-            msg.textContent="Image NOT copied. "+why;
-            return;
-        }
+    if(!reportData[type]){msg.textContent="Error: Please generate the "+type.toUpperCase()+" report first.";return}
+    updateReportInformation();
+    return itblCopyReport("DLR "+type.toUpperCase(),$(type+"Report").parentElement,msg,()=>{
         flow[type].copied=true;setCopyBtn(type);renderFlow();
         msg.textContent=type.toUpperCase()+" report image copied. Now paste (Ctrl+V).";
         logActivity(type.toUpperCase()+" report image copied");
-    }catch(error){msg.textContent="Error: "+error.message;}
+    });
 }
 
 /* ============================================================
@@ -2531,6 +2519,19 @@ showDashboard();
 /* ===== 9xxx report generator + Drive upload ===== */
 const r9State={mno:null,iptsp:null};
 function r9$(id){return document.getElementById(id)}
+/* One High count threshold for 9xxx + 1xxx. localStorage writes are pushed by Central Sync. */
+const HL_KEY="itblHighLimit";
+function hlGet(){const n=Number(localStorage.getItem(HL_KEY));return n>=1?n:1000}
+function hlSet(v){const n=Math.floor(Number(v));if(n>=1&&n!==hlGet())localStorage.setItem(HL_KEY,String(n));hlRefresh()}
+function hlSave(id){const e=document.getElementById(id);if(e&&e.value!==e.dataset.loaded)hlSet(e.value);else hlRefresh()}
+let _hlSeen=null;
+function hlRefresh(){
+ const v=hlGet();
+ ["r9HighLimit","r1HighLimit"].forEach(id=>{const e=document.getElementById(id);if(e&&document.activeElement!==e){e.value=v;e.dataset.loaded=String(v)}});
+ if(v===_hlSeen)return;_hlSeen=v;
+ ["mno","iptsp"].forEach(t=>{try{if(r9State[t])r9Render(t)}catch(e){}try{if(r1State[t])r1Render(t,false)}catch(e){}});
+}
+window.addEventListener("load",hlRefresh);
 function r9ParseCSV(text){
  text=String(text||'').replace(/^\uFEFF/,'');
  const first=(text.split(/\r?\n/,1)[0]||'');let commas=0,semis=0,qt=false;for(let ch of first){if(ch==='"')qt=!qt;else if(!qt&&ch===',')commas++;else if(!qt&&ch===';')semis++;}const delim=semis>commas?';':',';
@@ -2585,11 +2586,11 @@ const R9_DEFAULT_MAP=`9000 = Request successful! | No action needed.
 9019 = Invalid transaction type! | Ask client to send a valid transaction type.
 9020 = Invalid message type! | Ask client to send a valid message type.
 9099 = Server failure! | Check application server logs and escalate to the dev team.`;
-const R9_DEFAULTS={type:'matrix',showDesc:'yes',highLimit:100,cClient:'clientId',cCode:'a2pResponseCode',cTime:'@timestamp',mapping:R9_DEFAULT_MAP};
-function r9GetCfg(){let s={};try{s=JSON.parse(localStorage.getItem('r9Cfg')||'{}')}catch(e){}const c=Object.assign({},R9_DEFAULTS,s);['cClient','cCode','cTime'].forEach(k=>{if(!String(c[k]||'').trim())c[k]=R9_DEFAULTS[k]});return c}
+const R9_DEFAULTS={type:'matrix',showDesc:'no',highLimit:100,cClient:'clientId',cCode:'a2pResponseCode',cTime:'@timestamp',mapping:R9_DEFAULT_MAP};
+function r9GetCfg(){let s={};try{s=JSON.parse(localStorage.getItem('r9Cfg')||'{}')}catch(e){}if(!s.descV2)delete s.showDesc;const c=Object.assign({},R9_DEFAULTS,s);c.highLimit=hlGet();['cClient','cCode','cTime'].forEach(k=>{if(!String(c[k]||'').trim())c[k]=R9_DEFAULTS[k]});return c}
 function r9ParseMap(t){const o={};String(t||'').split(/\r?\n/).forEach(l=>{const m=l.match(/^\s*(\d{3,5})\s*[=:\-]\s*(.+?)\s*$/);if(m){const p=m[2].split('|');o[m[1]]={msg:p[0].trim(),fix:p.slice(1).join('|').trim()}}});return o}
-function r9LoadCfgUI(){const c=r9GetCfg();r9$('r9ReportType').value=c.type;r9$('r9ShowDesc').value=c.showDesc;r9$('r9ColClient').value=c.cClient;r9$('r9ColCode').value=c.cCode;r9$('r9ColTime').value=c.cTime;r9$('r9Mapping').value=c.mapping;if(r9$('r9HighLimit'))r9$('r9HighLimit').value=c.highLimit}
-function r9SaveCfg(){const c={type:r9$('r9ReportType').value,showDesc:r9$('r9ShowDesc').value,cClient:r9$('r9ColClient').value.trim(),cCode:r9$('r9ColCode').value.trim(),cTime:r9$('r9ColTime').value.trim(),mapping:r9$('r9Mapping').value,highLimit:Math.max(1,Number(r9$('r9HighLimit').value)||100)};try{localStorage.setItem('r9Cfg',JSON.stringify(c))}catch(e){}
+function r9LoadCfgUI(){const c=r9GetCfg();r9$('r9ReportType').value=c.type;r9$('r9ShowDesc').value=c.showDesc;r9$('r9ColClient').value=c.cClient;r9$('r9ColCode').value=c.cCode;r9$('r9ColTime').value=c.cTime;r9$('r9Mapping').value=c.mapping;hlRefresh()}
+function r9SaveCfg(){hlSave('r9HighLimit');const c={descV2:1,type:r9$('r9ReportType').value,showDesc:r9$('r9ShowDesc').value,cClient:r9$('r9ColClient').value.trim(),cCode:r9$('r9ColCode').value.trim(),cTime:r9$('r9ColTime').value.trim(),mapping:r9$('r9Mapping').value,highLimit:Math.max(1,Number(r9$('r9HighLimit').value)||100)};try{localStorage.setItem('r9Cfg',JSON.stringify(c))}catch(e){}
  r9$('r9CfgStatus').textContent='Settings saved ✓ '+new Date().toLocaleTimeString()+(r9State.mno||r9State.iptsp?' — re-upload the CSV if you changed column names.':'');
  ['mno','iptsp'].forEach(t=>{if(r9State[t]){r9AutoStatus(t);r9Render(t)}})}
 function r9ResetMap(){r9$('r9Mapping').value=R9_DEFAULT_MAP;r9SaveCfg()}
@@ -2639,7 +2640,7 @@ function r9Render(type){
  const period=d.times.length?r9FormatDate(d.times[0])+' - '+r9FormatDate(d.times[d.times.length-1]):'Time range unavailable';
  const statusVal=r9Esc(r9$(type==='mno'?'r9MnoReportStatus':'r9IptspReportStatus').value||'Normal');
  const head='<div class="report r1-report" style="width:100%;overflow:auto;background:#fff"><div class="report-header" style="margin-bottom:8px;justify-content:flex-start"><div class="r9-report-brand"><img class="r9-report-logo" src="'+LOGO_SRC+'" alt="Infozillion Teletech BD logo"><div class="r9-report-brand-text"><strong>INFOZILLION TELETECH BD LTD.</strong><span>SERVICE ASSURANCE DEPARTMENT</span></div></div></div><h2>9xxx Error Report — '+type.toUpperCase()+'</h2><div class="period">'+period+'</div>';
- const hn=d.noted?r9HighNote(type):'';const foot='<div class="report-meta">Report Prepared By: '+r9Esc(r9GetReporter())+'<br>Status: '+statusVal+(hn?'<br>Note: '+r9Esc(hn):'')+'</div></div>';
+ const hn=d.noted?r9HighNote(type):'';const foot='<div class="report-meta">Report Prepared By: '+r9Esc(r9GetReporter())+'<br>Status: '+statusVal+(hn?'<br>Note: '+r9Esc(hn).replace(/\n/g,'<br>'):'')+'</div></div>';
  let html;
  if(cfg.type==='summary'){
   html=head+'<table><thead><tr><th>Code</th><th>Message</th><th>Solution</th><th>Count</th><th>%</th></tr></thead><tbody>';
@@ -2842,15 +2843,13 @@ function r9AutoStatus(type){
  d.noted=false; /* note shows only after Generate */
  if(el&&!el.dataset.userEdited)el.value='Normal';
 }
-/* High count note: runs on Generate. Finds the code with the highest count; if it reaches the threshold, returns a note line */
+/* Note: runs on Generate. Only clients whose Grand Total is above the threshold; one line per error code */
 function r9HighNote(type){
- const d=r9State[type];if(!d||!d.order.length)return '';
- const cfg=r9GetCfg(),lim=Number(cfg.highLimit)||100;
- const top=d.order.filter(c=>c!=='null').sort((a,b)=>d.counts[b]-d.counts[a])[0];
- if(!top||d.counts[top]<lim)return '';
-  const m=r9ParseMap(cfg.mapping)[top];
- let bc=null,bn=0;Object.keys(d.map||{}).forEach(cl=>{const n=(d.map[cl]&&d.map[cl][top])||0;if(n>bn){bn=n;bc=cl}});
- return 'High count: code '+top+(m?' – '+m.msg:'')+' = '+d.counts[top]+' total'+(bc!==null?' | Client: '+bc+' = '+bn:'');
+ const d=r9State[type];if(!d)return '';
+ const lim=hlGet(),sum=o=>Object.values(o).reduce((a,n)=>a+n,0),L=[];
+ Object.keys(d.map||{}).map(cl=>({cl,t:sum(d.map[cl])})).filter(x=>x.t>lim).sort((a,b)=>b.t-a.t).forEach(({cl})=>
+  Object.entries(d.map[cl]).filter(([c])=>c!=='9000'&&c!=='null').sort((a,b)=>b[1]-a[1]).forEach(([c,n])=>L.push(cl+' receiving '+c+' errors ('+n.toLocaleString('en-US')+')')));
+ return L.join('\n');
 }
 function r9Btn(sel){return document.querySelector('#page-r9 button[onclick="'+sel+'"]')}
 function r9BtnSel(type,kind){return {gen:"r9Generate('"+type+"')",copy:"r9CopyImage('"+type+"')",csv:"r9DownloadCSV('"+type+"')",up:"r9Upload('"+type+"')"}[kind]}
@@ -2994,10 +2993,10 @@ const r1State={mno:null,iptsp:null};
 let r1Cfg=null;
 function r1$(id){return document.getElementById(id)}
 function r1DefaultCfg(){return {type:"matrix",showDesc:"yes",highLimit:1000,cClient:"clientId",cCode:"ansResponseCode",cTime:"@timestamp",cGateway:"applicableSmsGateway",mapping:Object.entries(dlrMap||DLR_ERROR_DESCRIPTIONS).map(([k,v])=>k+"="+v).join("\n")}}
-function r1GetCfg(){let saved={};try{saved=JSON.parse(localStorage.getItem("r1MnoCfg")||"{}")}catch(e){}const cfg=Object.assign(r1DefaultCfg(),saved);if(cfg.highLimit===100)cfg.highLimit=1000;return cfg}
+function r1GetCfg(){let saved={};try{saved=JSON.parse(localStorage.getItem("r1MnoCfg")||"{}")}catch(e){}const cfg=Object.assign(r1DefaultCfg(),saved);cfg.highLimit=hlGet();return cfg}
 function r1ParseMap(t){const o={};String(t||"").split(/\r?\n/).forEach(line=>{const m=line.match(/^\s*(\d{3,5})\s*[=:\-]\s*(.+?)\s*$/);if(m)o[m[1]]=m[2]});return o}
-function r1LoadCfgUI(){r1Cfg=r1GetCfg();const ids={type:"r1ReportType",showDesc:"r1ShowDesc",cClient:"r1ColClient",cCode:"r1ColCode",cTime:"r1ColTime",cGateway:"r1ColGateway",highLimit:"r1HighLimit",mapping:"r1Mapping"};Object.keys(ids).forEach(k=>{const el=r1$(ids[k]);if(el)el.value=r1Cfg[k]??""})}
-function r1SaveCfg(){r1Cfg={type:r1$("r1ReportType").value,showDesc:r1$("r1ShowDesc").value,cClient:r1$("r1ColClient").value.trim(),cCode:r1$("r1ColCode").value.trim(),cTime:r1$("r1ColTime").value.trim(),cGateway:r1$("r1ColGateway").value.trim(),highLimit:Math.max(1,Number(r1$("r1HighLimit").value)||1000),mapping:r1$("r1Mapping").value};try{localStorage.setItem("r1MnoCfg",JSON.stringify(r1Cfg))}catch(e){}r1$("r1CfgStatus").textContent="Settings saved ✓";["mno","iptsp"].forEach(t=>{if(r1State[t])r1Render(t,false)})}
+function r1LoadCfgUI(){hlRefresh();r1Cfg=r1GetCfg();const ids={type:"r1ReportType",showDesc:"r1ShowDesc",cClient:"r1ColClient",cCode:"r1ColCode",cTime:"r1ColTime",cGateway:"r1ColGateway",mapping:"r1Mapping"};Object.keys(ids).forEach(k=>{const el=r1$(ids[k]);if(el)el.value=r1Cfg[k]??""})}
+function r1SaveCfg(){hlSave('r1HighLimit');r1Cfg={type:r1$("r1ReportType").value,showDesc:r1$("r1ShowDesc").value,cClient:r1$("r1ColClient").value.trim(),cCode:r1$("r1ColCode").value.trim(),cTime:r1$("r1ColTime").value.trim(),cGateway:r1$("r1ColGateway").value.trim(),highLimit:Math.max(1,Number(r1$("r1HighLimit").value)||1000),mapping:r1$("r1Mapping").value};try{localStorage.setItem("r1MnoCfg",JSON.stringify(r1Cfg))}catch(e){}r1$("r1CfgStatus").textContent="Settings saved ✓";["mno","iptsp"].forEach(t=>{if(r1State[t])r1Render(t,false)})}
 function r1ResetMap(){r1$("r1Mapping").value=Object.entries(dlrMap||DLR_ERROR_DESCRIPTIONS).map(([k,v])=>k+"="+v).join("\n");r1SaveCfg();r1$("r1CfgStatus").textContent="Mapping reset from DLR Report ✓"}
 function r1ToggleSettings(){const p=r1$("r1Settings");if(p.style.display==="block"){p.style.display="none";return}askSettingsPassword(()=>{r1LoadCfgUI();p.style.display="block";})}
 function r1ReporterNames(){const settings=getSettings();return {names:settings.reporterNames&&settings.reporterNames.some(Boolean)?settings.reporterNames:["Ferdous","Shuvo","Borhan","Mamun","Imtiaj","Nazmul","Mosahid","Apu","Rahim","", ""],selected:settings.selectedReporter??-1}}
@@ -3033,9 +3032,10 @@ function r1Render(type,generated=true){
       grand+=rt;h+='<td class="n gt">'+rt+'</td></tr>'});
     h+='<tr class="tot"><th>Grand Total</th>'+gws.map(g=>codesOf(g).map(k=>'<td class="n">'+(colSum[g+"|"+k]||0)+'</td>').join("")+'<td class="n">'+(gwSum[g]||0)+'</td>').join("")+'<td class="n">'+grand+'</td></tr></tbody></table></div>';
   }
-  const _clM={};let _clDone=false;const topCl=c=>{if(!_clDone){_clDone=true;d.selected.forEach(x=>{const k=nm(x.client),cc=x.code;(_clM[cc]=_clM[cc]||{})[k]=(_clM[cc][k]||0)+1})}const o=_clM[c];if(!o)return"";let b=null,n=0;for(const k in o)if(o[k]>n){n=o[k];b=k}return b===null?"":" | Client: "+r9Esc(b)+" = "+n.toLocaleString()},
-    highLimit=Math.max(1,Number(cfg.highLimit)||1000),highCodes=d.codes.filter(c=>c!=="null"&&d.counts[c]>highLimit).sort((a,b)=>d.counts[b]-d.counts[a]),
-    highNote=d.noted&&highCodes.length?'<br><span class="high-count-note">⚠ High count: '+highCodes.map(c=>'Code '+r9Esc(c)+' — '+r9Esc(mapping[c]||'Unknown Error Code')+' = '+d.counts[c].toLocaleString()+topCl(c)).join(' <br> ')+'</span>':'';
+  const byCl={};d.selected.forEach(x=>{const o=byCl[nm(x.client)]=byCl[nm(x.client)]||{t:0,codes:{}};o.t++;if(x.code!=="null")o.codes[x.code]=(o.codes[x.code]||0)+1});
+  const lim=hlGet(),noteLines=[];
+  Object.entries(byCl).filter(([,o])=>o.t>lim).sort((a,b)=>b[1].t-a[1].t).forEach(([cl,o])=>Object.entries(o.codes).sort((a,b)=>b[1]-a[1]).forEach(([c,n])=>noteLines.push(r9Esc(cl+"- "+c+" "+(mapping[c]||"Unknown Error Code")+"= "+n.toLocaleString("en-US")))));
+  const highNote=d.noted&&noteLines.length?'<br><span class="high-count-note">Note: '+noteLines.join("<br>")+'</span>':'';
   h+='<div class="x1-foot"><b>Reporter:</b> '+r9Esc(rep==="Not specified"?"":rep)+'<br><b>Status :</b> <span class="x1-status">'+status+'</span>'+highNote+'</div></div>';
   r1$(type==="mno"?"r1MnoPreview":"r1IptspPreview").innerHTML=h;
   if(generated)r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus").textContent="Report generated ✓";
@@ -3047,14 +3047,16 @@ function r1CopyText(type){const d=r1State[type];if(!d)return alert("Upload the "
 /* ===== Shared report-image helpers: tight crop (no blank sides), sane size, focus-safe clipboard ===== */
 function itblReportWidth(el){
   try{const t=el.querySelector("table"),cs=getComputedStyle(el),pad=(parseFloat(cs.paddingLeft)||0)+(parseFloat(cs.paddingRight)||0);
-    return Math.max(760,Math.ceil((t?t.offsetWidth:0)+pad+2))}catch(e){return Math.max(760,el.scrollWidth||760)}
+    return Math.max(el.classList.contains("report")?760:640,Math.ceil((t?t.offsetWidth:0)+pad+2))}catch(e){return Math.max(760,el.scrollWidth||760)}
 }
 async function itblCaptureReport(el,preview){
   const W=itblReportWidth(el),H=Math.max(el.offsetHeight,1)+40,
-    scale=Math.max(1.25,Math.min(3,4000/W,Math.sqrt(16e6/(W*H))));
-  const canvas=await html2canvas(el,{backgroundColor:"#ffffff",scale:scale,useCORS:true,width:W,windowWidth:Math.max(document.documentElement.clientWidth,W),scrollX:0,scrollY:0,
+    scale=Math.max(1.25,Math.min(2,4000/W,Math.sqrt(16e6/(W*H))));
+  const canvas=await html2canvas(el,{backgroundColor:"#ffffff",scale:scale,useCORS:true,width:W,windowWidth:Math.max(document.documentElement.clientWidth,W),scrollX:0,scrollY:0,logging:false,
+    /* clone only this report, not the whole tool */
+    ignoreElements:function(n){return n!==document.head&&!document.head.contains(n)&&!n.contains(el)&&!el.contains(n)},
     onclone:function(doc){
-      const c=doc.querySelector("#"+preview.id+" .report");if(!c)return;
+      const c=doc.querySelector("#"+preview.id+" "+ITBL_REPORT);if(!c)return;
       c.style.cssText+=";display:block;width:"+W+"px;min-width:"+W+"px;max-width:none;margin:0;box-sizing:border-box;overflow:visible;transform:none;zoom:1";
       c.querySelectorAll(".dy-scroll").forEach(function(x){x.style.overflow="visible";x.style.maxWidth="none"});
     }});
@@ -3093,20 +3095,71 @@ function itblImgFallback(canvas,title,why,onOk){
     catch(e){m.style.color="#dc2626";m.textContent="Still blocked. Right-click the image and choose Copy image, or use Download PNG."}
   };
 }
-async function itblCopyReport(label,preview,st,onOk){
-  const el=preview&&preview.querySelector(".report");let canvas=null;
-  if(!el){alert("Generate the "+label+" report first.");return}
+const ITBL_REPORT=".report,.dy-report,.mp-report";
+/* The picture is drawn by the browser itself from the preview's final styles, so it matches the preview.
+   No external library and no cache: every click captures what is on screen now. */
+const SHOT_PROPS=("display position top left right bottom float clear box-sizing width height min-width min-height max-width max-height "+
+"margin-top margin-right margin-bottom margin-left padding-top padding-right padding-bottom padding-left "+
+"border-top-width border-right-width border-bottom-width border-left-width border-top-style border-right-style border-bottom-style border-left-style "+
+"border-top-color border-right-color border-bottom-color border-left-color border-top-left-radius border-top-right-radius border-bottom-left-radius border-bottom-right-radius border-collapse border-spacing "+
+"table-layout caption-side empty-cells vertical-align background-color background-image background-size background-position background-repeat box-shadow opacity filter "+
+"color font-family font-size font-weight font-style font-variant-numeric line-height letter-spacing word-spacing text-align text-transform text-decoration-line text-indent text-shadow white-space word-break overflow-wrap "+
+"flex-direction flex-wrap flex-grow flex-shrink flex-basis justify-content align-items align-self align-content row-gap column-gap order grid-template-columns grid-template-rows grid-column-start grid-column-end "+
+"list-style-type object-fit object-position transform transform-origin z-index visibility").split(" ");
+function itblShot(el){
+  /* widen for the moment of reading, so nothing that scrolls sideways gets cut off */
+  const touched=[el,...el.querySelectorAll("*")].filter(n=>n===el||n.scrollWidth>n.clientWidth+1), old=touched.map(n=>n.getAttribute("style"));
+  const table=el.querySelector("table"),cs=getComputedStyle(el);
+  const W=Math.ceil(Math.max(el.offsetWidth,el.scrollWidth,table?table.scrollWidth+parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+2:0));
+  if(!W)throw Error("Open the report page so the preview is visible, then copy.");
+  let clone,H;
   try{
-    if(!window.html2canvas)throw Error("The image library did not load. Check the internet connection and reload.");
-    if(st)st.textContent="Preparing image…";
-    canvas=brightenCanvas(await itblCaptureReport(el,preview));
-    const blob=await new Promise(function(res,rej){canvas.toBlob(function(b){b?res(b):rej(Error("Could not create image."))},"image/png")});
-    await itblClipWrite(blob);
-    onOk();
-  }catch(e){
-    if(canvas){if(st)st.textContent="Image is ready but the browser blocked auto-copy. Use the Copy Image button in the window that opened.";itblImgFallback(canvas,label,(e&&e.message)||"",onOk)}
-    else{if(st)st.textContent="Image copy failed: "+((e&&e.message)||e);alert("Image copy failed: "+((e&&e.message)||e))}
+    touched.forEach(n=>{n.style.overflow="visible";n.style.maxWidth="none";n.style.maxHeight="none"});
+    el.style.width=W+"px";
+    H=Math.ceil(el.offsetHeight);
+    clone=el.cloneNode(true);
+    const src=[el,...el.querySelectorAll("*")],dst=[clone,...clone.querySelectorAll("*")];
+    src.forEach((n,i)=>{const c=getComputedStyle(n);dst[i].setAttribute("style",SHOT_PROPS.map(p=>p+":"+c.getPropertyValue(p)).join(";"));dst[i].removeAttribute("class");dst[i].removeAttribute("id")});
+  }finally{
+    touched.forEach((n,i)=>old[i]===null?n.removeAttribute("style"):n.setAttribute("style",old[i]));
   }
+  clone.style.margin="0";
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'"><foreignObject width="100%" height="100%">'+new XMLSerializer().serializeToString(clone)+'</foreignObject></svg>';
+  const scale=Math.min(2,16000/W,16000/H,Math.sqrt(32e6/(W*H)));
+  return (async()=>{
+    const img=new Image();
+    img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
+    await img.decode();
+    const canvas=document.createElement("canvas");canvas.width=Math.round(W*scale);canvas.height=Math.round(H*scale);
+    const g=canvas.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,canvas.width,canvas.height);g.drawImage(img,0,0,canvas.width,canvas.height);
+    const blob=await new Promise((res,rej)=>canvas.toBlob(b=>b?res(b):rej(Error("Could not create image.")),"image/png"));
+    return {canvas,blob};
+  })();
+}
+/* Must stay synchronous up to clipboard.write: the browser only allows it directly from the click. */
+function itblCopyReport(label,preview,st,onOk){
+  const el=preview&&preview.querySelector(ITBL_REPORT);
+  if(!el){alert("Generate the "+label+" report first.");return Promise.resolve()}
+  const btn=window.event&&window.event.target&&window.event.target.closest&&window.event.target.closest("button");
+  const done=()=>{onOk();
+    /* second copy of the same report: double tick */
+    el._copies=(el._copies||0)+1;if(btn&&el._copies>1)btn.textContent="✔✔ Copied!"};
+  const fail=e=>{const m="Image copy failed: "+((e&&e.message)||e);if(st)st.textContent=m;alert(m)};
+  let job;
+  try{job=itblShot(el)}catch(e){fail(e);return Promise.resolve()}
+  job.catch(()=>{});
+  if(st)st.textContent="Copying…";
+  let write;
+  try{
+    if(!window.isSecureContext)throw Error("Image clipboard needs HTTPS or localhost in Chrome / Edge.");
+    write=navigator.clipboard.write([new ClipboardItem({"image/png":job.then(r=>r.blob)})]);
+  }catch(e){write=Promise.reject(e)}
+  return write.then(done).catch(async()=>{
+    let r;
+    try{r=await job}catch(x){return fail(x)}
+    try{await itblClipWrite(r.blob);done()}
+    catch(x){if(st)st.textContent="Browser blocked auto-copy. Use the Copy Image button in the window.";itblImgFallback(r.canvas,label,(x&&x.message)||"",done)}
+  });
 }
 async function r1CopyImage(type){
   const preview=r1$(type==="mno"?"r1MnoPreview":"r1IptspPreview"),st=r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus");
@@ -3382,6 +3435,7 @@ async function syncShared(allowReload){
   try{const r=await fetch(ITBL_CENTRAL+(ITBL_CENTRAL.includes("?")?"&":"?")+"action=settings",{redirect:"follow"});j=await r.json()}catch(e){setSyncStatus(null);return false}
   if(!j||!j.success){setSyncStatus(null);return false}
   setSyncStatus(true);try{lsRawSet("itblLastSync",new Date().toISOString())}catch(e){}
+  setTimeout(()=>{try{hlRefresh()}catch(e){}},0);
   let changed=false;_syncApplying=true;
   try{Object.keys(j.items||{}).forEach(sk=>{
     let k=sk;if(sk.indexOf("@")>0){const p=sk.split("@");if(p[1]!==FAQ_VER)return;k=p[0]}
@@ -3569,8 +3623,8 @@ function driveCopyScript(){const _c=document.getElementById("driveScriptCard");i
 
 /* ---------------- DELAY REPORT ---------------- */
 const dy$=id=>document.getElementById(id), dyState={mno:null,iptsp:null}, dyColors={GrameenPhone:"#1d6fb8",Robi:"#d1342f",Banglalink:"#e8650a",Teletalk:"#1f9d55"};
-function dyDefCfg(){return {type:"matrix",cTime:"@timestamp",cReq:"ansRequestTime",cRes:"ansResponseTime",cGw:"applicableSmsGateway",threshold:1,highPct:10,order:"GrameenPhone,Robi,Banglalink,Teletalk",alias:""}}
-function dyCfg(){let s={};try{s=JSON.parse(localStorage.getItem("dyCfg")||"{}")}catch(e){}return Object.assign(dyDefCfg(),s)}
+function dyDefCfg(){return {type:"matrix",cTime:"@timestamp",cReq:"ansRequestTime",cRes:"ansResponseTime",cGw:"applicableSmsGateway",threshold:1,highPct:10,order:"GrameenPhone,Robi,Banglalink,Teletalk,ADN,AGNI,AmberIT,BDCOM,Bracnet,Brilliant,FusionNet,ICC,Icon,Link3,Metronet,Mirnet,Premium,RaceOnline,RanksITT,RedData,RoyalGreen",alias:"GrameenPhone=GrameenPhone\nRobi=Robi\nBanglalink=Banglalink\nTeletalk=Teletalk\nADN=ADN\nAGNI=AGNI\nAmberIT=AmberIT\nBDCOM=BDCOM\nBracnet=Bracnet\nBrilliant=Brilliant\nFusionNet=FusionNet\nICC=ICC\nIcon=Icon\nLink3=Link3\nMetronet=Metronet\nMirnet=Mirnet\nPremium=Premium\nRaceOnline=RaceOnline\nRanksITT=RanksITT\nRedData=RedData\nRoyalGreen=RoyalGreen"}}
+function dyCfg(){let s={};try{s=JSON.parse(localStorage.getItem("dyCfg")||"{}")}catch(e){}const d=dyDefCfg(),c=Object.assign({},d,s);if(!String(c.alias||"").trim())c.alias=d.alias;if(!c.order||c.order==="GrameenPhone,Robi,Banglalink,Teletalk")c.order=d.order;return c}
 function dyLoadCfgUI(){const c=dyCfg(),m={type:"dyType",cTime:"dyColTime",cReq:"dyColReq",cRes:"dyColRes",cGw:"dyColGw",threshold:"dyThreshold",highPct:"dyHighPct",order:"dyOrder",alias:"dyAlias"};Object.keys(m).forEach(k=>{const e=dy$(m[k]);if(e)e.value=c[k]})}
 function dySaveCfg(){const g=id=>dy$(id).value,c={type:g("dyType"),cTime:g("dyColTime").trim(),cReq:g("dyColReq").trim(),cRes:g("dyColRes").trim(),cGw:g("dyColGw").trim(),threshold:Math.max(1,Number(g("dyThreshold"))||1),highPct:Math.max(1,Number(g("dyHighPct"))||10),order:g("dyOrder").trim(),alias:g("dyAlias")};try{localStorage.setItem("dyCfg",JSON.stringify(c))}catch(e){}dy$("dyCfgStatus").textContent="Settings saved ✓ — re-upload the CSV (or click Generate) to apply.";["mno","iptsp"].forEach(t=>{if(dyState[t])dyRender(t,false)})}
 function dyResetCfg(){try{localStorage.removeItem("dyCfg")}catch(e){}dyLoadCfgUI();dy$("dyCfgStatus").textContent="Defaults restored ✓"}
@@ -3580,7 +3634,7 @@ function dyGetReporter(){const cb=dy$("dyReporterGrid")?.querySelector("input[na
 function dyRepSave(){const g=dy$("dyReporterGrid"),names=[...g.querySelectorAll(".reporter-name-input")].map(x=>x.value),cb=g.querySelector("input[name=dyRep]:checked"),s=getSettings();s.reporterNames=names;s.selectedReporter=cb?Number(cb.value):-1;lsSet("opshubDLRSettings_v2",JSON.stringify(s));["mno","iptsp"].forEach(t=>{if(dyState[t])dyRender(t,false)})}
 function dyStatusSave(){try{localStorage.setItem("dyStatuses",JSON.stringify({mno:dy$("dyMnoStatus").value,iptsp:dy$("dyIptspStatus").value}))}catch(e){}["mno","iptsp"].forEach(t=>{if(dyState[t])dyRender(t,false)})}
 function dyInitPage(){dyLoadCfgUI();dyReporterInit();try{const s=JSON.parse(localStorage.getItem("dyStatuses")||"{}");if(s.mno)dy$("dyMnoStatus").value=s.mno;if(s.iptsp)dy$("dyIptspStatus").value=s.iptsp}catch(e){}}
-function dySec(v){const p=String(v??"").trim().split(":").map(Number);if(!p.length||p.some(isNaN))return null;let s=0;p.forEach(x=>s=s*60+x);return {s,wrap:p.length>=3?86400:3600}}
+function dySec(v){const f=String(v??"").trim().match(/^(\d{4})-(\d\d)-(\d\d)[ T](\d\d):(\d\d):(\d\d(?:\.\d+)?)$/);if(f)return {s:Date.UTC(+f[1],f[2]-1,+f[3],+f[4],+f[5])/1000+Number(f[6]),wrap:0};const p=String(v??"").trim().split(":").map(Number);if(!p.length||p.some(isNaN))return null;let s=0;p.forEach(x=>s=s*60+x);return {s,wrap:p.length>=3?86400:3600}}
 function dyLoad(type){
   const file=dy$(type==="mno"?"dyMnoFile":"dyIptspFile").files[0];if(!file)return;
   const st=dy$(type==="mno"?"dyMnoStatusTxt":"dyIptspStatusTxt"),out=dy$(type==="mno"?"dyMnoMsg":"dyIptspMsg");
@@ -3595,7 +3649,7 @@ function dyLoad(type){
       const cnt={},gws={},times=[];let used=0,skip=0,maxD=0;
       rows.forEach(r=>{
         const a=dySec(r[qi]),b=dySec(r[ri]);if(!a||!b){skip++;return}
-        let d=b.s-a.s;if(d<0)d+=a.wrap;const bucket=Math.floor(d+1e-6);
+        let d=b.s-a.s;if(d<0)d+=a.wrap;if(d<0){skip++;return}const bucket=Math.floor(d+1e-6);
         let g=String(r[gi]??"").trim()||"Unknown";g=alias[g.toLowerCase()]||g;
         (cnt[bucket]=cnt[bucket]||{})[g]=(cnt[bucket][g]||0)+1;gws[g]=1;used++;if(d>maxD)maxD=d;
         if(ti>=0){const t=r9Date(r[ti]);if(t)times.push(t)}
@@ -3634,15 +3688,9 @@ function dyRender(type,generated=true){
 function dyResetBtns(type){["Img","Csv"].forEach(k=>{const b=dy$("dy"+(type==="mno"?"Mno":"Iptsp")+k+"Btn");if(b&&b.dataset.o){b.textContent=b.dataset.o;b.classList.remove("done")}})}
 function dyMark(type,k,label){const b=dy$("dy"+(type==="mno"?"Mno":"Iptsp")+k+"Btn");if(!b)return;if(!b.dataset.o)b.dataset.o=b.textContent;b.textContent=label;b.classList.add("done")}
 function dyGenerate(type){if(!dyState[type])return alert("Upload the "+type.toUpperCase()+" CSV first.");dyResetBtns(type);dyRender(type,true);try{dyFlow[type].gen=true;dyFlow[type].copied=false;renderFlow()}catch(e){}try{logActivity("Delay "+type.toUpperCase()+" report generated")}catch(e){}}
-async function dyCopyImage(type){
-  const el=dy$(type==="mno"?"dyMnoPreview":"dyIptspPreview").querySelector(".dy-report"),msg=dy$(type==="mno"?"dyMnoMsg":"dyIptspMsg");if(!el)return alert("Generate the "+type.toUpperCase()+" report first.");
-  try{
-    if(!window.html2canvas||!navigator.clipboard||!window.ClipboardItem||!window.isSecureContext)throw Error("Image clipboard requires HTTPS or localhost and browser permission.");
-    const w=Math.max(Math.ceil(el.getBoundingClientRect().width),el.scrollWidth,el.querySelector("table").scrollWidth+64);
-    const cv=await html2canvas(el,{backgroundColor:"#ffffff",scale:2,useCORS:true,width:w,windowWidth:Math.max(document.documentElement.clientWidth,w),scrollX:0,scrollY:0,onclone:doc=>{const c=doc.querySelector("#"+el.parentElement.id+" .dy-report");if(c){c.style.width=w+"px";c.style.maxWidth="none";c.querySelector(".dy-scroll").style.overflow="visible"}}});
-    const blob=await new Promise((r,j)=>brightenCanvas(cv).toBlob(b=>b?r(b):j(Error("Could not create image.")),"image/png"));
-    await navigator.clipboard.write([new ClipboardItem({"image/png":blob})]);dyMark(type,"Img","✅ Copied!");try{dyFlow[type].copied=true;renderFlow()}catch(e){}msg.textContent="✓ "+type.toUpperCase()+" image copied. Press Ctrl+V now.";
-  }catch(e){msg.textContent="Image copy failed: "+e.message;alert("Image copy failed: "+e.message)}
+function dyCopyImage(type){
+  const preview=dy$(type==="mno"?"dyMnoPreview":"dyIptspPreview"),msg=dy$(type==="mno"?"dyMnoMsg":"dyIptspMsg");
+  return itblCopyReport("Delay "+type.toUpperCase(),preview,msg,()=>{dyMark(type,"Img","✅ Copied!");try{dyFlow[type].copied=true;renderFlow()}catch(e){}msg.textContent="✓ "+type.toUpperCase()+" image copied. Press Ctrl+V now."});
 }
 function dyDownloadCSV(type){
   const d=dyState[type];if(!d)return alert("Upload the "+type.toUpperCase()+" CSV first.");
@@ -3699,7 +3747,7 @@ function mpGenerate(){
 function mpClear(){mp$("mpInput").value="";mp$("mpOut").innerHTML='<div class="file-status">Paste Nagios data and click Generate Report.</div>';mp$("mpMsg").textContent="";mpLast=null}
 function mpDone(id,l){const b=mp$(id);if(!b.dataset.o)b.dataset.o=b.textContent;b.textContent=l;b.classList.add("done")}
 function mpCopyText(){if(!mpLast)return alert("Generate the report first.");copyTextSmart(mpLast).then(ok=>{if(ok)mpDone("mpCopyTxt","✅ Copied!");else alert("Could not copy text.")})}
-async function mpCopyImage(){const el=mp$("mpOut").querySelector(".mp-report");if(!el)return alert("Generate the report first.");try{if(!window.html2canvas||!navigator.clipboard||!window.ClipboardItem||!window.isSecureContext)throw Error("Image clipboard requires HTTPS or localhost.");const cv=await html2canvas(el,{backgroundColor:"#ffffff",scale:2,useCORS:true});const b=await new Promise((r,j)=>brightenCanvas(cv).toBlob(x=>x?r(x):j(Error("Could not create image.")),"image/png"));await navigator.clipboard.write([new ClipboardItem({"image/png":b})]);mpDone("mpCopyImg","✅ Copied!")}catch(e){alert("Image copy failed: "+e.message)}}
+function mpCopyImage(){return itblCopyReport("MNP Status",mp$("mpOut"),null,()=>mpDone("mpCopyImg","✅ Copied!"))}
 function mpDownload(){if(!mpLast)return alert("Generate the report first.");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([mpLast],{type:"text/plain"}));a.download="MNP_Status_Report.txt";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},800)}
 function mpInit(){const t=mp$("mpInput");if(t&&!t.dataset.k){t.dataset.k=1;t.addEventListener("keydown",e=>{if(e.ctrlKey&&e.key==="Enter"){e.preventDefault();mpGenerate()}})}}
 
