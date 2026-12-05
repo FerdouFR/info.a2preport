@@ -4,7 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Report Operation - ITBL Report Regenerator</title>
-<style id="itblPreload">html{visibility:hidden}</style>
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAASR0lEQVR42u1afXBcV3X/nXPve/uh1Uq2Jdkydmgc23HkQD7cJENoWAccCJD2jzCrtjDlIw2k0LqF1iUwHVgthZIJEzLAFIa0A2Qa0hnvHzBpzWdSe0MSk6ROSsCKmwQcO1FsSZYs7fe+vfee/vHeriVFdmLZtLT1mZGeRnPfm/s7n79z7gXOyTk5J+fknJyTc/L/Vej/MjgBCBL9NTJCAFAYHaVse0H2N18B1N4/RnLhXkdHCVlgz/4JAoCtmwcEAFCY89bQkFA+7/7HPEDmflei5wIAiAB0ZHRAMDQUrs7nhU68uWR5Zvv1sX6OJbwuThhHCeX8hGWXVECPEPfCuV76dYA/G5sHAMnleGr60ZTEe1PdMeoyrSDlWKfYIiWMFIn0WMgyBvUIoZeBHgGWQSQtREmCJAFKQpAUSBcRJeNagRBukkG/vhCQXEajNOAd9+F7JhazXjOtmdJibdoRp1mQFqI0E6XFIQ1yvQL0QNBDoLQQeglIiUiciGKAxAQU95hUTCsQ8wmVy8utICJwIrAicAI4ETgnEBFHTCAmkGKhswcYTHm46fdf+cmeNeveWTOSAFwvBGkQJQXiAaQ9JtLM0EwAc2iKNggRQAQigEP0jAC0ATlAKPy3tGN4XsjRiYeIUPRpYkVgxUREaDUNasdrKI+XLZ1Nt5/869/rloNP/6p/1Wv6zPI1EGs62g/xSWQcERAJBEIkIkLU2T7N2XwHINEcYK+4ZxEBIbQyKwYgaDVaqE7XMTteQmmy4prlBmIg1mfF/FkwCrDq6OHLlaK+ibHnjWeZvWUrIbZFIJ5rICKKAEcQaRFIRPTqM7UAggi0IiilICIIagGqU1XMjpdROVZFs9p0zjrp8rRKxT0ETHvPjgImMgQU4VrNt6cVSZMV7ORhVrEEOJkGnDn7BacNmgisGcQEcYJmpYnKVCUEPVVFq9Zqx70kPKW8uA+r8JiOxz+/5eHHv0tnreSJYPL3L3oiSfbSmhVHIkzag7/2IpAXA8SeuRLmglYhaGcdGuUGypNVlMZLqB6vodUwAASs2IFI4kzKV4w6YX885d9+PH/DvddemzdnhQe0k1/pfVs2teqln4lznoDCUHUGlOhGbO2FAHGY5E73+xETmgvaGov6bAPlyQpK4yXUZuowTQMQQSkGGA4C5xHpuGK0FI16Me/O11+XuofyxQYASDarqFCwfMauuCfDAlCzVX9L2mPfCWzHXKzh6mW0jh46LV2LCERC31IeQ/saIoLKVAVjv3gJzzz4HJ558Dm8+NQYypMViBVoX0N5LAKxWsDdWmny+KDr0tu33HDZlkse2fePlC82dmazSiBEEek68xxQLDoCZNK5dxq4BSlNQErDlCZBfgy6fw1gF88HEnkHM0NpBRDQahhUJksojZdRnqygXm7AGdfJ7trXAAROIOKc00Sqy9OqQRgzvv5K/6b018+/uziDh5/E7kxGby0W7TCyGAYJ8jhzBUTlzx3946tWonT8ymankM33YWIFMzUG8uPQ6T5IlBQ75SrK3BBBUG+hOl0LQR8ro1lpwlmZB1qi4u5EhESsItJdWquAcdQlvS+n+pfdNfTdB6bwaOjqKBQcDQwIAEFh2PZnPpJK6w2v++UDHzvDKhCVP79RuyqpacVsYB0T8cnajtb482AvDkqkQHBhuXJhuapMVVE6WkZ5qoKgFkCcRDHP0Io6oCNPERFxTKRSWus6y4yJ66/1LUt/+fzvFY+2YxyFgutYo1Cw2Clq0+dvzbLtH7Gefz+As1MGnXM3MEQoat4WFWaItQiOPIfYeZsQNIHyZAWz4yVUp2to1VsQCUGzDll6OyzkRPIUiFgC6W6tVZOkZGL6Gz296S9d9MPi8wCwO5PRe8KwDLVeKFiI0MY3jAyr/Mc+zrH0Fla9MHA3n1EVaJe/l3I3JPynn/2PONyGuhVHhFMmVibBxHQXpo8JbDOAAJ3sPhf0IjnCEkiltEITUo/FvW8k+rq+eOGuh34FADuzWZUtFBwhR0A+dHcCNrwh9w6vWv8EB8E14ieBrkHnIC9O9CUvnrrv5vKSPaCQBQ8XYGdeGBsCYUPdirwieEUYH/cxedSAlUB5+oSFoxq/SBm0AFS3VqoJmMDne2O9yS9c+uO9v2i7+kihIMNDQ4IQvAOATW/81HVUbe7g2cpbybRg/bhF14D1yPOcNg9N3XdzOYudaskKyEbsL6g337FMAYEVC5A+OXhgfELj2DhBewKRk1s78nULIU4pVi2CdTH9z7HuxBcvfWDvk22L7y8UJCxnWUI+bwFgwzW5N6lS7RNqpvp2coAzNXGJbuHUoIJ1EB9kFX0fAE1k9tNSFUAoFi1AYHHbWuJAQos21yKA0sDkpI9jRwFW8kp8yDoRTimlDAPG5+8kU8nbLv63nz4GADsBtR+Q4cJ84Juu/cwWnqndSlOzWRKCs4E4EYd4SlHXaoIjISJlbLMq6Z7dAKRYhFuSAnJR+Zv+o6vPs41jV9RFIAReLKEoDRw75mPiKIHVqSwOBxEklVLCBKv5B14ydvtlDz62uw08m8sJ5SHZ7CihEAK/4JrPXu5XSjto4viwcqSsbYkjcgRRFEsqpFaDhCDiHKu4gjKPP7vr/WNhV01LU8BIJsMjxaJMmdm3pD3EZ5tiiUgtRMQKmJryMX6EwCwnBU4ikmBWpBTg8/2JLv+2zXsef6D9GeQAyovL5ocZKNhCAdiw7baL1PTMDpqefK92SlsbwBAsESkSp+AnQN2rAXA0lyMBK4iWHwFAJjOiikWYpYXA1qKjImTSmevB7mXFRABoBUzN+Dj60uLgIx6DBDMrrWAU7Y11+bdd8pN99yGcG1AhC6aCuMyerQogUwDs+mv/9gJvtv4XODJ+k3bcZa2BgbVE4YwHYgEvDnS/BhAG4CJ2JtpJEzYR/35IYOGWxAQFIMrDHXvPlWkJZq5phAHNcxdoDUzP+Dg6tih4JyISZ1ZeCPxxifl3XPHwOwtEeRcCzzIVdrrMxAgBJMUizLptt53nTc98lCemb9bC3c60YCARcITeJxbixUDda0BzwANwzB4buKeDfu9A+M8RAfJLoMLZLKNQsKDgqqSmwWogjiL2JxH447M+jrxIoPm8yImIxJiVrxVaip7iZOz2LQ8+di8RCejfsTPs0Fw2mogXizDrs1/q9w5ObKejEx9RjlY424IROWHx9shELODFQOk1ILQ7z06n7kh7BGV2H7r7A41MJqeLRTJL7AUKkbKDd3jt2IosrzQwM+vjpReoMw8Py7s4n1jFPYUm41lJ6Dv6tr3+7vPzdzdAFNHWnW7rxAgBkEKhYDfe8PU+deTQLfT04T9VjgZD4M4QkZqfbwhwFvB9IL0GBAXI/LAkCAsJwVO7AKA4sLljGb0E/O6Z7dfHMHHw2lZItjqWnyn5GHuBonFfSFs9Yp3wlGop+iXi+s6156/41uA9P67i4SfbPXlEW0lQhFn+nn9K9z/79C188MBHlajVYgMYcaHFaZGyLQ7ieaHlRc11+04hJtZsXDAhqbWPIiQRrr3ktOYBkgMTICtmj6xnkdfVrIRlXgOlso+xw9Tu5q0GqFtrzR6PuaS+Nb1p9eWXPPzE3w/e8+Nq2JODhttZo1Cwaz62M3HRVZ/+8MqnfrbPrwS3s7GrralbgUhkcXrZmY44QGtQz1qQeIuAj9yfPYDppwe+e+MUkOO5sXl6A5E9mXC9sdd3a2LnxGkNlCseXjhMAjijCNSjtNKeGg/iOr/8t1KXX/bIk7dv/PYPSrszGS0QKiALilz9tblvxjdc9Tcf7L7/sSd0pfZVFQTrjalbgTsJ8DlurzTQsxYED8BJR25CzBBNuwBQJjMfsz7d8id7hKb+4KJtlhy0B5Srnhw+RI5FVMrTuglMu7j3teX93lcu+JdHx+e1psWBsIcqwIIZF2751Lv5O/s/rqxcAmNgxFgi0Ms4xfxxMeBCy6O3bflTgCfW1jYaQbo7ZH9b4VBcggLa5a80fU2/c+6NTXaoVD154XmmbmZVZ6kZn/+hqy955+bv7T20aE+OggUTNl3x6Ru5Xt/B1cob4AycMxanAj53yGQMxPOA3rVg+Iu6/VyuodhTRtmf/2rXTc8CICw4NH31HpDJKBSLpjFRenNPDMmjx7WbGfO1p1wNCf5Woqv7S5c+8NAzL+/JcyFtJWD9VZ/6Xa9W/4SqVK6GtXAucOH8dBHgbdAigDEg5wBi2HQKFO8Hn9rynR6aWAMKPwCALVs+pPftu6u1NAUMFMMZmgre6jV9dWSMmsrje3tWdt2+6V/3HujwdcBRcasDtqLN1y+8+nPXcrX0SVWqXgfn5gBnPhloMgZwDqIUXDoNMzCA1sqVMP198CfL6Bo9BNHqlMewRFBOAti4/yMA2Ldum8O+u07/eLxz9HXT1d316dJoaVI/2uD43/32T376RKcnHypIHjlk86NUQCHs0H4nn6FKbQe3WjeQFTgXOCGSDnNbCNraELTnwbZBr1oF19sLF4tFirEQTUg+dwTxg+MQT59s3O6INDvlDh0fig8dueuWWtQAyZKToAkkUa+l3nXxwyda0ywg1G5NkbcFABuu+eyVuly+ladnbgxb02bYoREpmgvaudDSIhDfh+nrC608MADb0wPx/Y5iKAg6CiMjqK1bBa4F8MePL6oEETilPLLK7Dly1y21uezvtBXQPu8fvGfvBIAJiconISdZjBIQufqbPvM6rtR20NSxdythbW0QAmdSHdrqHKjVAojgYjGY/n6YVatg+vth02mI1uGaBaAXHiCSCKqb1oAbAXSpFoWDzGV/JCTklLcLAAbmsL8le4AAhFyOKA9kMmAU86YAYP2bPzekp2d20NTx92hHvrUtGCJLzIoABWtD9yaCSyTQGhyEWbkSpr8fLpWCKPWqQM93cEC0QnXoPHQ/+UtwYCCqczVDiJSyEsy6RM8jAFAY2i9n4YqMUBbD3I7xjdd94XyaOvaXqhHcpIST1jUhRJYgCtadAN3VBbNiRQi8rw+STEKYOzHfsRyd7nYE4ml4x0pIPXWw876IWKXjqqXs/Qce3H4dkOP2rHCJHiAUDhDCnnzdttvO86dm/4yPHPmgctxrnQkbFesUO6dEKbhUCqavL3TvFSvgEokwfq0Ny9rcJEhLHE4TgVoGrb406htWI3ngRYinACEhUoC2u8IKDm73/6erAMpmd3KhQLZYhDnvbV8cTExPbufxiT/RTi1zrQDWGksiDK216+nplCu7fHmYuYHQtVutMwd8MiUYg8baPnAtQPzwBOBpZaTZsomu3Qu7v1cbApTNZrlQCF39te/7Zm/i6YMf5kZtuzIyKM0anLMWvs+2p4fMypUh6J4eSLtctd17Ka79qlPS/DtCQiSpnz/v4sdqFCT4wIGH/vziV7qutZCBUSaT04cOFd3o6Kis+9DOngG1cXvs8Ng3vGrjXWjUui3DmL4VFFywnhsXb6bmpk1oDQ7CJZOgdsmaC/zk4GX+BSeS9vUmELnoFMhFXDf6oRMvUPTx8NyciBVBazJ9vRyvK0ajeu/k4e//sI3nlT0g5O3h0fYdjyQ2ffu+D3Ct+lfa8TrrMYJlvdasWslmYCW5VKpdrqRdxwGS6P6ZvNxOC5kKMQjcVhCBTyiL2henKMLIc3iDhTgbPQ3gnBOiFgkCASokUhJPz/rlZtX/zxc+/cz9tzyEnDDydAoF5HJ8okHIqos3Dv6hI9pBsfglrd5uBIOrmmagn11XisEMWEtkLSBCYCYQR4yWAY423DkkJ8y/2kRh5rYBxLYgTgKCNEHUEKAJkTpAJQCzRJgFMCsis0Q8I07KRK4khBKLmrVwZaW4ZIFZFbeVeq3RWtbwg+e+8mjrZBn/pB5wPa6PPX/5Ze918djHefng+tZAH1orlsGlUqH2jTlBU9ungs5BTGBAVAOkJoIaCFWAagCqgMyQYFZAMyDMEDALpuPO2RKJqhBLhaxUGKgGvq3oRm/lxTuvrp+t1Ii547pTLbzgxq++zQLbEU9uMcuWzdqeniNgVLllK7CtMpzMiuIZEZllYFaIZ5hlxoHL0rJ1eKomHKu3zHRj6oqghuFhe+bpTQgjI4TRzaELDfUvuFY7GQIbygowAoyMyJy6uiBJvoIC1mW/fl5zaKMbG9k6CaAVJaAz2/xwgRfcIwh/7d9DpwZAgv9mWTxF53KMzZsJ++dofvNWQWHOleyhbLTZeQBeteZ/U4SA8DrpAhf6XwXinJyTc3JOzsk5OSdLkv8CM8G/lUiByEkAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<script>try{var _s=JSON.parse(sessionStorage.getItem("itblSession")||localStorage.getItem("itblSession")||"null"),_u=JSON.parse(localStorage.getItem("itblAuthUser")||"null");if(!(_s&&_u&&_s.u===_u.email&&_s.exp>Date.now()))document.documentElement.classList.add("itbl-locked")}catch(e){document.documentElement.classList.add("itbl-locked")}</script>
+<style id="itblPreload">html{visibility:hidden}
+/* ===== v7 ===== */
+.su-av.has-pic,.pf-photo-box.has-pic{background-size:cover!important;background-position:center!important;color:transparent!important;font-size:0!important}
+.pf-photo{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.pf-photo-box{width:76px!important;height:76px!important;flex:0 0 76px!important;border-radius:50%;background:#2a2a72;color:#fff;display:flex;align-items:center;justify-content:center;font:800 30px sans-serif;box-shadow:0 0 0 2px #cfd3e4}
+</style>
 <script>
 /* Anti-flash: keep the page hidden until it has fully built, and strip any stray "<!DOCTYPE html>" text first. */
 (function(){
@@ -623,6 +631,78 @@ mark{background:#fde68a}
 .dy-report .dy-status{background:none;color:#07903f;padding:0}
 </style>
 
+
+<style id="v13-ui">
+/* sidebar account card */
+.sidebar{display:flex;flex-direction:column;padding-bottom:0!important}
+.sidebar>*{flex-shrink:0}
+.side-user{position:sticky;bottom:0;margin:auto -6px 0;display:flex;align-items:center;gap:7px;padding:9px 8px;margin-bottom:0;background:#eef0f8;border:1px solid #d9dcea;border-radius:12px 12px 0 0;z-index:2}
+.su-av{width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:#2a2a72;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.su-txt{min-width:0;flex:1;display:flex;flex-direction:column}.su-txt b,.su-txt span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.su-txt b{font-size:12.5px;color:#111}.su-txt span{font-size:10.5px;color:#5b6478}
+.su-conn{flex:0 0 auto;font-size:11px;line-height:1;cursor:default;user-select:none}
+.pf-badge{margin-left:10px;padding:2px 9px;border-radius:999px;border:1px solid #d6d3c8;background:#f8fafc;font-size:11.5px;font-weight:700}.pf-badge.on{background:#f0fdf4;border-color:#16a34a;color:#166534}.pf-badge.off{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.su-btn{flex:0 0 26px;height:26px;padding:0;border:1px solid #cfd3e4;border-radius:7px;background:#fff;cursor:pointer;font-size:13px;line-height:1}
+.su-out{color:#c1272d;font-weight:800}
+@media(max-width:850px){.sidebar{display:flex!important;width:auto;position:fixed!important;left:8px;right:8px;bottom:8px;top:auto;height:auto!important;padding:0!important;border:0;background:none!important;z-index:50;overflow:visible!important}.sidebar>*:not(.side-user){display:none!important}.side-user{position:static;margin:0;border-radius:12px;width:100%;box-sizing:border-box}.app{padding-bottom:62px}}
+/* smaller clock */
+.topbar .clock-wrap{padding:3px 9px!important;min-width:140px!important;border-width:1px!important;border-radius:9px}
+.topbar .clock-wrap .clock-label{font-size:8px!important;margin:0!important;letter-spacing:1px}
+.topbar .clock-wrap .clock-main{font-size:13px!important;line-height:1.3}
+.topbar .clock-wrap .clock-sub{font-size:9px!important;margin:0!important;line-height:1.3}
+.home-time .clock-wrap,.home-time.clock-wrap{padding:5px 11px!important;min-width:160px!important}
+.home-time .clock-main{font-size:16px!important}.home-time .clock-sub{font-size:10px!important;margin-top:1px!important}
+/* 9xxx / 1xxx: name column only as wide as its text */
+#page-r9 .report table tr>*:first-child,#driveR9MnoPreview table tr>*:first-child,#driveR9IptspPreview table tr>*:first-child{width:1%;white-space:nowrap;padding-right:18px}
+/* DLR: company and department under the logo */
+#mnoReport .report-header,#iptspReport .report-header{flex-direction:column;align-items:flex-start!important;gap:8px!important}
+/* sign-in: compact, logo colours */
+#itblAuth{background:radial-gradient(circle at 12% 15%,rgba(238,90,42,.55),transparent 45%),radial-gradient(circle at 88% 12%,rgba(193,39,45,.45),transparent 42%),radial-gradient(circle at 85% 90%,rgba(27,117,188,.6),transparent 50%),linear-gradient(135deg,#3a2c6e,#1f2060)!important}
+#itblAuth .au-card{width:min(92vw,310px)!important;padding:14px 18px!important;border:0!important;border-top:4px solid #ee5a2a!important;border-radius:12px;margin:auto}
+#itblAuth .au-logo{height:36px!important;margin-bottom:5px!important}
+#itblAuth h2{font-size:15px!important;color:#2a2a72!important}
+#itblAuth .au-sub{font-size:11px!important;margin-bottom:6px!important}
+#itblAuth label{font-size:11px!important;margin:5px 0 2px!important}
+#itblAuth input:not([type=checkbox]){padding:6px 8px!important;font-size:12.5px!important}
+#itblAuth .password-toggle{padding:4px 8px!important;font-size:11px!important;min-height:0!important}
+#itblAuth .au-btn{background:#2a2a72!important;padding:8px!important;font-size:12.5px!important;margin-top:6px!important}
+#itblAuth .au-btn.sec{background:#fff!important;color:#2a2a72!important;border:1.5px solid #2a2a72!important}
+#itblAuth .au-link{color:#1b75bc!important}
+#itblAuth .au-msg{min-height:14px!important;margin:4px 0 0!important}
+/* live status */
+.pf-live{display:flex;flex-wrap:wrap;gap:8px}.pf-dot{padding:7px 11px;border-radius:999px;border:1px solid #d6d3c8;background:#f8fafc;font-size:12px;font-weight:700}
+.pf-dot.on{background:#f0fdf4;border-color:#16a34a;color:#166534}.pf-dot.off{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+</style>
+
+<style id="v14-ui">
+.side-user .su-out{background:#d62828;border-color:#d62828;color:#fff;flex-basis:32px;height:28px;display:flex;align-items:center;justify-content:center}
+.side-user .su-out:hover{background:#a4161a}
+#mnoReport .summary,#iptspReport .summary{margin:14px 0 4px}
+/* A2P: full width */
+#page-a2pfaq .a2p-grid{display:block}
+#page-a2pfaq .a2p-doc{max-height:none;overflow-x:auto}
+#page-a2pfaq .a2p-tbl{width:100%}
+#page-a2pfaq .a2p-tbl th{background:#2a2a72;color:#fff}
+/* MNP report: logo colours */
+.mp-report{filter:none!important;background:linear-gradient(135deg,#fff1ea 0%,#ffffff 38%,#ffffff 62%,#e8f2fb 100%)!important;border-top:6px solid #ee5a2a;border-bottom:6px solid #1b75bc}
+.mp-report h2{color:#2a2a72!important}
+.mp-report .dy-head strong{color:#2a2a72!important}.mp-report .dy-head span{color:#c1272d!important}
+.mp-report .mp-slot{color:#c1272d}
+.mp-report .dy-table th,.mp-report .dy-table td{border:1.5px solid #bcd3ea!important}
+.mp-report .dy-table thead th{background:#2a2a72!important;color:#fff!important}
+.mp-report .dy-table tbody th{background:#e8f2fb!important;color:#2a2a72!important}
+.mp-report .dy-table tbody td{background:#fff!important}
+/* Profile page: logo colours */
+#page-profile{background:linear-gradient(135deg,#fde3d8 0%,#f1e6f3 45%,#d9ebf9 100%)}
+#page-profile .card{background:#fff!important;border:1px solid #cfd3ea!important}
+#page-profile .card-title{background:linear-gradient(90deg,#2a2a72,#1b75bc)!important;color:#fff!important;border-left:6px solid #ee5a2a!important}
+#page-profile .card-body{background:#fff!important}
+#page-profile .btn:not(.secondary){background:#2a2a72!important;border-color:#2a2a72!important;color:#fff!important}
+#page-profile .card-title .btn{background:#fff!important;color:#2a2a72!important}
+</style>
+
+<style id="v15-ui">
+.btn.http-done,.btn.secondary.http-done{background:#16a34a!important;color:#fff!important;border-color:#16a34a!important}
+</style>
 </head>
 <body>
 <div class="app">
@@ -640,13 +720,19 @@ mark{background:#fde68a}
     </details>
     <div class="nav" data-view="mnp" onclick="showPage('mnp')">🔄 MNP Status Report</div>
     <div class="nav" data-view="drive" onclick="showPage('drive')">☁️ Drive Tool</div>
-    <div class="nav" data-view="security" onclick="showPage('security')">🔐 Security Settings</div>
     <div class="nav" data-view="maintenance" onclick="showPage('maintenance')">🛠️ Maintenance</div>
     <div class="nav" data-view="tracking" onclick="showPage('tracking')">📡 Tracking</div>
     <div class="nav" data-view="a2pfaq" onclick="showPage('a2pfaq')">📚 A2P Error Analysis</div>
     <div class="nav" data-view="central" onclick="showPage('central')">🎛️ Central Control <span id="ccDot" class="cc-dot" title="Central sync status"></span></div>
     <div class="nav" data-view="others" onclick="showPage('others')">❓ FAQ</div>
     <div class="nav" data-view="contact" onclick="showPage('contact')">☎️ Contact</div>
+    <div class="side-user">
+      <div class="su-av" id="suAv">U</div>
+      <div class="su-txt"><b id="suName">User</b><span id="suMail"></span></div>
+      <button type="button" class="su-btn nav-profile" title="Profile Settings" aria-label="Profile Settings" onclick="showPage('profile')">⚙️</button>
+      <span id="suConn" class="su-conn" title="Server status: checking…">⏳</span>
+      <button type="button" class="su-btn su-out" title="Log out" aria-label="Log out" onclick="itblLogout()"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4H5v16h5"/><path d="M15 8l4 4-4 4"/><path d="M19 12H9"/></svg></button>
+    </div>
 </aside>
 
 <div class="main">
@@ -663,7 +749,7 @@ mark{background:#fde68a}
 <div class="tabs">
     <span data-tab="summary" onclick="showPage('summary')">📊 Daily Operational Summary</span><span data-tab="r9" onclick="showPage('r9')">🚨 9xxx Report</span><span data-tab="r1" onclick="showPage('r1')">🔢 1xxx Report</span>
     <span id="tabHttp" onclick="switchReportTab('http')">🌐 4xx/5xx Report</span><span id="tabDLR" class="active" onclick="switchReportTab('dlr')">📨 DLR Report</span>
-    <span data-tab="delay" onclick="showPage('delay')">⏱️ Delay Report</span><span data-tab="mnp" onclick="showPage('mnp')">🔄 MNP Status Report</span><span data-tab="drive" onclick="showPage('drive')">☁️ Drive Tool</span><span data-tab="security" onclick="showPage('security')">🔐 Security Settings</span><span data-tab="maintenance" onclick="showPage('maintenance')">🛠️ Maintenance</span><span data-tab="tracking" onclick="showPage('tracking')">📡 Tracking</span><span data-tab="a2pfaq" onclick="showPage('a2pfaq')">📚 A2P Error Analysis</span><span data-tab="central" onclick="showPage('central')">🎛️ Central Control</span><span data-tab="others" onclick="showPage('others')">❓ FAQ</span><span data-tab="contact" onclick="showPage('contact')">Contact</span>
+    <span data-tab="delay" onclick="showPage('delay')">⏱️ Delay Report</span><span data-tab="mnp" onclick="showPage('mnp')">🔄 MNP Status Report</span><span data-tab="drive" onclick="showPage('drive')">☁️ Drive Tool</span><span data-tab="profile" onclick="showPage('profile')">👤 Profile</span><span data-tab="maintenance" onclick="showPage('maintenance')">🛠️ Maintenance</span><span data-tab="tracking" onclick="showPage('tracking')">📡 Tracking</span><span data-tab="a2pfaq" onclick="showPage('a2pfaq')">📚 A2P Error Analysis</span><span data-tab="central" onclick="showPage('central')">🎛️ Central Control</span><span data-tab="others" onclick="showPage('others')">❓ FAQ</span><span data-tab="contact" onclick="showPage('contact')">Contact</span>
 </div>
 
 <section id="homeDashboard" class="home-dashboard">
@@ -735,7 +821,7 @@ mark{background:#fde68a}
 <main class="content extra-page" id="page-r1" data-title="1xxx Report" style="display:none">
  <div class="page-reset-toolbar"><button class="btn small secondary" type="button" onclick="resetCurrentPage()">🔄 Reset Page</button></div>
  <section class="card"><div class="card-title"><span>Report Prepared By</span><button class="btn small" onclick="r1SaveReporter()">Save Names</button></div><div class="card-body"><div class="reporter-grid" id="r1ReporterGrid"></div><p class="small-note">Select the person who prepared the report. Names are saved automatically.</p><div id="r1ReporterDisplay">Report Prepared By: Not selected</div></div></section>
- <section class="card"><div class="card-title"><span>Report Status</span><button class="btn small" onclick="r1SaveStatuses()">Save</button></div><div class="card-body grid"><div class="field"><label>1xx MNO Report Status (editable, default: Normal)</label><input id="r1MnoReportStatus" value="Normal" placeholder="Normal / Resolved / Monitoring" onchange="r1SaveStatuses()"></div><div class="field"><label>1xx IPTSP Report Status (editable, default: Normal)</label><input id="r1IptspReportStatus" value="Normal" placeholder="Normal / Resolved / Monitoring" onchange="r1SaveStatuses()"></div></div></section>
+ <section class="card"><div class="card-title"><span>Report Status</span><button class="btn small" onclick="r1SaveStatuses()">Save</button></div><div class="card-body grid"><div class="field"><label>1xx MNO Report Status (default Normal; High Alert only if a client count is above the threshold)</label><input id="r1MnoReportStatus" value="Normal" placeholder="Normal / Resolved / Monitoring" onchange="r1SaveStatuses()"></div><div class="field"><label>1xx IPTSP Report Status (default Normal; High Alert only if a client count is above the threshold)</label><input id="r1IptspReportStatus" value="Normal" placeholder="Normal / Resolved / Monitoring" onchange="r1SaveStatuses()"></div><p class="small-note" id="r1StatusWhy" style="grid-column:1/-1;margin:0"></p></div></section>
  <section class="card"><div class="card-title" style="justify-content:flex-start"><button class="btn small secondary" onclick="r1ToggleSettings()">View Settings (Report Type / CSV Columns / Mapping) 🔒</button><span>Upload 1xxx CSV Files</span></div>
   <div id="r1Settings" style="display:none;padding:14px;border-bottom:1px solid #ddd">
    <h3 style="margin:0 0 10px">1xxx Settings — MNO &amp; IPTSP</h3>
@@ -901,32 +987,74 @@ mark{background:#fde68a}
           <input class="faq-search" type="search" placeholder="Search help topics…" oninput="faqFilter(this.value)" aria-label="Search FAQ">
           <button class="btn small secondary" onclick="faqExpandAll(true)">Expand All</button>
           <button class="btn small secondary" onclick="faqExpandAll(false)">Collapse All</button>
+          <button class="btn small" id="faqEditBtn" onclick="faqToggleEdit()">✏️ Edit FAQ (admin)</button>
           <button class="btn small" onclick="faqDownloadWord()">↓ Download Word</button>
           <button class="btn small" onclick="faqSaveConfirm()">Save &amp; Confirm</button>
           <span id="faqState" class="small-note" style="margin:0">Not saved yet</span>
         </div>
-        <div id="faqEditor" contenteditable="true" style="min-height:320px;border:1px solid #d6d3c8;border-radius:10px;padding:16px;background:#fff;line-height:1.6;outline:none"></div>
+        <div id="faqEditor" contenteditable="false" style="min-height:320px;border:1px solid #d6d3c8;border-radius:10px;padding:16px;background:#fff;line-height:1.6;outline:none"></div>
         <div id="faqNoResults" class="faq-empty">No matching help topics. Try another keyword.</div>
-        <p class="small-note" style="margin-top:9px">FAQ content is editable. Enter the settings password when you click <b>Save &amp; Confirm</b>. Unsaved edits remain temporary until confirmed. Use <b>Download Word</b> to export a separate copy.</p>
+        <p class="small-note" style="margin-top:9px">Only the admin can edit: click <b>Edit FAQ (admin)</b>, enter the settings password, change the text, then click <b>Save &amp; Confirm</b>. Saved changes are published to every computer and device through Central Sync. Use <b>Download Word</b> to export a separate copy.</p>
       </div>
     </div>
   </section>
 </main>
 
-<!-- SECURITY SETTINGS -->
-<main class="content extra-page" id="page-security" data-title="Security Settings" style="display:none">
-   <section class="card">
-    <div class="card-title">Change Settings Password</div>
-    <div class="card-body">
-      <p style="margin:0 0 12px;color:#555">Changing the password here will update it across DLR, 4xx/5xx, 9xxx, 1xxx, and Drive password-protected settings in this browser.</p>
-      <div class="field"><label for="secCurrentPassword">Current Password</label><div class="password-input-wrap"><input id="secCurrentPassword" type="password" autocomplete="current-password" placeholder="Enter current password"><button class="password-toggle" type="button" onclick="togglePasswordVisibility('secCurrentPassword',this)" aria-controls="secCurrentPassword" aria-label="Show current password">Show</button></div></div>
-      <div class="field"><label for="secNewPassword">New Password</label><div class="password-input-wrap"><input id="secNewPassword" type="password" autocomplete="new-password" placeholder="At least 6 characters"><button class="password-toggle" type="button" onclick="togglePasswordVisibility('secNewPassword',this)" aria-controls="secNewPassword" aria-label="Show new password">Show</button></div></div>
-      <div class="field"><label for="secConfirmPassword">Confirm New Password</label><div class="password-input-wrap"><input id="secConfirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter new password"><button class="password-toggle" type="button" onclick="togglePasswordVisibility('secConfirmPassword',this)" aria-controls="secConfirmPassword" aria-label="Show confirmed password">Show</button></div></div>
-      <p class="small-note sync-status"></p>
-      <div id="secPasswordMessage" role="status" style="min-height:20px;margin:8px 0;color:#166534"></div>
-      <button class="btn" type="button" onclick="changeSettingsPassword()">Save New Password</button>
+<main class="content extra-page" id="page-security" data-title="Security Settings" style="display:none"></main>
+
+<!-- PROFILE SETTINGS -->
+<main class="content extra-page" id="page-profile" data-title="Profile Settings" style="display:none">
+  <div class="pf-grid">
+  <section class="card"><div class="card-title">👤 Profile</div><div class="card-body">
+    <div class="pf-photo"><div class="su-av pf-photo-box" id="pfPhotoBox">U</div><div><input type="file" id="pfPhotoFile" accept="image/*" hidden><button class="btn small" type="button" onclick="pfPhotoPick()">📷 Change photo</button> <button class="btn small secondary" type="button" onclick="pfPhotoRemove()">Remove</button><div class="small-note" style="margin:6px 0 0">Shown like a Gmail profile picture on every device.</div></div></div>
+    <div class="pf-field"><label>Name</label><input id="pfName" type="text" autocomplete="name"></div>
+    <div class="pf-field"><label>Email / Gmail (login ID)</label><input id="pfEmail" type="email" autocomplete="email"></div>
+    <div class="pf-field"><label>Phone</label><input id="pfPhone" type="tel" autocomplete="tel" placeholder="+8801XXXXXXXXX"></div>
+    <div id="pfProfMsg" class="pf-msg"></div><button class="btn" type="button" onclick="itblSaveProfile()">Save Profile</button>
+    <div class="sync-status small-note" style="margin:8px 0 0"></div>
+  </div></section>
+  <section class="card"><div class="card-title">🔑 Set / Change Password</div><div class="card-body">
+    <div class="pf-field"><label>Current Password</label><input id="pfCur" type="password" autocomplete="current-password"></div>
+    <div class="pf-field"><label>New Password (min 6)</label><input id="pfNew" type="password" autocomplete="new-password"></div>
+    <div class="pf-field"><label>Confirm New Password</label><input id="pfNew2" type="password" autocomplete="new-password"></div>
+    <div id="pfPwMsg" class="pf-msg"></div><button class="btn" type="button" onclick="itblChangePw()">Save Password</button>
+    <div class="sync-status small-note" style="margin:8px 0 0"></div>
+    <p class="small-note">Forgot your password? Log out, then use <b>Forgot password?</b> on the sign-in screen (email code or recovery key).</p>
+  </div></section>
+  </div>
+  <section class="card"><div class="card-title"><span>📶 Live Connection Status</span><button class="btn small secondary" type="button" onclick="itblLive()">🔄 Check now</button></div><div class="card-body">
+    <div class="pf-live"><div class="pf-dot" id="lvApp">Primary App URL: not checked</div><div class="pf-dot" id="lvBak">Backup App URL: not checked</div><div class="pf-dot" id="lvFb">Firebase: not checked</div></div>
+    <p class="small-note sync-status"></p>
+    <p class="small-note">Codes are sent through the Primary App URL first. If it fails, the Backup App URL is tried, then the Central Sync URL. These settings are shared through Central Sync when it is connected.</p>
+    <div class="actions"><button class="btn" type="button" onclick="itblFailover()">Send test code (auto failover)</button></div>
+    <div id="lvOut" class="pf-out">The result will appear here.</div>
+  </div></section>
+  <section class="card"><div class="card-title">🌐 App URL Test (Google Apps Script)</div><div class="card-body">
+    <div class="pf-grid">
+      <div class="pf-field"><label>App URL (…/exec)</label><input id="pfAppUrl" type="url" placeholder="https://script.google.com/macros/s/…/exec"></div>
+      <div class="pf-field"><label>Backup App URL (another server, optional)</label><input id="pfAppUrl2" type="url" placeholder="https://script.google.com/macros/s/…/exec"></div>
+      <div class="pf-field"><label>Email</label><input id="pfTEmail" type="email" placeholder="test@example.com"></div>
+      <div class="pf-field"><label>Phone</label><input id="pfTPhone" type="tel" placeholder="+8801XXXXXXXXX"></div>
+      <div class="pf-field"><label>Message / text</label><input id="pfTText" type="text" value="Hello from ITBL"></div>
+      <div class="pf-field"><label>Encode type</label><select id="pfTEnc"><option value="base64">Base64</option><option value="url">URL encode</option><option value="hex">Hex</option><option value="none">None</option></select></div>
     </div>
-  </section>
+    <div class="actions"><button class="btn secondary" type="button" onclick="itblAppPing()">1) Ping (GET)</button><button class="btn" type="button" onclick="itblAppSend()">2) Send test (email + phone + encoded)</button><button class="btn secondary" type="button" onclick="itblAppPing(2)">🛟 Ping Backup</button><button class="btn secondary" type="button" onclick="itblAppSend(2)">🛟 Send test via Backup</button><button class="btn" type="button" onclick="itblFailover()">3) Test auto failover (Main → Backup → Central)</button><button class="btn secondary" type="button" onclick="itblCopyEl('pfAppCode')">📋 Copy Apps Script code</button></div>
+    <div id="pfAppOut" class="pf-out">The result will appear here.</div>
+    <details><summary style="cursor:pointer;font-weight:700;margin-top:10px">Apps Script code v7 (same as Central Control: paste → Deploy → New version → Anyone)</summary><pre class="pf-code" id="pfAppCode"></pre></details>
+  </div></section>
+  <section class="card"><div class="card-title" id="pfFbHead" style="cursor:pointer" title="Click to show / hide">🔥 Firebase <span class="pf-badge" id="pfFbBadge">Not checked</span><span style="margin-left:auto;font-size:12px;font-weight:600">▾ show / hide</span></div><div class="card-body" id="pfFbBody" style="display:none">
+    <div class="pf-grid">
+      <div class="pf-field"><label>Web API Key</label><input id="pfFbKey" type="text" placeholder="AIza…"></div>
+      <div class="pf-field"><label>Project ID</label><input id="pfFbProj" type="text" placeholder="my-project-id"></div>
+      <div class="pf-field"><label>Email</label><input id="pfFEmail" type="email"></div>
+      <div class="pf-field"><label>Phone</label><input id="pfFPhone" type="tel" placeholder="+8801XXXXXXXXX"></div>
+      <div class="pf-field"><label>Message / text</label><input id="pfFText" type="text" value="Hello from ITBL"></div>
+      <div class="pf-field"><label>Encode type</label><select id="pfFEnc"><option value="base64">Base64</option><option value="url">URL encode</option><option value="hex">Hex</option><option value="none">None</option></select></div>
+    </div>
+    <div class="actions"><button class="btn secondary" type="button" onclick="itblFbAuth()">1) Send email (Firebase Auth)</button><button class="btn" type="button" onclick="itblFbWrite()">2) Write test doc (Firestore)</button><button class="btn secondary" type="button" onclick="itblFbRead()">3) Read it back</button><button class="btn secondary" type="button" onclick="itblCopyEl('pfFbNote')">📋 Copy setup notes</button></div>
+    <div id="pfFbOut" class="pf-out">The result will appear here.</div>
+    <details><summary style="cursor:pointer;font-weight:700;margin-top:10px">Firebase setup + rules (for testing)</summary><pre class="pf-code" id="pfFbNote"></pre></details>
+  </div></section>
 </main>
 
 <!-- MAINTENANCE -->
@@ -961,8 +1089,21 @@ mark{background:#fde68a}
 <!-- CONTACT -->
 <!-- CENTRAL CONTROL -->
 <main class="content extra-page" id="page-central" data-title="Central Control" style="display:none">
-  <section class="card" id="ccLock"><div class="card-body" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="small-note" style="flex:1;min-width:200px;margin:0">🔒 Central Control is protected. Enter the settings password to open it.</span><button class="btn" onclick="ccUnlock()">🔓 Unlock Central Control</button></div></section>
+  <section class="card" id="ccLock"><div class="card-body" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="small-note" style="flex:1;min-width:200px;margin:0">🔒 Central Control is protected. Enter the settings password to open it.</span><button class="btn" onclick="ccUnlock()">🔓 Unlock Central Control</button><button class="btn secondary" onclick="itblForgotSettingsPw()">🔑 Forgot password?</button></div></section>
   <div id="ccBody" style="display:none">
+<section class="card">
+    <div class="card-title">🔐 Security Settings — Change Settings Password</div>
+    <div class="card-body">
+      <p style="margin:0 0 12px;color:#555">Changing the password here will update it across DLR, 4xx/5xx, 9xxx, 1xxx, and Drive password-protected settings in this browser.</p>
+      <div class="field"><label for="secCurrentPassword">Current Password</label><div class="password-input-wrap"><input id="secCurrentPassword" type="password" autocomplete="current-password" placeholder="Enter current password"><button class="password-toggle" type="button" onclick="togglePasswordVisibility('secCurrentPassword',this)" aria-controls="secCurrentPassword" aria-label="Show current password">Show</button></div></div>
+      <div class="field"><label for="secNewPassword">New Password</label><div class="password-input-wrap"><input id="secNewPassword" type="password" autocomplete="new-password" placeholder="At least 6 characters"><button class="password-toggle" type="button" onclick="togglePasswordVisibility('secNewPassword',this)" aria-controls="secNewPassword" aria-label="Show new password">Show</button></div></div>
+      <div class="field"><label for="secConfirmPassword">Confirm New Password</label><div class="password-input-wrap"><input id="secConfirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter new password"><button class="password-toggle" type="button" onclick="togglePasswordVisibility('secConfirmPassword',this)" aria-controls="secConfirmPassword" aria-label="Show confirmed password">Show</button></div></div>
+      <p class="small-note sync-status"></p>
+      <div id="secPasswordMessage" role="status" style="min-height:20px;margin:8px 0;color:#166534"></div>
+      <button class="btn" type="button" onclick="changeSettingsPassword()">Save New Password</button> <button class="btn secondary" type="button" onclick="itblForgotSettingsPw()">🔑 Forgot settings password?</button>
+      <p class="small-note" style="margin-top:10px">Forgot it? A code is sent to the admin e-mail; the new password is then applied on every device (Central Sync).</p>
+    </div>
+  </section>
     <div class="cc-status" id="ccStatus"><span class="cc-badge" id="ccBadge">✕ Not connected</span><div><b id="ccStatusTxt">Central sync is not connected.</b><div class="small-note" id="ccWhen" style="margin:3px 0 0"></div></div><div class="cc-legend"><span>✓ Connected</span><span>⏳ Pending</span><span>✕ Not connected</span></div></div>
     <div class="cc-grid">
       <section class="card"><div class="card-title">🔗 Web App URL (Google Apps Script)</div><div class="card-body">
@@ -995,10 +1136,9 @@ mark{background:#fde68a}
 
 <main class="content extra-page" id="page-a2pfaq" data-title="A2P Error Analysis" style="display:none">
   <section class="card"><div class="card-title">A2P Error Analysis — Error Description (CP ↔ ANS) · Word · Excel · PDF</div><div class="card-body">
-    <p class="small-note" style="margin-top:0"><b>📌 Error Description (CP ↔ ANS, 1xxx &amp; 9xxx codes)</b> is permanently built in as text and opens automatically. You can also upload a Word (.docx), Excel (.xlsx / .xls / .csv) or PDF file. It is read here and <b>saved automatically</b> in this browser. Uploading or deleting needs the security password (kept unlocked for 5 minutes).</p>
+    <p class="small-note" style="margin-top:0"><b>📌 Error Description (CP ↔ ANS, 1xxx &amp; 9xxx codes)</b> is built in and opens automatically.</p>
     <div class="a2p-grid">
-      <div><div class="a2p-drop" id="a2pDrop"><div style="font-size:26px">📂</div><div>Drag &amp; drop files here or</div><input type="file" id="a2pFile" accept=".docx,.doc,.xlsx,.xls,.csv,.pdf" multiple onchange="a2pUploadFiles(this.files)" style="margin-top:8px;max-width:100%"></div>
-        <input type="search" id="a2pSearch" placeholder="Search files and content…" oninput="a2pRender();if(a2pOpenId)a2pView(a2pOpenId)" style="width:100%;box-sizing:border-box;padding:9px;border:1px solid #bdb9aa;border-radius:8px"><div id="a2pList"></div><div id="a2pStatus" class="small-note" style="margin-top:8px"></div></div>
+      <div>
       <div id="a2pViewer"></div>
     </div></div></section>
 </main>
@@ -1166,7 +1306,7 @@ mark{background:#fde68a}
   <p id="httpMessage" class="status-message">Upload the CSV and click Generate.</p>
   <section class="card dark-dash" style="margin-top:14px"><div class="card-title">4xx/5xx Dashboard — Chart</div><div class="card-body"><div class="dashboard-grid"><div class="stat-card"><small>TOTAL 4xx/5xx HITS</small><strong id="httpTotal">0</strong></div><div class="stat-card error"><small>4xx HITS</small><strong id="http4xx">0</strong></div><div class="stat-card warning"><small>5xx HITS</small><strong id="http5xx">0</strong></div><div class="stat-card success"><small>OPERATORS</small><strong id="httpOperatorsCount">0</strong></div></div><div id="httpChart" style="margin-top:18px;display:grid;gap:10px"></div></div></section>
   <pre id="httpReportPreview" class="http-report-text">Report not generated yet.</pre>
-  <div class="actions" id="httpReportExportActions" style="display:none;margin-top:14px"><button class="btn secondary" id="copyHttpBtn" onclick="copyHTTPReport()">Copy Report</button><button class="btn secondary" onclick="downloadHTTPReport()">Download Report TXT</button></div>
+  <div class="actions" id="httpReportExportActions" style="display:none;margin-top:14px"><button class="btn secondary" id="copyHttpBtn" onclick="copyHTTPReport()">📋 Copy Text Report</button></div>
  </div>
 </section>
 
@@ -1176,19 +1316,20 @@ mark{background:#fde68a}
     <div class="card-body">
         <div class="report" id="mnoReport">
             <div class="report-header">
-                <div class="report-company"><span class="company-report-name">Infozillion Teletech BD Ltd.</span>, Service Assurance Department</div>
                 <img class="report-logo" data-logo alt="Infozillion Teletech BD logo">
+                <div class="report-company"><span class="company-report-name">Infozillion Teletech BD Ltd.</span>, Service Assurance Department</div>
             </div>
             <h2>DLR Report — MNO</h2>
             <div class="period" id="mnoPeriod">Monitoring Window: Not available</div>
-            <div class="summary">
-                <span>Total: <strong id="mnoTotal">0</strong></span>
-                <span>Error: <strong id="mnoErrors">0</strong></span>
-            </div>
             <table>
                 <thead><tr><th>Status Code</th><th>Error Description</th><th>Count</th><th>Percentage</th></tr></thead>
                 <tbody id="mnoRows"><tr><td colspan="4" class="empty-row">No data loaded</td></tr></tbody>
             </table>
+            <div class="summary">
+                <span>Total: <strong id="mnoTotal">0</strong></span>
+                <span style="display:none">Success: <strong id="mnoSuccess">0</strong></span>
+                <span>Error: <strong id="mnoErrors">0</strong></span>
+            </div>
             <div class="report-meta">
                 Report Prepared By: <span class="reporter-name">Not specified</span><br>
                 Status: <span class="report-status">Normal</span>
@@ -1203,19 +1344,20 @@ mark{background:#fde68a}
     <div class="card-body">
         <div class="report" id="iptspReport">
             <div class="report-header">
-                <div class="report-company"><span class="company-report-name">Infozillion Teletech BD Ltd.</span>, Service Assurance Department</div>
                 <img class="report-logo" data-logo alt="Infozillion Teletech BD logo">
+                <div class="report-company"><span class="company-report-name">Infozillion Teletech BD Ltd.</span>, Service Assurance Department</div>
             </div>
             <h2>DLR Report — IPTSP</h2>
             <div class="period" id="iptspPeriod">Monitoring Window: Not available</div>
-            <div class="summary">
-                <span>Total: <strong id="iptspTotal">0</strong></span>
-                <span>Error: <strong id="iptspErrors">0</strong></span>
-            </div>
             <table>
                 <thead><tr><th>Status Code</th><th>Error Description</th><th>Count</th><th>Percentage</th></tr></thead>
                 <tbody id="iptspRows"><tr><td colspan="4" class="empty-row">No data loaded</td></tr></tbody>
             </table>
+            <div class="summary">
+                <span>Total: <strong id="iptspTotal">0</strong></span>
+                <span style="display:none">Success: <strong id="iptspSuccess">0</strong></span>
+                <span>Error: <strong id="iptspErrors">0</strong></span>
+            </div>
             <div class="report-meta">
                 Report Prepared By: <span class="reporter-name">Not specified</span><br>
                 Status: <span class="report-status">Normal</span>
@@ -1296,6 +1438,8 @@ const LOGO_SRC="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAABmCAYAAACDdf
 const CENTRAL_BAKED="https://script.google.com/macros/s/AKfycby9gsFSor1SUpKgEQJ4somLkcyWArCG0JNXVlm502oa88D8NVBuYDJv1Asj7urAgyIcfg/exec";
   /* optional: paste the deployed /exec URL here so every device gets it with the file */
 let ITBL_CENTRAL=CENTRAL_BAKED||(function(){try{return (localStorage.getItem("itblCentralUrl")||"").trim()}catch(e){return ""}})();
+/* Backup App URL: paste the deployed /exec URL of ITBL_Backup_AppsScript.gs here once (optional, saved URL in Profile Settings also works). */
+const BACKUP_BAKED="";
 const SETTINGS_PASSWORD="fr";
 const SETTINGS_PASSWORD_KEY="itblSettingsPassword";
 function getSettingsPassword(){return lsGet(SETTINGS_PASSWORD_KEY)||SETTINGS_PASSWORD;}
@@ -1332,6 +1476,7 @@ function askSettingsPassword(onOk){
    +'<div style="font-weight:bold;font-size:15px;margin-bottom:10px">Settings Locked</div>'
    +'<div class="password-input-wrap"><input id="pwInput" type="password" autocomplete="off" placeholder="Enter password" style="width:100%;padding:9px;border:1px solid #bdb9aa;border-radius:7px;font-size:14px"><button type="button" class="password-toggle" id="pwToggle">Show</button></div>'
    +'<div id="pwErr" style="color:#dc2626;font-size:12px;margin-top:6px;min-height:16px"></div>'
+   +'<div style="text-align:right;margin-top:2px"><a href="#" onclick="itblForgotSettingsPw();return false" style="font-size:12.5px;color:#15803d;font-weight:700">Forgot password?</a></div>'
    +'<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px"><button class="btn small secondary" id="pwCancel">Cancel</button><button class="btn small" id="pwOk">Unlock</button></div></div>';
   document.body.appendChild(ov);
   const inp=document.getElementById("pwInput");inp.focus();
@@ -1406,7 +1551,16 @@ const FAQ_DEFAULT=`
 <details class="faq-item"><summary>Can I edit, save or export this FAQ?</summary><div class="faq-answer"><p>Yes. The FAQ content is editable. To save changes in this browser, click <b>Save &amp; Confirm</b> and enter the settings password. You can also use <b>Download Word</b> to export a separate Word-compatible document.</p></div></details>
 `;
 /* FAQ EDITOR: edits stay in memory until Save & Confirm is password-authorized. */
-const FAQ_V3=`<div class="faq-section-title">Getting Started</div>
+const FAQ_V3=`<div class="faq-section-title">Latest Updates</div>
+<details class="faq-item"><summary>What does the DLR table include?</summary><div class="faq-answer"><p>Every status code, including success (1000). Total and Error are shown below the table (Success is already counted in the table).</p></div></details>
+<details class="faq-item"><summary>How do I reset a forgotten password?</summary><div class="faq-answer"><p>Use <b>Forgot password?</b> on the sign-in screen, enter the registered email or phone and click <b>Send reset code</b>. The same 6-digit code is sent to your Gmail through the <b>Main App URL</b> and the <b>Backup App URL</b> at the same time (plus Firebase if the mail extension is enabled, and SMS if configured). Enter the code from any one message. The result line shows which channel worked and why another failed.</p></div></details>
+<details class="faq-item"><summary>Where are Profile Settings and Log out?</summary><div class="faq-answer"><p>At the bottom of the left menu: <b>⚙️</b> opens Profile Settings and the red button logs you out.</p></div></details>
+<details class="faq-item"><summary>How do I keep the 4xx/5xx report aligned in WhatsApp?</summary><div class="faq-answer"><p>Click <b>📋 Copy Text Report</b> and paste into WhatsApp. The text is copied inside a monospace block (three backticks), with padded operator names and <b>Reporter / Status</b> lines, so every colon lines up exactly like the preview.</p></div></details>
+<details class="faq-item"><summary>What happens if a code cannot be sent?</summary><div class="faq-answer"><p>The Primary App URL is tried first, then the Backup App URL, then the Central Sync URL. Recipients must be listed in the script property <code>ALLOWED_TO</code>. SMS needs your own gateway in <code>SMS_URL</code>. Firebase only stores a record; it does not deliver the code.</p></div></details>
+<details class="faq-item"><summary>How do the App URL, Backup App URL and Firebase work together?</summary><div class="faq-answer"><ul><li>Profile Settings → <b>App URL Test</b> is locked: click <b>Unlock</b> and enter the settings password to open, edit, test or save.</li><li>Main and Backup have their own <b>Ping</b> and <b>Send test</b> buttons. <b>Test auto failover</b> tries Main → Backup → Central.</li><li>Backup: deploy <b>ITBL_Backup_AppsScript.gs</b> (preferably from another Google account), paste its /exec URL in <b>Backup App URL</b> and click <b>Save &amp; sync</b>. It is then used on every device.</li><li>The <b>Firebase</b> card is hidden; click its title. Edit and Save need the settings password and are synced. <b>Test connection (ping)</b> shows Connected / Disconnected.</li><li>Firebase can only e-mail a reset code if the Firestore “Trigger Email” extension is installed; tick the box only then.</li><li>The small icon between ⚙️ and Log out: ✅ server connected, ⏳ pending, ⚪ no URL set.</li></ul></div></details>
+<details class="faq-item"><summary>How do I edit the A2P Error Description (CP ↔ ANS)?</summary><div class="faq-answer"><ol><li>Open <b>A2P Error Analysis</b> → the built-in document.</li><li>Click <b>✏️ Edit (password)</b> and enter the settings password.</li><li>Change the 1xxx or 9xxx rows (fields separated by <b>##</b>) and click <b>Save &amp; sync to all devices</b>.</li><li><b>↩ Default</b> restores the original list. Download it any time as HTML, Word or Excel (CSV).</li></ol></div></details>
+<details class="faq-item"><summary>How do I see whether App URL and Firebase are connected?</summary><div class="faq-answer"><p>Open Profile Settings and check <b>Live Connection Status</b>. It refreshes every 60 seconds while the page is open.</p></div></details>
+<div class="faq-section-title">Getting Started</div>
 <details class="faq-item"><summary>What does the left menu contain, and in what order?</summary><div class="faq-answer"><ol><li><b>🏠 Dashboard</b> – KPI tiles, charts, automatic analysis and workflow status.</li><li><b>📊 Daily Operational Summary</b> – shortcut to the report generators.</li><li><b>🧰 Report Tools</b> – 9xxx Report, 1xxx Report, 4xx/5xx Report, DLR Report, Delay Report.</li><li><b>🔄 MNP Status Report</b> – builds the disk / memory / swap report from raw Nagios data.</li><li><b>☁️ Drive Tool</b> – backup of generated CSV files and upload to Google Drive.</li><li><b>🔐 Security Settings</b> – change the settings password.</li><li><b>🛠️ Maintenance</b> – publish a maintenance notice on the Dashboard.</li><li><b>📡 Tracking</b> – access history of this tool.</li><li><b>📚 A2P Error Analysis</b> – searchable library of uploaded Word / Excel / PDF files.</li><li><b>❓ FAQ</b> – this help page.</li><li><b>☎️ Contact</b> – support contact details.</li></ol><p>The topics below follow the same order as this menu.</p></div></details>
 <details class="faq-item"><summary>How do I create a report?</summary><div class="faq-answer"><ol><li>Open the required report from the left menu (<b>Report Tools</b>).</li><li>Select the correct CSV in the MNO or IPTSP upload box and wait for the upload status.</li><li>Click <b>Generate</b> to build the preview and check it.</li><li>Use <b>Copy Image</b> or <b>Copy Text</b> and paste into email, WhatsApp or Teams.</li></ol><div class="faq-tip"><b>Best practice:</b> confirm that you selected the correct reporting period and operator file before generating.</div></div></details>
 <details class="faq-item"><summary>What does Upload → Generate → Copied mean?</summary><div class="faq-answer"><p>The Live Flow indicator tracks each step: <b>Upload</b> (CSV read), <b>Generate</b> (preview built), <b>Copied</b> (image or text copied). 9xxx and 1xxx also track <b>CSV</b> (file downloaded) and <b>Drive ☁</b> (file sent to Google Drive). A step stays inactive until you perform it.</p></div></details>
@@ -1423,6 +1577,9 @@ const FAQ_V3=`<div class="faq-section-title">Getting Started</div>
 <div class="faq-section-title">🚨 9xxx Report</div>
 <details class="faq-item"><summary>How do I generate the 9xxx report?</summary><div class="faq-answer"><ol><li>Upload the 9xxx <b>MNO</b> and/or <b>IPTSP</b> CSV in its own box.</li><li>Click <b>Generate MNO</b> / <b>Generate IPTSP</b> and review the preview.</li><li>Use <b>Copy MNO/IPTSP Image</b> or <b>📋 Copy Text</b>.</li><li>Use <b>↓ Download Original CSV</b> if you need the renamed original file.</li></ol></div></details>
 <details class="faq-item"><summary>What does the 9xxx “High count” note show?</summary><div class="faq-answer"><p>After <b>Generate</b>, if the top code reaches the High count threshold, the report footer shows <b>High count: code – message = total | Client: name = count</b>. The client is the one with the most records for that code.</p></div></details>
+<details class="faq-item"><summary>How does the report Status change automatically?</summary><div class="faq-answer"><p>In the 9xxx and 1xxx reports the Status always starts as <b>Normal</b>. After <b>Generate</b>, it becomes <b>High Alert</b> only if a client count is above the High count threshold (default 1000). Under the 1xxx Report Status boxes a line shows the highest client, its count and the threshold used. You can still edit the Status by hand.</p></div></details>
+<details class="faq-item"><summary>Who can edit this FAQ, and does it sync to other devices?</summary><div class="faq-answer"><p>Only the admin. Click <b>Edit FAQ (admin)</b>, enter the settings password, edit, then click <b>Save &amp; Confirm</b>. When Central Sync shows <b>✓ connected</b>, the FAQ is saved for every browser and device; pages that are already open refresh on the next sync.</p></div></details>
+<details class="faq-item"><summary>How do I change my profile picture or login e-mail?</summary><div class="faq-answer"><p>Open <b>Profile Settings</b>. Click <b>Change photo</b> to set a picture (it replaces the letter in the circle), or change the <b>Email / Gmail</b> and click <b>Save Profile</b>. Profile, password and picture are sent to Central Sync immediately and the message shows <b>🌐 Central sync ✓</b> when they are applied on every device.</p></div></details>
 <details class="faq-item"><summary>What are the 9xxx CSV filenames?</summary><div class="faq-answer"><p><b>X9_M_YYYYMMDD_HH.csv</b> (MNO) and <b>X9_I_YYYYMMDD_HH.csv</b> (IPTSP). Date and hour come from the earliest CSV timestamp (Bangladesh time); the current time is used if no timestamp can be read. Only the filename changes – the CSV content stays exactly as uploaded.</p></div></details>
 <details class="faq-item"><summary>How do I zoom the 9xxx report preview?</summary><div class="faq-answer"><ul><li>Use <b>−</b>, <b>100%</b> (reset) and <b>+</b> in the preview card title (50% – 400%).</li><li><b>Double-click</b> the preview to zoom to 200% at that point; double-click again to return to 100%.</li><li>When zoomed, drag with the mouse to move around, or hold <b>Ctrl</b> and scroll the mouse wheel to zoom.</li><li>Click <b>⛶</b> for a full-screen preview; press <b>Esc</b> or <b>✕</b> to close.</li></ul><p>Zoom only changes what you see. <b>Copy Image</b> always copies the full report at normal size.</p></div></details>
 
@@ -1496,13 +1653,13 @@ const FAQ_V3=`<div class="faq-section-title">Getting Started</div>
 <details class="faq-item"><summary>What is the Live Tracking card on the Dashboard?</summary><div class="faq-answer"><p>It shows the last 5 visits, total visits and unique IPs in the last 72 hours, and refreshes every 30 seconds. A green <b>\u2713 Connected</b> means the central history from all devices is being read. Open the <b>Tracking</b> page for the full list and CSV export.</p></div></details>
 <details class="faq-item"><summary>The preview is too small or too large – what can I do?</summary><div class="faq-answer"><p>Use the zoom controls in the preview title (− / 100% / + / ⛶) or double-click the preview. Click <b>100%</b> to return to normal size.</p></div></details>
 `;
-const FAQ_VER="v11";
+const FAQ_VER="v17";
 function faqInit(){
   const ed=document.getElementById("faqEditor");if(!ed)return;
   let content=lsGet(FAQ_KEY);
   if(lsGet("itbl_faq_ver")!==FAQ_VER){
     if(content&&content!==FAQ_V3)lsSet("itbl_faq_html_backup_prev",content);
-    content=FAQ_V3;lsSet(FAQ_KEY,content);lsSet("itbl_faq_ver",FAQ_VER);
+    content=FAQ_V3;(typeof lsRawSet==="function"?lsRawSet:lsSet)(FAQ_KEY,content);(typeof lsRawSet==="function"?lsRawSet:lsSet)("itbl_faq_ver",FAQ_VER);
   }
   ed.innerHTML=content||FAQ_V3;
   ed.addEventListener("input",()=>{const st=document.getElementById("faqState");if(st)st.textContent="Unsaved changes — password required to confirm";});
@@ -1771,7 +1928,7 @@ function editDrive(){askSettingsPassword(()=>{
 })}
 function renderFlow(){
     const hb=$("copyHttpBtn");
-    if(hb){hb.classList.toggle("done",flow.http.copied);hb.textContent=flow.http.copied?"Copied":"Copy Report";}
+    if(hb){hb.classList.toggle("done",flow.http.copied);hb.textContent=flow.http.copied?"✅ Copied!":"📋 Copy Text Report";}
     const wf=$("workingFiles");
     if(wf){
         const parts=["mno","iptsp"].filter(t=>flow[t].up).map(t=>{const f=flow[t];return t.toUpperCase()+": "+f.name+(f.gen?" - "+(f.records||0).toLocaleString()+" records processed":" (ready to generate)");});
@@ -2008,9 +2165,9 @@ async function generateReport(type){
 }
 function renderReport(type,data){
     const tbody=$(type+"Rows");tbody.innerHTML="";
-    /* Error-only report: success code (1000) is never listed */
-    const sorted=data.counts.filter(c=>c.code!=="1000").sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true}));
-    if(!sorted.length){tbody.innerHTML='<tr><td colspan="4" class="empty-row">No errors found</td></tr>';}
+    /* All status codes, success (1000) included, so the rows add up to Total */
+    const sorted=data.counts.slice().sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true}));
+    if(!sorted.length){tbody.innerHTML='<tr><td colspan="4" class="empty-row">No records found</td></tr>';}
     sorted.forEach(item=>{
         const tr=document.createElement("tr");
         const pct=data.total?(item.count/data.total*100).toFixed(2):"0.00";
@@ -2023,6 +2180,7 @@ function renderReport(type,data){
     });
     $(type+"Total").textContent=data.total.toLocaleString();
     $(type+"Errors").textContent=data.errors.toLocaleString();
+    $(type+"Success").textContent=data.success.toLocaleString();
     $(type+"Period").textContent=formatTimestamp(data.start)+" - "+formatTimestamp(data.end);
     updateReportInformation();
 }
@@ -2057,9 +2215,9 @@ async function createReportCanvas(type){
     const sumW=sum.reduce((x,[l,v])=>x+tw(l+": ",FS)+tw(v,FSB),0)+28*(sum.length-1);
     const reporter=txt(".reporter-name"),status=txt(".report-status");
     const FM="bold 15px "+MONO;
-    const contentW=Math.ceil(Math.max(tableW,tw(company,"bold 14px "+SANS)+(hasLogo?lw+30:0),tw(title,"34px "+SERIF),tw(period,"bold 15px "+SANS),sumW,tw("Report Prepared By: "+reporter,FM),520));
+    const contentW=Math.ceil(Math.max(tableW,tw(company,"bold 14px "+SANS),tw(title,"34px "+SERIF),tw(period,"bold 15px "+SANS),sumW,tw("Report Prepared By: "+reporter,FM),520));
     const W=contentW+PAD*2;
-    const hh=Math.max(lh,20);
+    const hh=(hasLogo?lh+8:0)+20;
     const Ht=PAD+hh+25+44+22+25+24+25+ROWH*(R.length+1)+28+3+15+60+PAD;
     const c=document.createElement("canvas");c.width=W*S;c.height=Ht*S;
     const g=c.getContext("2d");g.scale(S,S);
@@ -2067,18 +2225,15 @@ async function createReportCanvas(type){
     g.strokeStyle="#9a9686";g.lineWidth=2;g.strokeRect(1,1,W-2,Ht-2);
     g.textBaseline="middle";
     let y=PAD;
-    g.fillStyle="#000";g.font="bold 14px "+SANS;g.textAlign="left";g.fillText(company,PAD,y+hh/2);
-    if(hasLogo)g.drawImage(logo,W-PAD-lw,y,lw,lh);
+    if(hasLogo)g.drawImage(logo,PAD,y,lw,lh);
+    g.fillStyle="#000";g.font="bold 14px "+SANS;g.textAlign="left";g.fillText(company,PAD,y+hh-10);
     y+=hh+25;
     g.font="34px "+SERIF;g.fillText(title,PAD,y+22);y+=44;
     g.font="bold 15px "+SANS;g.fillText(period,PAD,y+11);y+=22+25;
-    let x=PAD;
-    sum.forEach(([l,v])=>{g.font=FS;g.fillStyle="#000";g.fillText(l+": ",x,y+12);x+=tw(l+": ",FS);g.font=FSB;g.fillText(v,x,y+12);x+=tw(v,FSB)+28;});
-    y+=24+25;
     const drawRow=(cells,isHead)=>{
         let cx=PAD;
         cells.forEach((t,i)=>{
-            g.fillStyle=isHead?"#ffe680":"#fff";g.fillRect(cx,y,colW[i],ROWH);
+            g.fillStyle=isHead?"#d9f2e0":"#fff";g.fillRect(cx,y,colW[i],ROWH);
             g.strokeStyle="#6b6757";g.lineWidth=1.5;g.strokeRect(cx,y,colW[i],ROWH);
             const right=i>=H.length-2;
             g.font=FT;g.textAlign=right?"right":"left";
@@ -2089,7 +2244,12 @@ async function createReportCanvas(type){
         y+=ROWH;
     };
     drawRow(H,true);R.forEach(r=>drawRow(r,false));
-    y+=28;
+    y+=20;
+    g.textAlign="left";g.fillStyle="#000";
+    let x=PAD;
+    sum.forEach(([l,v])=>{g.font=FS;g.fillStyle="#000";g.fillText(l+": ",x,y+12);x+=tw(l+": ",FS);g.font=FSB;g.fillText(v,x,y+12);x+=tw(v,FSB)+28;});
+    y+=24+14;
+
     g.fillStyle="#15803d";g.fillRect(PAD,y,contentW,3);y+=3+15;
     g.textAlign="left";g.font=FM;
     g.fillStyle="#000";g.fillText("Report Prepared By: "+reporter,PAD,y+15);
@@ -2121,9 +2281,9 @@ function downloadCSV(type){
     const data=reportData[type];
     if(!data){alert("Please generate the report first.");return;}
     const rows=[["Status Code","Error Description","Count","Percentage"]];
-    data.counts.filter(i=>i.code!=="1000").forEach(i=>rows.push([i.code,i.description,i.count,(i.count/data.total*100).toFixed(2)+"%"]));
+    data.counts.forEach(i=>rows.push([i.code,i.description,i.count,(i.count/data.total*100).toFixed(2)+"%"]));
     rows.push([]);
-    rows.push(["Total",data.total],["Error",data.errors],["Report Prepared By",getSelectedReporter()],["Report Status",getStatus(type)],["Monitoring Start",formatTimestamp(data.start)],["Monitoring End",formatTimestamp(data.end)]);
+    rows.push(["Total",data.total],["Success",data.success],["Error",data.errors],["Report Prepared By",getSelectedReporter()],["Report Status",getStatus(type)],["Monitoring Start",formatTimestamp(data.start)],["Monitoring End",formatTimestamp(data.end)]);
     const csv=rows.map(r=>r.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");
     const url=URL.createObjectURL(new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"}));
     const a=document.createElement("a");a.href=url;a.download=type.toUpperCase()+"-DLR-Summary.csv";a.click();
@@ -2150,7 +2310,7 @@ async function legacyCopyImage(canvas){
 function buildDlrText(type){
     const d=reportData[type];if(!d)return "";
     const noDesc=$(type+"Report").classList.contains("no-desc");
-    const sorted=d.counts.filter(c=>c.code!=="1000").sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true}));
+    const sorted=d.counts.slice().sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true}));
     const rows=sorted.map(i=>[i.code,i.description,i.count.toLocaleString(),(d.total?(i.count/d.total*100).toFixed(2):"0.00")+"%"]);
     const head=["Code","Description","Count","Percent"];
     const keep=[0,1,2,3].filter(i=>!(noDesc&&i===1));
@@ -2160,8 +2320,8 @@ function buildDlrText(type){
     const sep=w.map(x=>"-".repeat(x)).join("-+-");
     return ["DLR Report - "+type.toUpperCase(),
         formatTimestamp(d.start)+" - "+formatTimestamp(d.end),"",
-        "Total: "+d.total.toLocaleString()+"   Error: "+d.errors.toLocaleString(),"",
         fmt(all[0]),sep,...all.slice(1).map(fmt),"",
+        "Total: "+d.total.toLocaleString()+"   Error: "+d.errors.toLocaleString(),"",
         "Report Prepared By: "+getSelectedReporter(),"Status  : "+getStatus(type)].join("\n");
 }
 async function copyDlrText(type){
@@ -2295,16 +2455,17 @@ function buildHttpText(){
   const base=getOperators();
   const names=[...base,...Object.keys(h.ops).filter(o=>o!=="UNKNOWN"&&!base.includes(o))];
   if(h.ops.UNKNOWN)names.push("UNKNOWN");
-  const w=Math.max(4,...names.map(n=>n.length));
+  const w=Math.max(2,...names.map(n=>n.length));
   const line=op=>{
     const n=h.ops[op]||0;
     const d=Object.entries(h.opStatus[op]||{}).sort((a,b)=>a[0].localeCompare(b[0],undefined,{numeric:true})).map(([c,v])=>`${c}-${v}`).join(", ");
     return `${op.padEnd(w)} : ${n} hits${n&&withDetail?` (${d})`:""}`;
   };
   const sOv=parseTimestamp($("httpStartOv").value),eOv=parseTimestamp($("httpEndOv").value);
-  return [`${formatTimestampNoMs(sOv||floorMin(h.start))} - ${formatTimestampNoMs(eOv||floorMin(h.end))}`,"",...names.map(line),"",`Report Prepared By: ${getSelectedReporter()}`,`Status  : ${getStatus("http")}`].join("\n");
+  return [`${formatTimestamp(sOv||floorMin(h.start))} - ${formatTimestamp(eOv||floorMin(h.end))}`,"",...names.map(line),"",`Reporter: ${getSelectedReporter()}`,`Status : ${getStatus("http")}`].join("\n");
 }
 function refreshHttpText(){
+  httpResetCopied();
   if(!reportData.http||!reportData.http.ops)return;
   reportData.http.text=buildHttpText();
   $("httpReportPreview").textContent=reportData.http.text;
@@ -2412,16 +2573,38 @@ async function generateHTTPReport(){
 $("httpReportStatus").addEventListener("input",()=>{renderFlow();refreshHttpText();});
 
 /* WhatsApp uses a proportional font; ``` shows the text in monospace so ":" stays aligned */
-function whatsappText(t){return "```"+t+"```";}
+function whatsappText(t){return String(t);}
+function httpMarkCopied(id){const b=$(id);if(!b)return;if(!b.dataset.o)b.dataset.o=b.textContent;b.textContent="✅ Copied!";b.classList.add("http-done")}
+function httpResetCopied(){["copyHttpBtn","copyHttpWaBtn"].forEach(id=>{const b=$(id);if(b&&b.dataset.o){b.textContent=b.dataset.o;b.classList.remove("http-done")}})}
+function httpTextCanvas(text){
+  const lines=String(text).split("\n"),F="bold 15px Consolas,'Courier New',monospace",PAD=18,LH=21,S=2;
+  const c=document.createElement("canvas");let g=c.getContext("2d");g.font=F;
+  const W=Math.ceil(Math.max(320,...lines.map(l=>g.measureText(l).width)))+PAD*2,H=lines.length*LH+PAD*2;
+  c.width=W*S;c.height=H*S;g=c.getContext("2d");g.scale(S,S);g.fillStyle="#fff";g.fillRect(0,0,W,H);
+  g.fillStyle="#111";g.font=F;g.textBaseline="middle";lines.forEach((l,i)=>g.fillText(l,PAD,PAD+i*LH+LH/2));
+  return c;
+}
+async function copyHTTPWhatsApp(){
+  if(!reportData.http){alert("Generate the HTTP report first.");return;}
+  const canvas=httpTextCanvas(reportData.http.text);
+  try{
+    const blob=await new Promise((res,rej)=>canvas.toBlob(x=>x?res(x):rej(Error("Image creation failed")),"image/png"));
+    await itblClipWrite(blob);
+    flow.http.copied=true;renderFlow();httpMarkCopied("copyHttpWaBtn");$("httpMessage").textContent="Copied as an image. Paste it in WhatsApp (Ctrl+V).";logActivity("4xx/5xx report image copied");
+  }catch(e){
+    const a=document.createElement("a");a.href=canvas.toDataURL("image/png");a.download="HTTP-4xx-5xx-Report.png";a.click();
+    $("httpMessage").textContent="Copy was blocked ("+e.message+"). The image was downloaded instead.";
+  }
+}
 async function copyHTTPReport(){
   if(!reportData.http){alert("Generate the HTTP report first.");return;}
-  const ok=await copyTextSmart(whatsappText(reportData.http.text));
-  if(ok){flow.http.copied=true;renderFlow();$("httpMessage").textContent="Copied: 4xx/5xx report copied to clipboard.";logActivity("4xx/5xx report copied");}
+  const ok=await copyTextSmart("```\n"+reportData.http.text+"\n```");
+  if(ok){httpMarkCopied("copyHttpBtn");flow.http.copied=true;renderFlow();$("httpMessage").textContent="Copied: 4xx/5xx report copied to clipboard.";logActivity("4xx/5xx report copied");}
   else $("httpMessage").textContent="Copy failed. Please select and copy the report manually.";
 }
 function downloadHTTPReport(){
   if(!reportData.http){alert("Generate the HTTP report first.");return;}
-  const url=URL.createObjectURL(new Blob([reportData.http.text],{type:"text/plain;charset=utf-8"}));
+  const url=URL.createObjectURL(new Blob([reportData.http.text.replace(/\r?\n/g,"\r\n")],{type:"text/plain;charset=utf-8"}));
   const a=document.createElement("a");a.href=url;a.download="HTTP-4xx-5xx-Report.txt";a.click();
   URL.revokeObjectURL(url);
 }
@@ -2529,7 +2712,7 @@ function hlRefresh(){
  const v=hlGet();
  ["r9HighLimit","r1HighLimit"].forEach(id=>{const e=document.getElementById(id);if(e&&document.activeElement!==e){e.value=v;e.dataset.loaded=String(v)}});
  if(v===_hlSeen)return;_hlSeen=v;
- ["mno","iptsp"].forEach(t=>{try{if(r9State[t])r9Render(t)}catch(e){}try{if(r1State[t])r1Render(t,false)}catch(e){}});
+ ["mno","iptsp"].forEach(t=>{try{if(r9State[t]){if(r9State[t].noted)itblAutoStatus("r9",t);r9Render(t)}}catch(e){}try{if(r1State[t]){if(r1State[t].noted)itblAutoStatus("r1",t);r1Render(t,false)}}catch(e){}});
 }
 window.addEventListener("load",hlRefresh);
 function r9ParseCSV(text){
@@ -2640,7 +2823,7 @@ function r9Render(type){
  const period=d.times.length?r9FormatDate(d.times[0])+' - '+r9FormatDate(d.times[d.times.length-1]):'Time range unavailable';
  const statusVal=r9Esc(r9$(type==='mno'?'r9MnoReportStatus':'r9IptspReportStatus').value||'Normal');
  const head='<div class="report r1-report" style="width:100%;overflow:auto;background:#fff"><div class="report-header" style="margin-bottom:8px;justify-content:flex-start"><div class="r9-report-brand"><img class="r9-report-logo" src="'+LOGO_SRC+'" alt="Infozillion Teletech BD logo"><div class="r9-report-brand-text"><strong>INFOZILLION TELETECH BD LTD.</strong><span>SERVICE ASSURANCE DEPARTMENT</span></div></div></div><h2>9xxx Error Report — '+type.toUpperCase()+'</h2><div class="period">'+period+'</div>';
- const hn=d.noted?r9HighNote(type):'';const foot='<div class="report-meta">Report Prepared By: '+r9Esc(r9GetReporter())+'<br>Status: '+statusVal+(hn?'<br>Note: '+r9Esc(hn).replace(/\n/g,'<br>'):'')+'</div></div>';
+ const hn=d.noted?r9HighNote(type):'';const foot='<div class="report-meta">Report Prepared By: '+r9Esc(r9GetReporter())+'<br>Status: '+(hn?'<span class="r9-anom">'+r9Esc(hn).replace(/\n/g,'<br>')+'</span>':statusVal)+'</div></div>';
  let html;
  if(cfg.type==='summary'){
   html=head+'<table><thead><tr><th>Code</th><th>Message</th><th>Solution</th><th>Count</th><th>%</th></tr></thead><tbody>';
@@ -2649,7 +2832,7 @@ function r9Render(type){
  }else{
   const clients=Object.keys(d.map).sort((a,b)=>a.localeCompare(b));
   const showD=cfg.showDesc==='yes';
-  html=head+'<table><thead><tr><th>Count of '+r9Esc(cfg.cCode)+'</th><th colspan="'+d.order.length+'">Column Labels</th><th>Grand Total</th></tr><tr><th>Row Labels</th>'+d.order.map(c=>'<th>'+r9Esc(c)+(showD&&mp[c]?'<br><small style="font-weight:400">'+r9Esc(mp[c].msg)+'</small>':'')+'</th>').join('')+'<th>Grand Total</th></tr></thead><tbody>';
+  html=head+'<table><thead><tr><th>Count of '+r9Esc(cfg.cCode)+'</th><th class="r9-cl" colspan="'+(d.order.length+1)+'">Column Labels</th></tr><tr><th>Row Labels</th>'+d.order.map(c=>'<th>'+r9Esc(c)+(showD&&mp[c]?'<br><small style="font-weight:400">'+r9Esc(mp[c].msg)+'</small>':'')+'</th>').join('')+'<th>Grand Total</th></tr></thead><tbody>';
   const sums={};d.order.forEach(c=>sums[c]=0);
   clients.forEach(client=>{let sum=0;html+='<tr><th>'+r9Esc(client)+'</th>';d.order.forEach(c=>{const n=d.map[client][c]||0;sum+=n;sums[c]+=n;html+='<td style="text-align:right">'+(n||'')+'</td>'});html+='<td style="text-align:right">'+sum+'</td></tr>'});
   html+='<tr><th>Grand Total</th>'+d.order.map(c=>'<th style="text-align:right">'+sums[c]+'</th>').join('')+'<th style="text-align:right">'+d.total+'</th></tr></tbody></table>'+foot;
@@ -2821,7 +3004,7 @@ function r9CopyText(type){
  const fmt=dt=>{const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];const p=n=>String(n).padStart(2,'0');return months[dt.getMonth()]+' '+p(dt.getDate())+', '+dt.getFullYear()+' @ '+p(dt.getHours())+':'+p(dt.getMinutes())+':'+p(dt.getSeconds())+'.'+String(dt.getMilliseconds()).padStart(3,'0')};
  const status=(r9$(type==='mno'?'r9MnoReportStatus':'r9IptspReportStatus')?.value||'Normal').trim();
  const reporter=r9GetReporter()==='Not specified'?'':r9GetReporter();
- const content=prefix+',\n'+fmt(d.times[0])+' - '+fmt(d.times[d.times.length-1])+'\n\nReport Prepared By: '+reporter+'\nStatus  : '+status;
+ const content=prefix+',\n'+fmt(d.times[0])+' - '+fmt(d.times[d.times.length-1])+'\n\nReport Prepared By: '+reporter+'\nStatus  : '+((d.noted&&r9HighNote(type))||status);
  const fallback=()=>{const ta=document.createElement('textarea');ta.value=content;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}ta.remove();if(!ok)window.prompt('Copy this text:',content);return ok};
  try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(content).then(()=>{const st=r9$(type==='mno'?'r9MnoUploadStatus':'r9IptspUploadStatus');if(st)st.textContent='✓ '+prefix+' text copied.'}).catch(()=>{fallback()})}else fallback();}
  catch(_){fallback()}
@@ -2835,7 +3018,7 @@ async function r9CopyImage(type){
   try{logActivity('9xxx '+type.toUpperCase()+' image copied');renderFlow()}catch(_){}
  });
 }
-async function r9Generate(type){if(!r9State[type])return alert('Upload the '+type.toUpperCase()+' CSV first.');r9State[type].noted=true;r9Render(type);r9MarkBtn(type,'gen','Generated ✓');r9Flow[type].gen=true;const generatedDlBtn=r9$(type==='mno'?'r9MnoDownloadGeneratedBtn':'r9IptspDownloadGeneratedBtn');if(generatedDlBtn){generatedDlBtn.disabled=false;generatedDlBtn.textContent='↓ Download Original CSV';}const backupName=r9RenamedFileName(type);if(backupName){try{await saveToDriveBackup(backupName,r9State[type].file,'9xxx '+type.toUpperCase(),r9State[type].backupId);}catch(e){console.warn('Drive Backup save failed:',e);}}try{logActivity('9xxx '+type.toUpperCase()+' report generated');renderFlow()}catch(_){};const st=r9$(type==='mno'?'r9MnoUploadStatus':'r9IptspUploadStatus');if(st)st.textContent='Report generated ✓ · Original CSV remains unchanged'+(backupName?' · Original CSV saved to Drive Backup':'');await refreshDriveBackup()}
+async function r9Generate(type){if(!r9State[type])return alert('Upload the '+type.toUpperCase()+' CSV first.');r9State[type].noted=true;itblAutoStatus('r9',type);r9Render(type);r9MarkBtn(type,'gen','Generated ✓');r9Flow[type].gen=true;const generatedDlBtn=r9$(type==='mno'?'r9MnoDownloadGeneratedBtn':'r9IptspDownloadGeneratedBtn');if(generatedDlBtn){generatedDlBtn.disabled=false;generatedDlBtn.textContent='↓ Download Original CSV';}const backupName=r9RenamedFileName(type);if(backupName){try{await saveToDriveBackup(backupName,r9State[type].file,'9xxx '+type.toUpperCase(),r9State[type].backupId);}catch(e){console.warn('Drive Backup save failed:',e);}}try{logActivity('9xxx '+type.toUpperCase()+' report generated');renderFlow()}catch(_){};const st=r9$(type==='mno'?'r9MnoUploadStatus':'r9IptspUploadStatus');if(st)st.textContent='Report generated ✓ · Original CSV remains unchanged'+(backupName?' · Original CSV saved to Drive Backup':'');await refreshDriveBackup()}
 
 function r9AutoStatus(type){
  const d=r9State[type];if(!d)return;
@@ -3003,6 +3186,7 @@ function r1ReporterNames(){const settings=getSettings();return {names:settings.r
 function r1InitReporter(){const {names,selected}=r1ReporterNames(),grid=r1$("r1ReporterGrid");if(!grid)return;grid.innerHTML="";for(let i=0;i<11;i++){const item=document.createElement("div");item.className="reporter-item";item.innerHTML=`<input type="checkbox" name="r1ReporterSelect" value="${i}" aria-label="Select reporter"><input type="text" class="reporter-name-input" placeholder="Person ${i+1}" aria-label="Person ${i+1} name">`;const cb=item.querySelector('input[type="checkbox"]'),inp=item.querySelector('input[type="text"]');inp.value=names[i]||"";cb.checked=selected===i;cb.addEventListener("change",()=>{if(cb.checked)grid.querySelectorAll('input[type="checkbox"]').forEach(x=>{if(x!==cb)x.checked=false});r1SaveReporter()});inp.addEventListener("input",r1SaveReporter);grid.appendChild(item)}r1UpdateReporterDisplay()}
 function r1GetReporter(){const cb=r1$("r1ReporterGrid")?.querySelector('input[name="r1ReporterSelect"]:checked');if(!cb)return "Not specified";return cb.closest(".reporter-item").querySelector('input[type="text"]').value.trim()||"Name not entered"}
 function r1SaveReporter(){const grid=r1$("r1ReporterGrid");if(!grid)return;const names=[...grid.querySelectorAll(".reporter-name-input")].map(x=>x.value),cb=grid.querySelector('input[name="r1ReporterSelect"]:checked'),selected=cb?Number(cb.value):-1,settings=getSettings();settings.reporterNames=names;settings.selectedReporter=selected;lsSet("opshubDLRSettings_v2",JSON.stringify(settings));r1UpdateReporterDisplay();const g9=r9$("r9ReporterGrid");if(g9){[...g9.querySelectorAll(".reporter-name-input")].forEach((x,i)=>x.value=names[i]||"");[...g9.querySelectorAll('input[name="r9ReporterSelect"]')].forEach(x=>x.checked=Number(x.value)===selected)}["mno","iptsp"].forEach(t=>{if(r1State[t])r1Render(t,false)})}
+function r1NoteRaw(d){const mapping=r1ParseMap(r1GetCfg().mapping),lim=hlGet(),byCl={},L=[];d.selected.forEach(x=>{const c=x.client||"null",o=byCl[c]=byCl[c]||{t:0,codes:{}};o.t++;if(x.code!=="null")o.codes[x.code]=(o.codes[x.code]||0)+1});Object.entries(byCl).filter(([,o])=>o.t>lim).sort((a,b)=>b[1].t-a[1].t).forEach(([cl,o])=>Object.entries(o.codes).sort((a,b)=>b[1]-a[1]).forEach(([c,n])=>L.push(cl+"- "+c+" "+(mapping[c]||"Unknown Error Code")+"= "+n.toLocaleString("en-US"))));return L}
 function r1UpdateReporterDisplay(){const el=r1$("r1ReporterDisplay");if(el)el.textContent="Report Prepared By: "+r1GetReporter()}
 function r1SaveStatuses(){try{localStorage.setItem("r1Statuses",JSON.stringify({mno:r1$("r1MnoReportStatus").value,iptsp:r1$("r1IptspReportStatus").value}))}catch(e){}["mno","iptsp"].forEach(t=>{if(r1State[t])r1Render(t,false)})}
 function r1Name(type){const d=r1State[type],dt=d&&d.times.length?d.times[0]:new Date();const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hourCycle:"h23"}).formatToParts(dt);const v=Object.fromEntries(parts.map(x=>[x.type,x.value]));return `X1_${type==="mno"?"M":"I"}_${v.year}${v.month}${v.day}_${v.hour}.csv`}
@@ -3024,8 +3208,8 @@ function r1Render(type,generated=true){
     d.selected.forEach(x=>{const g=nm(x.gateway),c=nm(x.client),k=x.code;gwSet[g]=1;(gwCodes[g]=gwCodes[g]||{})[k]=1;clients[c]=1;((cnt[c]=cnt[c]||{})[g]=cnt[c][g]||{})[k]=(cnt[c][g][k]||0)+1});
     const gws=Object.keys(gwSet).sort((a,b)=>a.toLowerCase().localeCompare(b.toLowerCase())),cl=Object.keys(clients).sort(),
       codesOf=g=>Object.keys(gwCodes[g]).sort((a,b)=>a==="null"?1:b==="null"?-1:Number(a)-Number(b)),desc=cfg.showDesc==="yes";
-    h+='<div class="dy-scroll"><table class="x1-table"><thead><tr><th class="corner x1-c x1-top"></th>'+gws.map(g=>'<th colspan="'+(codesOf(g).length+1)+'">'+r9Esc(g)+'</th>').join("")+'<th class="x1-gt x1-top"></th></tr><tr>'
-      +'<th class="corner x1-c x1-bot">Count of ansResponseCode</th>'+gws.map(g=>codesOf(g).map(c=>'<th class="sub">'+r9Esc(c)+(desc&&mapping[c]?'<small>'+r9Esc(mapping[c])+'</small>':'')+'</th>').join("")+'<th class="sub">'+r9Esc(g)+' Total</th>').join("")+'<th class="x1-gt x1-bot">Grand Total</th></tr></thead><tbody>';
+    h+='<div class="dy-scroll"><table class="x1-table"><thead><tr><th class="corner x1-c x1-top">Count of ansResponseCode</th>'+gws.map(g=>'<th colspan="'+(codesOf(g).length+1)+'">'+r9Esc(g)+'</th>').join("")+'<th class="x1-gt x1-top">Grand Total</th></tr><tr>'
+      +'<th class="corner x1-c x1-bot">Row Labels</th>'+gws.map(g=>codesOf(g).map(c=>'<th class="sub">'+r9Esc(c)+(desc&&mapping[c]?'<small>'+r9Esc(mapping[c])+'</small>':'')+'</th>').join("")+'<th class="sub">'+r9Esc(g)+' Total</th>').join("")+'<th class="x1-gt x1-bot"></th></tr></thead><tbody>';
     const colSum={},gwSum={};let grand=0;
     cl.forEach(c=>{let rt=0;h+='<tr><th>'+r9Esc(c)+'</th>';
       gws.forEach(g=>{let gt=0;codesOf(g).forEach(k=>{const n=(cnt[c][g]||{})[k]||0;gt+=n;colSum[g+"|"+k]=(colSum[g+"|"+k]||0)+n;h+='<td class="n">'+(n||"")+'</td>'});gwSum[g]=(gwSum[g]||0)+gt;rt+=gt;h+='<td class="n gt">'+(gt||"")+'</td>'});
@@ -3035,15 +3219,15 @@ function r1Render(type,generated=true){
   const byCl={};d.selected.forEach(x=>{const o=byCl[nm(x.client)]=byCl[nm(x.client)]||{t:0,codes:{}};o.t++;if(x.code!=="null")o.codes[x.code]=(o.codes[x.code]||0)+1});
   const lim=hlGet(),noteLines=[];
   Object.entries(byCl).filter(([,o])=>o.t>lim).sort((a,b)=>b[1].t-a[1].t).forEach(([cl,o])=>Object.entries(o.codes).sort((a,b)=>b[1]-a[1]).forEach(([c,n])=>noteLines.push(r9Esc(cl+"- "+c+" "+(mapping[c]||"Unknown Error Code")+"= "+n.toLocaleString("en-US")))));
-  const highNote=d.noted&&noteLines.length?'<br><span class="high-count-note">Note: '+noteLines.join("<br>")+'</span>':'';
-  h+='<div class="x1-foot"><b>Reporter:</b> '+r9Esc(rep==="Not specified"?"":rep)+'<br><b>Status :</b> <span class="x1-status">'+status+'</span>'+highNote+'</div></div>';
+  const anom=d.noted&&noteLines.length;
+  h+='<div class="x1-foot"><b>Reporter:</b> '+r9Esc(rep==="Not specified"?"":rep)+'<br><b>Status :</b> <span class="x1-status'+(anom?' x1-anom':'')+'">'+(anom?noteLines.join("<br>"):status)+'</span></div></div>';
   r1$(type==="mno"?"r1MnoPreview":"r1IptspPreview").innerHTML=h;
   if(generated)r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus").textContent="Report generated ✓";
 }
-async function r1Generate(type){const d=r1State[type];if(!d)return alert("Upload the "+type.toUpperCase()+" CSV first.");d.noted=true;["image","text"].forEach(k=>{const id="r1"+(type==="mno"?"Mno":"Iptsp")+(k==="image"?"CopyImageBtn":"CopyTextBtn"),b=r1$(id);if(b&&b.dataset.originalLabel){b.textContent=b.dataset.originalLabel;b.classList.remove("done")}});r1Render(type,true);const name=r1Name(type),st=r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus");try{await saveToDriveBackup(name,d.file,"1xxx "+type.toUpperCase(),d.backupId);st.textContent="Report generated ✓ · Original CSV saved unchanged (uploaded file bytes) to Drive Tool as "+name;await refreshDriveBackup()}catch(e){st.textContent="Report generated ✓ · Drive backup failed: "+e.message}try{logActivity("1xxx "+type.toUpperCase()+" report generated")}catch(e){}}
+async function r1Generate(type){const d=r1State[type];if(!d)return alert("Upload the "+type.toUpperCase()+" CSV first.");d.noted=true;itblAutoStatus("r1",type);["image","text"].forEach(k=>{const id="r1"+(type==="mno"?"Mno":"Iptsp")+(k==="image"?"CopyImageBtn":"CopyTextBtn"),b=r1$(id);if(b&&b.dataset.originalLabel){b.textContent=b.dataset.originalLabel;b.classList.remove("done")}});r1Render(type,true);const name=r1Name(type),st=r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus");try{await saveToDriveBackup(name,d.file,"1xxx "+type.toUpperCase(),d.backupId);st.textContent="Report generated ✓ · Original CSV saved unchanged (uploaded file bytes) to Drive Tool as "+name;await refreshDriveBackup()}catch(e){st.textContent="Report generated ✓ · Drive backup failed: "+e.message}try{logActivity("1xxx "+type.toUpperCase()+" report generated")}catch(e){}}
 function r1DownloadCSV(type){const d=r1State[type];if(!d)return alert("Upload the "+type.toUpperCase()+" CSV first.");const name=r1Name(type),url=URL.createObjectURL(d.file),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(url);a.remove()},1200);const b=r1$(type==="mno"?"r1MnoDownloadBtn":"r1IptspDownloadBtn");b.textContent="✓ Original CSV Downloaded";b.classList.add("done")}
 function r1SetCopied(type,kind,label){const id="r1"+(type==="mno"?"Mno":"Iptsp")+(kind==="image"?"CopyImageBtn":"CopyTextBtn"),b=r1$(id);if(!b)return;if(!b.dataset.originalLabel)b.dataset.originalLabel=b.textContent;b.textContent=label;b.classList.add("done");}
-function r1CopyText(type){const d=r1State[type];if(!d)return alert("Upload the "+type.toUpperCase()+" CSV first.");if(!d.times.length)return alert("No valid timestamp found in the CSV.");const prefix=type.toUpperCase(),fmt=dt=>{const months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=n=>String(n).padStart(2,"0");return months[dt.getMonth()]+" "+p(dt.getDate())+", "+dt.getFullYear()+" @ "+p(dt.getHours())+":"+p(dt.getMinutes())+":"+p(dt.getSeconds())+"."+String(dt.getMilliseconds()).padStart(3,"0")},reporter=r1GetReporter()==="Not specified"?"":r1GetReporter(),status=(r1$(type==="mno"?"r1MnoReportStatus":"r1IptspReportStatus").value||"Normal").trim(),content=prefix+",\n"+fmt(d.times[0])+" - "+fmt(d.times[d.times.length-1])+"\n\nReport Prepared By: "+reporter+"\nStatus  : "+status;copyTextSmart(content).then(ok=>{const st=r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus");if(ok){r1SetCopied(type,"text","✅ Copied!");st.textContent="✓ "+prefix+" text copied.";}else st.textContent="Could not copy text.";});}
+function r1CopyText(type){const d=r1State[type];if(!d)return alert("Upload the "+type.toUpperCase()+" CSV first.");if(!d.times.length)return alert("No valid timestamp found in the CSV.");const prefix=type.toUpperCase(),fmt=dt=>{const months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=n=>String(n).padStart(2,"0");return months[dt.getMonth()]+" "+p(dt.getDate())+", "+dt.getFullYear()+" @ "+p(dt.getHours())+":"+p(dt.getMinutes())+":"+p(dt.getSeconds())+"."+String(dt.getMilliseconds()).padStart(3,"0")},reporter=r1GetReporter()==="Not specified"?"":r1GetReporter(),status=(r1$(type==="mno"?"r1MnoReportStatus":"r1IptspReportStatus").value||"Normal").trim(),content=prefix+",\n"+fmt(d.times[0])+" - "+fmt(d.times[d.times.length-1])+"\n\nReport Prepared By: "+reporter+"\nStatus  : "+((d.noted&&r1NoteRaw(d).join("\n"))||status);copyTextSmart(content).then(ok=>{const st=r1$(type==="mno"?"r1MnoUploadStatus":"r1IptspUploadStatus");if(ok){r1SetCopied(type,"text","✅ Copied!");st.textContent="✓ "+prefix+" text copied.";}else st.textContent="Could not copy text.";});}
 /* ===== Shared report-image helpers: tight crop (no blank sides), sane size, focus-safe clipboard ===== */
 function itblReportWidth(el){
   try{const t=el.querySelector("table"),cs=getComputedStyle(el),pad=(parseFloat(cs.paddingLeft)||0)+(parseFloat(cs.paddingRight)||0);
@@ -3169,7 +3353,7 @@ function r1ImgScale(el){try{const t=el.querySelector("table"),W=Math.max(el.scro
 function r1FolderUrl(){const v=(localStorage.getItem("r9DriveFolderLink")||"").trim();return /^https:\/\//i.test(v)?v:""}
 function r1OpenFolder(){const url=r1FolderUrl();if(!url)return alert("Set the Google Drive folder link from the Drive Tool first.");window.open(url,"_blank","noopener")}
 function r1UploadBoth(){const missing=["mno","iptsp"].filter(t=>!r1State[t]||!r1State[t].file);if(missing.length)return alert("Please upload both 1xxx MNO and IPTSP CSV files first. Missing: "+missing.map(x=>x.toUpperCase()).join(" and ")+".");const folder=r1FolderUrl();if(folder)window.open(folder,"_blank","noopener");const download=(type)=>{const d=r1State[type],name=r1Name(type),url=URL.createObjectURL(d.file),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(url);a.remove()},1500);return name};const first=download("mno");setTimeout(()=>{const second=download("iptsp");r1$("r1BothStatus").textContent=(folder?"Google Drive folder opened. ":"⚠ Set the Drive folder link in Drive Tool. ")+"Downloaded: "+first+" and "+second+". Drop both files into the opened folder."},350)}
-function r1InitPage(){r1LoadCfgUI();r1InitReporter();try{const st=JSON.parse(localStorage.getItem("r1Statuses")||"{}");if(st.mno)r1$("r1MnoReportStatus").value=st.mno;if(st.iptsp)r1$("r1IptspReportStatus").value=st.iptsp}catch(e){}r1UpdateAutoNames()}
+function r1InitPage(){r1LoadCfgUI();r1InitReporter();try{const st=JSON.parse(localStorage.getItem("r1Statuses")||"{}");if(st.mno&&st.mno!=="High Alert")r1$("r1MnoReportStatus").value=st.mno;if(st.iptsp&&st.iptsp!=="High Alert")r1$("r1IptspReportStatus").value=st.iptsp}catch(e){}r1UpdateAutoNames()}
 window.addEventListener("load",()=>{try{r1InitPage()}catch(e){}});
 
 
@@ -3406,7 +3590,7 @@ function syncToast(t,ok){
   d.style.cssText="position:fixed;right:16px;bottom:16px;z-index:100000;padding:10px 14px;border-radius:10px;font-size:13px;font-weight:700;color:#fff;background:"+(ok?"#16834a":"#b45309");
   document.body.appendChild(d);setTimeout(()=>d.remove(),3500);
 }
-const SYNC_EXCLUDE=/^(itblCentralUrl|itblCentralSheet|itblTrackHistory|itblSettingsPassword|itblDriveFixedVer|itbl_faq_ver|itbl_faq_html_backup_prev|itblDriveDownloadedMap|itblDriveUploadedMap|r9DriveEndpointV2|itblLastSync)$/;
+const SYNC_EXCLUDE=/^(itblCentralUrl|itblCentralSheet|itblTrackHistory|itblSettingsPassword|itblDriveFixedVer|itbl_faq_ver|itbl_faq_html_backup_prev|itblDriveDownloadedMap|itblDriveUploadedMap|r9DriveEndpointV2|itblLastSync|itblSession|itblResetCode|itblLoginFail|itblSetPwReset)$/;
 function isShared(k){return !!k&&!SYNC_EXCLUDE.test(k)&&!/uploaded/i.test(k)}
 function centralPw(){return window.__itblPw||lsGet(SETTINGS_PASSWORD_KEY)||SETTINGS_PASSWORD}
 let _ccState="off",_ccAt=0;
@@ -3443,8 +3627,9 @@ async function syncShared(allowReload){
     if(e.v===""){if(cur!==null){_lsRem.call(localStorage,k);changed=true}}
     else if(cur!==e.v){_lsSet.call(localStorage,k,e.v);changed=true}
   })}finally{_syncApplying=false}
+  try{itblFixSession()}catch(e){}
   if(!changed){try{sessionStorage.removeItem("itblSyncReloads")}catch(e){}return true}
-  try{maintRenderBanner();maintInit()}catch(e){}
+  try{maintRenderBanner();maintInit()}catch(e){}try{paintAvatar()}catch(e){}try{faqRefreshFromStore()}catch(e){}
   try{dlogInitUrl();dlogRefresh()}catch(e){}
   if(allowReload){let n=0;try{n=+sessionStorage.getItem("itblSyncReloads")||0}catch(e){}
     if(n<2){try{sessionStorage.setItem("itblSyncReloads",String(n+1))}catch(e){}location.reload()}}
@@ -3781,7 +3966,7 @@ function a2pUploadFiles(files){
   mp$("a2pFile").value="";
 }
 async function a2pRender(){
-  const list=mp$("a2pList"),q=(mp$("a2pSearch").value||"").trim().toLowerCase();let items=[];
+  const list=mp$("a2pList");if(!list)return;const q=((mp$("a2pSearch")||{}).value||"").trim().toLowerCase();let items=[];
   try{items=await a2pAll()}catch(e){list.innerHTML='<div class="file-status">Storage unavailable: '+escapeHTML(e.message)+"</div>";return}
   const f=items.filter(x=>!q||x.name.toLowerCase().includes(q)||(x.text||"").toLowerCase().includes(q)),ic={docx:"📄",doc:"📄",xlsx:"📊",xls:"📊",csv:"📊",pdf:"📕"};
   list.innerHTML=f.length?f.map(x=>'<div class="a2p-item'+(x.id===a2pOpenId?" on":"")+'" onclick="a2pView(\''+x.id+'\')"><span class="a2p-ic">'+(ic[x.kind]||"📎")+'</span><span class="a2p-nm"><b>'+escapeHTML(x.name)+'</b> '+(x.builtin?'<span class="trk-tag">📌 Permanent</span>':'<span class="trk-tag">✓ Uploaded</span>')+'<small>'+fmtSize(x.size)+(x.builtin?" · built-in · opens automatically":" · saved "+new Date(x.savedAt).toLocaleString())+'</small></span><button class="btn small secondary" title="Download" onclick="event.stopPropagation();a2pDownload(\''+x.id+'\')">↓</button>'+(x.builtin?'':'<button class="btn small secondary" title="Delete" onclick="event.stopPropagation();a2pRemove(\''+x.id+'\')">🗑</button>')+'</div>').join(""):'<div class="file-status">'+(items.length?"No matching file.":"No A2P Error Analysis file yet. Upload a Word, Excel or PDF file — it is read and saved automatically.")+"</div>";
@@ -3791,7 +3976,7 @@ async function a2pView(id){
   const it=(await a2pAll()).find(x=>x.id===id);if(!it){box.innerHTML="";return}
   let body;if(it.kind==="pdf"){a2pUrl=URL.createObjectURL(new Blob([it.blob],{type:"application/pdf"}));body='<iframe class="a2p-pdf" src="'+a2pUrl+'" title="'+escapeHTML(it.name)+'"></iframe>'}else body='<div class="a2p-doc">'+(it.html||'<p class="small-note">No readable content.</p>')+"</div>";
   box.innerHTML='<div class="a2p-vh"><b>'+escapeHTML(it.name)+'</b><span class="small-note" style="margin:0">'+fmtSize(it.size)+(it.builtin?" · 📌 permanent":" · auto-saved ✓")+"</span></div>"+body;
-  const q=(mp$("a2pSearch").value||"").trim();if(q&&it.kind!=="pdf")a2pHighlight(box.querySelector(".a2p-doc"),q);
+  const q=((mp$("a2pSearch")||{}).value||"").trim();if(q&&it.kind!=="pdf")a2pHighlight(box.querySelector(".a2p-doc"),q);
   a2pRender();
 }
 function a2pHighlight(root,q){if(!root||!q)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),hits=[];let n;while((n=w.nextNode()))if(n.nodeValue.toLowerCase().includes(q.toLowerCase()))hits.push(n);hits.forEach(n=>{const s=n.nodeValue,i=s.toLowerCase().indexOf(q.toLowerCase()),sp=document.createElement("span");sp.innerHTML=escapeHTML(s.slice(0,i))+"<mark>"+escapeHTML(s.slice(i,i+q.length))+"</mark>"+escapeHTML(s.slice(i+q.length));n.replaceWith(...sp.childNodes)});const m=root.querySelector("mark");if(m)m.scrollIntoView({block:"center"})}
@@ -3814,23 +3999,24 @@ const _dyRenderV1=dyRender;dyRender=function(t,g){_dyRenderV1(t,g);try{renderGra
 
 </script>
 <script>
-/* v5: compact 1xxx / 9xxx preview cards — auto-fit to the card width, no scrolling */
-const PV_FIT_IDS=["r1MnoPreview","r1IptspPreview","r9MnoPreview","r9IptspPreview"];
+/* previews fit inside one screen by default; zoom buttons enlarge them */
+const PV_FIT_IDS=["r1MnoPreview","r1IptspPreview","r9MnoPreview","r9IptspPreview","dyMnoPreview","dyIptspPreview","mpOut","mnoReport","iptspReport"];
+const pvBox=id=>{const e=document.getElementById(id);return e&&/Report$/.test(id)?e.parentElement:e};
 function fitPreview(id){
-  const el=document.getElementById(id);if(!el)return;if(el.dataset.pzZ&&el.dataset.pzZ!=="1")return;el.style.zoom="";
-  const rep=el.querySelector(".report");if(!rep||!el.offsetParent)return;
-  const tbl=rep.querySelector("table"),avail=el.clientWidth;if(!tbl||!avail)return;
-  const natW=Math.max(rep.scrollWidth,tbl.offsetWidth+64),natH=rep.scrollHeight;
-  const wFit=Math.min(1,avail/natW),hFit=(window.innerHeight*0.9)/natH,z=Math.min(1,wFit,Math.max(0.6,hFit));
-  if(z<0.995)el.style.zoom=Math.max(0.4,z).toFixed(3);
+  const el=pvBox(id);if(!el||(el.dataset.pzZ&&el.dataset.pzZ!=="1"))return;el.style.zoom="";
+  const rep=el.querySelector(".report,.dy-report,.mp-report");if(!rep||!el.offsetParent||!el.clientWidth)return;
+  const natW=Math.max(rep.scrollWidth,...[...rep.querySelectorAll("table")].map(t=>t.offsetWidth+56)),natH=el.scrollHeight;
+  const z=Math.min(1,el.clientWidth/natW,(window.innerHeight-130)/natH);
+  if(z<0.995)el.style.zoom=Math.max(0.35,z).toFixed(3);
 }
 function fitAll(){PV_FIT_IDS.forEach(fitPreview)}
 let _fitT=0;const fitSoon=()=>{cancelAnimationFrame(_fitT);_fitT=requestAnimationFrame(fitAll)};
-PV_FIT_IDS.forEach(id=>{const el=document.getElementById(id);if(el)new MutationObserver(fitSoon).observe(el,{childList:true})});
+PV_FIT_IDS.forEach(id=>{const el=pvBox(id);if(el)new MutationObserver(fitSoon).observe(el,{childList:true,subtree:true})});
 window.addEventListener("resize",fitSoon);
-["r1CopyImage","r9CopyImage"].forEach(n=>{const f=window[n];if(typeof f!=="function")return;window[n]=async function(type){const id=n.slice(0,2)+(type==="mno"?"Mno":"Iptsp")+"Preview",el=document.getElementById(id);if(el)el.style.zoom="";try{return await f.apply(this,arguments)}finally{fitSoon()}}});
+/* capture images at natural size */
+if(typeof itblCaptureReport==="function"){const cap=itblCaptureReport;itblCaptureReport=async function(el,preview){if(preview)preview.style.zoom="";try{return await cap.apply(this,arguments)}finally{fitSoon()}}}
 const _showPageFit=showPage;showPage=function(k){_showPageFit(k);setTimeout(fitAll,60)};
-
+const _tabFit=switchReportTab;switchReportTab=function(){const r=_tabFit.apply(this,arguments);setTimeout(fitAll,60);return r};
 
 </script>
 <style>
@@ -3845,6 +4031,39 @@ const _showPageFit=showPage;showPage=function(k){_showPageFit(k);setTimeout(fitA
 section.card.pz-full{position:fixed!important;inset:0;z-index:99999;margin:0!important;border-radius:0;display:flex;flex-direction:column;background:#fff;overflow:hidden}
 section.card.pz-full .pz-viewport{flex:1;min-height:0;max-height:none!important}
 @media(max-width:600px){.pz-hint{display:none}}
+/* ===== Login gate + Profile Settings ===== */
+html.itbl-locked .app{display:none!important}
+#itblAuth{position:fixed;inset:0;z-index:100000;background:linear-gradient(135deg,#f5f3ec,#e6efe3);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+#itblAuth .au-card{background:#fff;border:2px solid #15803d;border-radius:14px;padding:24px 26px;width:min(94vw,400px);box-shadow:0 10px 40px rgba(0,0,0,.18)}
+#itblAuth .au-logo{display:block;margin:0 auto 10px;height:56px;max-width:220px;object-fit:contain}
+#itblAuth h2{margin:0 0 4px;text-align:center;font-size:20px;color:#111}
+#itblAuth .au-sub{text-align:center;color:#555;font-size:12.5px;margin:0 0 14px}
+#itblAuth label{display:block;font-size:12px;font-weight:700;margin:10px 0 4px;color:#111}
+#itblAuth input[type=text],#itblAuth input[type=email],#itblAuth input[type=tel],#itblAuth input[type=password]{width:100%;box-sizing:border-box;padding:10px;border:1px solid #bdb9aa;border-radius:8px;font-size:14px}
+#itblAuth .au-msg{min-height:18px;margin:10px 0 2px;font-size:12.5px;color:#b91c1c}#itblAuth .au-msg.ok{color:#166534}
+#itblAuth .au-btn{width:100%;margin-top:10px;padding:11px;border:0;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:14px;cursor:pointer}
+#itblAuth .au-btn.sec{background:#fff;color:#15803d;border:1.5px solid #15803d}
+#itblAuth .au-btn:disabled{opacity:.6;cursor:wait}
+#itblAuth .au-link{background:none;border:0;color:#15803d;font-weight:700;cursor:pointer;font-size:12.5px;padding:4px 0;text-decoration:underline}
+#itblAuth .au-row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px;flex-wrap:wrap}
+#itblAuth .au-row label{margin:0;font-weight:600;display:flex;gap:6px;align-items:center}
+#itblAuth .au-or{text-align:center;font-size:11px;color:#777;margin:10px 0 0}
+.user-chip{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700}
+.user-chip .btn{padding:5px 10px;font-size:12px}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.pf-code{background:#111;color:#d1fae5;font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:12px;border-radius:8px;max-height:260px;overflow:auto;white-space:pre;margin:8px 0}
+.pf-out{background:#f8fafc;border:1px solid #d6d3c8;border-radius:8px;padding:10px;font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-all;min-height:40px;margin-top:8px}
+.pf-out.ok{border-color:#16a34a;background:#f0fdf4}.pf-out.bad{border-color:#dc2626;background:#fef2f2}
+.pf-msg{min-height:18px;font-size:12.5px;margin:6px 0;color:#b91c1c}.pf-msg.ok{color:#166534}
+.pf-field label{display:block;font-size:12px;font-weight:700;margin:8px 0 3px}.pf-field input,.pf-field select{width:100%;box-sizing:border-box;padding:8px;border:1px solid #bdb9aa;border-radius:7px;font-size:13px}
+
+/* 9xxx header: "Column Labels" starts right after "Count of" (no centred blank gap) */
+#page-r9 .report th.r9-cl{text-align:left!important}
+.r9-anom{color:#b45309;font-weight:900}
+.x1-status.x1-anom{color:#9a3412;background:#ffedd5;display:inline-block;line-height:1.6}
+/* DLR card: light-green header (no yellow), logo on the left */
+#mnoReport th,#iptspReport th{background:#d9f2e0!important}
+#mnoReport .report-header,#iptspReport .report-header{justify-content:flex-start;gap:16px}
 </style>
 <script>
 (function(){
@@ -3858,7 +4077,7 @@ section.card.pz-full .pz-viewport{flex:1;min-height:0;max-height:none!important}
     const vp=document.createElement("div");vp.className="pz-viewport";box.parentNode.insertBefore(vp,box);vp.appendChild(box);
     const o={z:1,w:null,box,vp,card};
     const tools=document.createElement("span");tools.className="pz-tools";
-    tools.innerHTML='<span class="pz-hint">Double-click preview to zoom</span><button type="button" class="btn small secondary" data-a="out" title="Zoom out">−</button><button type="button" class="btn small secondary pz-pct" data-a="reset" title="Reset to 100%">100%</button><button type="button" class="btn small secondary" data-a="in" title="Zoom in">+</button><button type="button" class="btn small secondary" data-a="full" title="Full screen (Esc to close)">⛶</button>';
+    tools.innerHTML='<span class="pz-hint">Double-click preview to zoom</span><button type="button" class="btn small secondary" data-a="out" title="Zoom out">−</button><button type="button" class="btn small secondary pz-pct" data-a="reset" title="Fit to page">Fit</button><button type="button" class="btn small secondary" data-a="in" title="Zoom in">+</button><button type="button" class="btn small secondary" data-a="full" title="Full screen (Esc to close)">⛶</button>';
     title.appendChild(tools);o.pct=tools.querySelector(".pz-pct");o.fullBtn=tools.querySelector('[data-a="full"]');
     o.apply=function(z,silent,px,py){
       z=Math.max(LV[0],Math.min(LV[LV.length-1],z));
@@ -3866,7 +4085,7 @@ section.card.pz-full .pz-viewport{flex:1;min-height:0;max-height:none!important}
       const st=box.style;
       if(z===1){["zoom","width","max-width","min-width","overflow"].forEach(k=>st.removeProperty(k));o.w=null;vp.classList.remove("pz-on")}
       else{if(o.w==null)o.w=Math.max(280,vp.clientWidth);st.setProperty("zoom",z,"important");st.setProperty("width",o.w+"px","important");st.setProperty("max-width","none","important");st.setProperty("min-width","0","important");st.setProperty("overflow","visible","important");vp.classList.add("pz-on")}
-      o.z=z;box.dataset.pzZ=String(z);o.pct.textContent=Math.round(z*100)+"%";if(z===1&&!silent&&typeof fitSoon==="function")fitSoon();
+      o.z=z;box.dataset.pzZ=String(z);o.pct.textContent=z===1?"Fit":Math.round(z*100)+"%";if(z===1&&!silent&&typeof fitSoon==="function")fitSoon();
       vp.style.maxHeight=(z>1&&!card.classList.contains("pz-full"))?"78vh":"";
       if(!silent&&px!=null){vp.scrollLeft=fx*vp.scrollWidth-px;vp.scrollTop=fy*vp.scrollHeight-py}
     };
@@ -3978,7 +4197,9 @@ const A2P_BUILTIN_ID="a2p_builtin_cpans";
 let _a2pBuiltin=null;
 function a2pBuiltinItem(){
   if(_a2pBuiltin)return _a2pBuiltin;
-  const D1=[["1000", "Success", "ALL CP to ANS", "N/A"], ["1001", "IP Blacklist", "ALL CP to ANS", "Is ANS receiving request from CP IP?|YES: AGG needs to communicate ANS.|NO: CP will escalate to L2 and NETWORK."], ["1002", "Invalid Username", "Send SMS, Check Delivery, Check Balance, Check CLI", "Is AGG using Correct Username?|YES: AGG needs to communicate ANS.|NO: AGG needs to communicate ANS."], ["1003", "Invalid Password", "", "Is AGG using Correct Password?|YES: AGG needs to communicate ANS.|NO: AGG needs to communicate ANS."], ["1004", "Parameter missing", "ALL CP to ANS", "Is CP sending request with valid parameters?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1005", "Invalid Parameter", "ALL CP to ANS", "Is CP sending request with valid parameters?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1006", "CLI/Masking Invalid", "Send SMS CP to ANS", "Is CP sending request with correct CLI and BILLMSISDN?|YES: AGG will communicate ANS.|NO: CP will escalate to L2."], ["1007", "Account Barred", "Send SMS, Check Delivery, Check Balance, Check CLI", "AGG will communicate ANS."], ["1008", "Insufficient Balance", "Send SMS", "AGG will communicate ANS."], ["1009", "DND User", "Send SMS", "AGG will communicate ANS."], ["1010", "Invalid MSISDN", "Send SMS", "Is CP sending request with valid MSISDN?|YES: AGG will communicate ANS.|NO: CP will escalate to L2."], ["1011", "Duplicate Transaction ID", "ALL CP to ANS", "Is CP sending request with unique clienttransid?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1012", "Message lengths exceed", "Send SMS", "AGG will communicate ANS."], ["1013", "No Request found", "Check Delivery (CP to ANS)", "Is operatortransid exist where operatortransid = serverReferenceCode?|YES: CP will communicate ANS.|CP will escalate to L2."], ["1014", "Delivery pending", "Send SMS", "AGG will communicate ANS. (If ANS repeatedly returns errors multiple time or shows fluctuations, CP need to contact ANS.)"], ["1015", "TPS Limit Exceeded", "Send SMS", "AGG will communicate ANS."], ["1016", "Number Barred", "Send SMS", "AGG will communicate ANS."], ["1017", "API is not allowed for user", "Send SMS, Check Delivery, Check Balance, Check CLI", "Is ANS receiving request from CP IP?|YES: AGG needs to communicate ANS.|NO: CP will escalate to L2 and NETWORK."], ["1018", "No Live Campaign", "Send SMS", "AGG will communicate ANS."], ["1019", "Messagebody Invalid", "Send SMS", "AGG will communicate ANS."], ["1020", "Internal Server Error", "ALL CP to ANS", "CP will communicate ANS."], ["1021", "CLI/Masking Already Exists", "Send CLI/SenderID", "ANS will communicate CP.|Is CLI-BILLMSISDN pair exists and active for AGG?|YES: CP will notify ANS.|NO: CP will escalate to L2."], ["1050", "Allowed campaigns limit exceeded", "Send SMS", "AGG will communicate ANS."], ["1051", "Allowed SMS quota is completed", "Send SMS", "AGG will communicate ANS."], ["1052", "Submission record not found", "DLR Callback", "Is ANS sending request with existing messageID?|YES: CP will escalate to L2.|NO: CP will communicate ANS."], ["1053", "Invalid Transaction Id", "ALL CP to ANS", "Is transaction Id valid and unique?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1054", "MSISDN Limit Exceeded", "Send SMS", "Is CP sending request within MSISDN limit?|YES: CP will communicate ANS.|NO: CP will escalate to L2."]],D2=[["9000", "Request successful!", "Request is processed successfully", "Request is successfully received and is in progress", "Request is processed successfully"], ["9001", "Required field missing! : {Field Name}", "Mandatory field not provided in request payload, eg: apiKey, username, password, cli etc.", "@", "@"], ["9002", "Client credentials mismatch!", "Provided client username-billMSISDN does not match with any billMSISDN entry registered in MNPSP", "@", "N/A"], ["9003", "Out of balance!", "Client balance is less than 0 or minimum balance required", "@", "N/A"], ["9004", "Insufficient balance!", "Client does not have enough balance to process the request", "Client does not have enough balance to process all of the requested destination numbers", "N/A"], ["9005", "Client not found!", "No active client found by provided master key/ secondary api key", "@", "@"], ["9006", "Invalid source IP!", "Request IP did not match with registered whitelisted IP", "@", "@"], ["9007", "Invalid bill MSISDN!", "Requested Bill MSISDN was not found in registered list", "@", "N/A"], ["9008", "Invalid CLI!", "Requested CLI- billMSISDN-apiKey mapping did not match with registered list", "@", "N/A"], ["9009", "Missing destination MSISDN!", "If no destination MSISDN is provided for broadcasting message", "@", "N/A"], ["9010", "Max limit for destination MSISDN exceeds!", "If more than 1 destination MSISDN is provided", "If more than 999 destination MSISDN is provided", "If more than 1 destination MSISDN is provided"], ["9011", "MNO server failure!", "Failed to get response from MNO", "N/A", "Failed to get response from MNO"], ["9012", "Dipping failure!", "Dipping server was unreachable or responded with malformed data", "@", "N/A"], ["9013", "Invalid Content!", "N/A", "Possible reason: 1 - Campaign id not provided (empty/null); 2 - wrong campaign id (invalid id); 3 - Campaign date not started yet; 4 - Campaign date expired; 5 - Campaign is not in approved state; 6 - content different from approved one (in dynamic) etc.", "N/A"], ["9014", "Invalid keyword!", "N/A", "Spam word detected in dynamic campaign", "N/A"], ["9015", "DND server failure!", "N/A", "DND server was unreachable or responded with malformed data", "N/A"], ["9016", "Invalid check delivery request!", "N/A", "N/A", "If no record found in SMS delivery history for given serverReference and billMsisdn/ billMsisdnSecondary"], ["9017", "Invalid check balance request!", "N/A", "N/A", "If invalid MNO short hand is provided"], ["9018", "Invalid check CLI request!", "N/A", "N/A", "If invalid MNO short hand is provided"], ["9019", "Invalid transaction type!", "If transactionType is not set to T", "If transactionType is not set to P", "N/A"], ["9020", "Invalid message type!", "If invalid messageType is provided. Possible Values: 1 - English Text, 2 - English Flash, 3 - Unicode Bangla, 4 - Unicode Flash Bangla", "@", "N/A"], ["9099", "Server failure!", "MNPSP server failure", "MNPSP server failure", "N/A"]],E=escapeHTML;
+  let D1=[["1000", "Success", "ALL CP to ANS", "N/A"], ["1001", "IP Blacklist", "ALL CP to ANS", "Is ANS receiving request from CP IP?|YES: AGG needs to communicate ANS.|NO: CP will escalate to L2 and NETWORK."], ["1002", "Invalid Username", "Send SMS, Check Delivery, Check Balance, Check CLI", "Is AGG using Correct Username?|YES: AGG needs to communicate ANS.|NO: AGG needs to communicate ANS."], ["1003", "Invalid Password", "", "Is AGG using Correct Password?|YES: AGG needs to communicate ANS.|NO: AGG needs to communicate ANS."], ["1004", "Parameter missing", "ALL CP to ANS", "Is CP sending request with valid parameters?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1005", "Invalid Parameter", "ALL CP to ANS", "Is CP sending request with valid parameters?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1006", "CLI/Masking Invalid", "Send SMS CP to ANS", "Is CP sending request with correct CLI and BILLMSISDN?|YES: AGG will communicate ANS.|NO: CP will escalate to L2."], ["1007", "Account Barred", "Send SMS, Check Delivery, Check Balance, Check CLI", "AGG will communicate ANS."], ["1008", "Insufficient Balance", "Send SMS", "AGG will communicate ANS."], ["1009", "DND User", "Send SMS", "AGG will communicate ANS."], ["1010", "Invalid MSISDN", "Send SMS", "Is CP sending request with valid MSISDN?|YES: AGG will communicate ANS.|NO: CP will escalate to L2."], ["1011", "Duplicate Transaction ID", "ALL CP to ANS", "Is CP sending request with unique clienttransid?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1012", "Message lengths exceed", "Send SMS", "AGG will communicate ANS."], ["1013", "No Request found", "Check Delivery (CP to ANS)", "Is operatortransid exist where operatortransid = serverReferenceCode?|YES: CP will communicate ANS.|CP will escalate to L2."], ["1014", "Delivery pending", "Send SMS", "AGG will communicate ANS. (If ANS repeatedly returns errors multiple time or shows fluctuations, CP need to contact ANS.)"], ["1015", "TPS Limit Exceeded", "Send SMS", "AGG will communicate ANS."], ["1016", "Number Barred", "Send SMS", "AGG will communicate ANS."], ["1017", "API is not allowed for user", "Send SMS, Check Delivery, Check Balance, Check CLI", "Is ANS receiving request from CP IP?|YES: AGG needs to communicate ANS.|NO: CP will escalate to L2 and NETWORK."], ["1018", "No Live Campaign", "Send SMS", "AGG will communicate ANS."], ["1019", "Messagebody Invalid", "Send SMS", "AGG will communicate ANS."], ["1020", "Internal Server Error", "ALL CP to ANS", "CP will communicate ANS."], ["1021", "CLI/Masking Already Exists", "Send CLI/SenderID", "ANS will communicate CP.|Is CLI-BILLMSISDN pair exists and active for AGG?|YES: CP will notify ANS.|NO: CP will escalate to L2."], ["1050", "Allowed campaigns limit exceeded", "Send SMS", "AGG will communicate ANS."], ["1051", "Allowed SMS quota is completed", "Send SMS", "AGG will communicate ANS."], ["1052", "Submission record not found", "DLR Callback", "Is ANS sending request with existing messageID?|YES: CP will escalate to L2.|NO: CP will communicate ANS."], ["1053", "Invalid Transaction Id", "ALL CP to ANS", "Is transaction Id valid and unique?|YES: CP will communicate ANS.|NO: CP will escalate to L2."], ["1054", "MSISDN Limit Exceeded", "Send SMS", "Is CP sending request within MSISDN limit?|YES: CP will communicate ANS.|NO: CP will escalate to L2."]],D2=[["9000", "Request successful!", "Request is processed successfully", "Request is successfully received and is in progress", "Request is processed successfully"], ["9001", "Required field missing! : {Field Name}", "Mandatory field not provided in request payload, eg: apiKey, username, password, cli etc.", "@", "@"], ["9002", "Client credentials mismatch!", "Provided client username-billMSISDN does not match with any billMSISDN entry registered in MNPSP", "@", "N/A"], ["9003", "Out of balance!", "Client balance is less than 0 or minimum balance required", "@", "N/A"], ["9004", "Insufficient balance!", "Client does not have enough balance to process the request", "Client does not have enough balance to process all of the requested destination numbers", "N/A"], ["9005", "Client not found!", "No active client found by provided master key/ secondary api key", "@", "@"], ["9006", "Invalid source IP!", "Request IP did not match with registered whitelisted IP", "@", "@"], ["9007", "Invalid bill MSISDN!", "Requested Bill MSISDN was not found in registered list", "@", "N/A"], ["9008", "Invalid CLI!", "Requested CLI- billMSISDN-apiKey mapping did not match with registered list", "@", "N/A"], ["9009", "Missing destination MSISDN!", "If no destination MSISDN is provided for broadcasting message", "@", "N/A"], ["9010", "Max limit for destination MSISDN exceeds!", "If more than 1 destination MSISDN is provided", "If more than 999 destination MSISDN is provided", "If more than 1 destination MSISDN is provided"], ["9011", "MNO server failure!", "Failed to get response from MNO", "N/A", "Failed to get response from MNO"], ["9012", "Dipping failure!", "Dipping server was unreachable or responded with malformed data", "@", "N/A"], ["9013", "Invalid Content!", "N/A", "Possible reason: 1 - Campaign id not provided (empty/null); 2 - wrong campaign id (invalid id); 3 - Campaign date not started yet; 4 - Campaign date expired; 5 - Campaign is not in approved state; 6 - content different from approved one (in dynamic) etc.", "N/A"], ["9014", "Invalid keyword!", "N/A", "Spam word detected in dynamic campaign", "N/A"], ["9015", "DND server failure!", "N/A", "DND server was unreachable or responded with malformed data", "N/A"], ["9016", "Invalid check delivery request!", "N/A", "N/A", "If no record found in SMS delivery history for given serverReference and billMsisdn/ billMsisdnSecondary"], ["9017", "Invalid check balance request!", "N/A", "N/A", "If invalid MNO short hand is provided"], ["9018", "Invalid check CLI request!", "N/A", "N/A", "If invalid MNO short hand is provided"], ["9019", "Invalid transaction type!", "If transactionType is not set to T", "If transactionType is not set to P", "N/A"], ["9020", "Invalid message type!", "If invalid messageType is provided. Possible Values: 1 - English Text, 2 - English Flash, 3 - Unicode Bangla, 4 - Unicode Flash Bangla", "@", "N/A"], ["9099", "Server failure!", "MNPSP server failure", "MNPSP server failure", "N/A"]],E=escapeHTML;
+  try{const o1=JSON.parse(localStorage.getItem("itblA2pD1")||"null"),o2=JSON.parse(localStorage.getItem("itblA2pD2")||"null");if(Array.isArray(o1)&&o1.length)D1=o1;if(Array.isArray(o2)&&o2.length)D2=o2}catch(e){}
+  window._a2pD1=D1;window._a2pD2=D2;
   const act=a=>a.split("|").map(x=>/^(YES|NO):/.test(x)?'<div><b>'+E(x.split(":")[0])+':</b>'+E(x.slice(x.indexOf(":")+1))+'</div>':'<div>'+E(x)+'</div>').join("");
   let h='<h3 style="margin:0 0 6px">CP ↔ ANS Error Codes (1xxx)</h3><p class="small-note" style="margin:0 0 10px">Error code, description, API it applies to, and the action points.</p><div style="overflow:auto"><table class="a2p-tbl"><thead><tr><th>Code</th><th>Error Description</th><th>Applies to API</th><th>Action Points</th></tr></thead><tbody>'+D1.map(r=>'<tr><td><b>'+r[0]+'</b></td><td>'+E(r[1])+'</td><td>'+E(r[2])+'</td><td>'+act(r[3])+'</td></tr>').join("")+'</tbody></table></div>';
   h+='<h3 style="margin:22px 0 6px">MNPSP Response Codes (9xxx)</h3><p class="small-note" style="margin:0 0 10px">Same as Transactional or Promotional means the reason is the same as the previous column.</p><div style="overflow:auto"><table class="a2p-tbl"><thead><tr><th>Code</th><th>Message</th><th>Reason (Transactional)</th><th>Reason (Promotional)</th><th>Reason (Proxy API)</th></tr></thead><tbody>'+D2.map(r=>'<tr><td><b>'+r[0]+'</b></td><td>'+E(r[1])+'</td><td>'+E(r[2])+'</td><td>'+E(r[3]==="@"?r[2]:r[3])+'</td><td>'+E(r[4]==="@"?r[2]:r[4])+'</td></tr>').join("")+'</tbody></table></div>';
@@ -4000,7 +4221,7 @@ setInterval(maintWmSync,600);
 function mp2Count(){const t=document.getElementById("mpInput"),c=document.getElementById("mp2Count");if(t&&c){const v=t.value;c.textContent=(v?v.split(/\r?\n/).length:0)+" lines · "+v.length+" chars"}}
 
 /* ===== v3: Central Control ===== */
-const CENTRAL_APPS_SCRIPT="/**\n * ITBL Central Control \u2014 Google Apps Script (Web App)  v5\n * Deploy: Extensions > Apps Script > paste > Deploy > New deployment > Web app\n *         Execute as: Me   |   Who has access: Anyone\n * After ANY change: Deploy > Manage deployments > Edit > Version: New version > Deploy.\n */\nvar VER = 5;\nvar DEFAULT_PW = 'fr';\nvar DEFAULT_SHEET_ID = '1ds7YKJJr_6doOgHAGEtLa9BotEh90_oCAI5Cpj2gUrs';\nvar KEEP_MS = 72 * 60 * 60 * 1000;\nvar CHUNK = 40000;\nvar TCOLS = ['t', 'ip', 'kind', 'local', 'location', 'isp', 'asn', 'device', 'browser', 'screen', 'bdTime'];\nvar SCOLS = ['key', 'part', 'value', 'updated'];\nvar DCOLS = ['t', 'event', 'file', 'type', 'size', 'msg', 'who', 'ip', 'bdTime'];\n\nfunction P_() { return PropertiesService.getScriptProperties(); }\nfunction pw_() { return P_().getProperty('PW') || DEFAULT_PW; }\nfunction ss_() {\n  var id = P_().getProperty('SHEET_ID') || DEFAULT_SHEET_ID;\n  if (id) return SpreadsheetApp.openById(id);\n  var a = SpreadsheetApp.getActiveSpreadsheet();\n  if (a) return a;\n  var n = SpreadsheetApp.create('ITBL Central Control');\n  P_().setProperty('SHEET_ID', n.getId());\n  return n;\n}\nfunction tab_(name, cols) {\n  var s = ss_(), t = s.getSheetByName(name);\n  if (!t) t = s.insertSheet(name);\n  var h = t.getRange(1, 1, 1, cols.length);\n  h.setNumberFormat('@');\n  var cur = h.getValues()[0].join('|');\n  if (cur !== cols.join('|')) { h.setValues([cols]); t.setFrozenRows(1); }\n  return t;\n}\nfunction out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }\n\nfunction readSettings_() {\n  var t = tab_('Settings', SCOLS), n = t.getLastRow(), map = {}, items = {};\n  if (n < 2) return items;\n  var v = t.getRange(2, 1, n - 1, 4).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var k = String(v[i][0]); if (!k) continue;\n    var e = map[k] || (map[k] = { parts: [], t: '' });\n    e.parts[Number(v[i][1]) || 0] = String(v[i][2]); e.t = String(v[i][3]);\n  }\n  Object.keys(map).forEach(function (k) { items[k] = { v: map[k].parts.join(''), t: map[k].t }; });\n  return items;\n}\nfunction writeSettings_(changes) {\n  var t = tab_('Settings', SCOLS), n = t.getLastRow(), keep = [], now = new Date().toISOString();\n  if (n >= 2) {\n    var v = t.getRange(2, 1, n - 1, 4).getValues();\n    for (var i = 0; i < v.length; i++) if (!Object.prototype.hasOwnProperty.call(changes, String(v[i][0]))) keep.push(v[i]);\n  }\n  Object.keys(changes).forEach(function (k) {\n    var val = String(changes[k]);\n    if (val === '') return;\n    for (var p = 0, c = 0; p < val.length; p += CHUNK, c++) keep.push([k, c, val.substr(p, CHUNK), now]);\n  });\n  if (n >= 2) t.getRange(2, 1, n - 1, 4).clearContent();\n  if (keep.length) { var r = t.getRange(2, 1, keep.length, 4); r.setNumberFormat('@'); r.setValues(keep.map(function (x) { return [String(x[0]), String(x[1]), String(x[2]), String(x[3])]; })); }\n}\nfunction trackRows_() {\n  var t = tab_('Tracking', TCOLS), n = t.getLastRow(), rows = [], cut = Date.now() - KEEP_MS, keep = [], changed = false;\n  if (n < 2) return rows;\n  var v = t.getRange(2, 1, n - 1, TCOLS.length).getDisplayValues();\n  for (var i = 0; i < v.length; i++) {\n    var r = {}; for (var c = 0; c < TCOLS.length; c++) r[TCOLS[c]] = String(v[i][c]);\n    var ts = new Date(r.t).getTime();\n    if (isNaN(ts) || ts >= cut) { rows.push(r); keep.push(v[i]); } else changed = true;\n  }\n  if (changed) {\n    t.getRange(2, 1, n - 1, TCOLS.length).clearContent();\n    if (keep.length) { var g = t.getRange(2, 1, keep.length, TCOLS.length); g.setNumberFormat('@'); g.setValues(keep); }\n  }\n  return rows;\n}\nfunction bdFmt_(iso) {\n  var d = new Date(iso); if (isNaN(d.getTime())) d = new Date();\n  return Utilities.formatDate(d, 'Asia/Dhaka', 'dd MMM yyyy, hh:mm:ss a') + ' (BDT, UTC+6)';\n}\nfunction addTrack_(b) {\n  b.bdTime = bdFmt_(b.t);\n  var t = tab_('Tracking', TCOLS), row = t.getLastRow() + 1;\n  var g = t.getRange(row, 1, 1, TCOLS.length);\n  g.setNumberFormat('@');\n  g.setValues([TCOLS.map(function (k) { return String(b[k] == null ? '' : b[k]); })]);\n  SpreadsheetApp.flush();\n}\n\nfunction driveRows_() {\n  var t = tab_('DriveLog', DCOLS), n = t.getLastRow(), rows = [], cut = Date.now() - KEEP_MS, keep = [], changed = false;\n  if (n < 2) return rows;\n  var v = t.getRange(2, 1, n - 1, DCOLS.length).getDisplayValues();\n  for (var i = 0; i < v.length; i++) {\n    var r = {}; for (var c = 0; c < DCOLS.length; c++) r[DCOLS[c]] = String(v[i][c]);\n    var ts = new Date(r.t).getTime();\n    if (isNaN(ts) || ts >= cut) { rows.push(r); keep.push(v[i]); } else changed = true;\n  }\n  if (changed) {\n    t.getRange(2, 1, n - 1, DCOLS.length).clearContent();\n    if (keep.length) { var g = t.getRange(2, 1, keep.length, DCOLS.length); g.setNumberFormat('@'); g.setValues(keep); }\n  }\n  return rows;\n}\nfunction addDrive_(b) {\n  b.bdTime = bdFmt_(b.t);\n  var t = tab_('DriveLog', DCOLS), row = t.getLastRow() + 1;\n  var g = t.getRange(row, 1, 1, DCOLS.length);\n  g.setNumberFormat('@');\n  g.setValues([DCOLS.map(function (k) { return String(b[k] == null ? '' : b[k]); })]);\n  SpreadsheetApp.flush();\n}\n\nfunction doGet(e) {\n  var a = (e && e.parameter && e.parameter.action) || 'ping';\n  try {\n    if (a === 'settings') return out_({ success: true, ver: VER, items: readSettings_() });\n    if (a === 'list') { var r = trackRows_(); return out_({ success: true, ver: VER, rows: r }); }\n    if (a === 'drivelist') { return out_({ success: true, ver: VER, rows: driveRows_() }); }\n    var s = ss_(); tab_('Settings', SCOLS); var tt = tab_('Tracking', TCOLS);\n    return out_({ success: true, ping: true, drivelog: true, ver: VER, sheetName: s.getName(), sheetUrl: s.getUrl(), sheetId: s.getId(), tracked: Math.max(0, tt.getLastRow() - 1) });\n  } catch (err) { return out_({ success: false, ver: VER, message: String(err) }); }\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock(); lock.waitLock(20000);\n  try {\n    var b = JSON.parse((e.postData && e.postData.contents) || '{}');\n    if (!b.action) { addTrack_(b); return out_({ success: true, ver: VER }); }\n    if (b.action === 'drivelog') { addDrive_(b); return out_({ success: true, ver: VER }); }\n    if (b.pw !== pw_()) return out_({ success: false, wrong: true });\n    if (b.action === 'verify') return out_({ success: true });\n    if (b.action === 'setpw') { P_().setProperty('PW', String(b.newpw)); return out_({ success: true }); }\n    if (b.action === 'set') { writeSettings_(b.items || {}); return out_({ success: true }); }\n    if (b.action === 'setsheet') {\n      var m = String(b.sheet || '').match(/[-\\w]{25,}/); if (!m) return out_({ success: false, message: 'Invalid Google Sheet link / ID' });\n      var s = SpreadsheetApp.openById(m[0]); P_().setProperty('SHEET_ID', m[0]);\n      tab_('Settings', SCOLS); tab_('Tracking', TCOLS);\n      return out_({ success: true, sheetName: s.getName(), sheetUrl: s.getUrl(), sheetId: m[0] });\n    }\n    return out_({ success: false, message: 'Unknown action' });\n  } catch (err) { return out_({ success: false, message: String(err) }); }\n  finally { lock.releaseLock(); }\n}\n";
+const CENTRAL_APPS_SCRIPT="/**\n * ITBL Central Control — Google Apps Script (Web App)  v7\n * Deploy: Extensions > Apps Script > paste > Deploy > New deployment > Web app\n *         Execute as: Me   |   Who has access: Anyone\n * Mail: owner e-mail + ADMIN_EMAIL (auto) + optional script property ALLOWED_TO (comma list) may receive codes.\n * First time: run doPost once / Deploy and click Authorize (needs 'send email').\n * After ANY change: Deploy > Manage deployments > Edit > Version: New version > Deploy.\n */\nvar VER = 7;\nvar DEFAULT_PW = 'fr';\nvar DEFAULT_SHEET_ID = '1ds7YKJJr_6doOgHAGEtLa9BotEh90_oCAI5Cpj2gUrs';\nvar KEEP_MS = 72 * 60 * 60 * 1000;\nvar CHUNK = 40000;\nvar TCOLS = ['t', 'ip', 'kind', 'local', 'location', 'isp', 'asn', 'device', 'browser', 'screen', 'bdTime'];\nvar SCOLS = ['key', 'part', 'value', 'updated'];\nvar DCOLS = ['t', 'event', 'file', 'type', 'size', 'msg', 'who', 'ip', 'bdTime'];\n\nfunction P_() { return PropertiesService.getScriptProperties(); }\nfunction pw_() { return P_().getProperty('PW') || DEFAULT_PW; }\nfunction ss_() {\n  var id = P_().getProperty('SHEET_ID') || DEFAULT_SHEET_ID;\n  if (id) return SpreadsheetApp.openById(id);\n  var a = SpreadsheetApp.getActiveSpreadsheet();\n  if (a) return a;\n  var n = SpreadsheetApp.create('ITBL Central Control');\n  P_().setProperty('SHEET_ID', n.getId());\n  return n;\n}\nfunction tab_(name, cols) {\n  var s = ss_(), t = s.getSheetByName(name);\n  if (!t) t = s.insertSheet(name);\n  var h = t.getRange(1, 1, 1, cols.length);\n  h.setNumberFormat('@');\n  var cur = h.getValues()[0].join('|');\n  if (cur !== cols.join('|')) { h.setValues([cols]); t.setFrozenRows(1); }\n  return t;\n}\nfunction out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }\n\nfunction readSettings_() {\n  var t = tab_('Settings', SCOLS), n = t.getLastRow(), map = {}, items = {};\n  if (n < 2) return items;\n  var v = t.getRange(2, 1, n - 1, 4).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var k = String(v[i][0]); if (!k) continue;\n    var e = map[k] || (map[k] = { parts: [], t: '' });\n    e.parts[Number(v[i][1]) || 0] = String(v[i][2]); e.t = String(v[i][3]);\n  }\n  Object.keys(map).forEach(function (k) { items[k] = { v: map[k].parts.join(''), t: map[k].t }; });\n  return items;\n}\nfunction writeSettings_(changes) {\n  var t = tab_('Settings', SCOLS), n = t.getLastRow(), keep = [], now = new Date().toISOString();\n  if (n >= 2) {\n    var v = t.getRange(2, 1, n - 1, 4).getValues();\n    for (var i = 0; i < v.length; i++) if (!Object.prototype.hasOwnProperty.call(changes, String(v[i][0]))) keep.push(v[i]);\n  }\n  Object.keys(changes).forEach(function (k) {\n    var val = String(changes[k]);\n    if (val === '') return;\n    for (var p = 0, c = 0; p < val.length; p += CHUNK, c++) keep.push([k, c, val.substr(p, CHUNK), now]);\n  });\n  if (n >= 2) t.getRange(2, 1, n - 1, 4).clearContent();\n  if (keep.length) { var r = t.getRange(2, 1, keep.length, 4); r.setNumberFormat('@'); r.setValues(keep.map(function (x) { return [String(x[0]), String(x[1]), String(x[2]), String(x[3])]; })); }\n}\nfunction trackRows_() {\n  var t = tab_('Tracking', TCOLS), n = t.getLastRow(), rows = [], cut = Date.now() - KEEP_MS, keep = [], changed = false;\n  if (n < 2) return rows;\n  var v = t.getRange(2, 1, n - 1, TCOLS.length).getDisplayValues();\n  for (var i = 0; i < v.length; i++) {\n    var r = {}; for (var c = 0; c < TCOLS.length; c++) r[TCOLS[c]] = String(v[i][c]);\n    var ts = new Date(r.t).getTime();\n    if (isNaN(ts) || ts >= cut) { rows.push(r); keep.push(v[i]); } else changed = true;\n  }\n  if (changed) {\n    t.getRange(2, 1, n - 1, TCOLS.length).clearContent();\n    if (keep.length) { var g = t.getRange(2, 1, keep.length, TCOLS.length); g.setNumberFormat('@'); g.setValues(keep); }\n  }\n  return rows;\n}\nfunction bdFmt_(iso) {\n  var d = new Date(iso); if (isNaN(d.getTime())) d = new Date();\n  return Utilities.formatDate(d, 'Asia/Dhaka', 'dd MMM yyyy, hh:mm:ss a') + ' (BDT, UTC+6)';\n}\nfunction addTrack_(b) {\n  b.bdTime = bdFmt_(b.t);\n  var t = tab_('Tracking', TCOLS), row = t.getLastRow() + 1;\n  var g = t.getRange(row, 1, 1, TCOLS.length);\n  g.setNumberFormat('@');\n  g.setValues([TCOLS.map(function (k) { return String(b[k] == null ? '' : b[k]); })]);\n  SpreadsheetApp.flush();\n}\n\nfunction driveRows_() {\n  var t = tab_('DriveLog', DCOLS), n = t.getLastRow(), rows = [], cut = Date.now() - KEEP_MS, keep = [], changed = false;\n  if (n < 2) return rows;\n  var v = t.getRange(2, 1, n - 1, DCOLS.length).getDisplayValues();\n  for (var i = 0; i < v.length; i++) {\n    var r = {}; for (var c = 0; c < DCOLS.length; c++) r[DCOLS[c]] = String(v[i][c]);\n    var ts = new Date(r.t).getTime();\n    if (isNaN(ts) || ts >= cut) { rows.push(r); keep.push(v[i]); } else changed = true;\n  }\n  if (changed) {\n    t.getRange(2, 1, n - 1, DCOLS.length).clearContent();\n    if (keep.length) { var g = t.getRange(2, 1, keep.length, DCOLS.length); g.setNumberFormat('@'); g.setValues(keep); }\n  }\n  return rows;\n}\nfunction addDrive_(b) {\n  b.bdTime = bdFmt_(b.t);\n  var t = tab_('DriveLog', DCOLS), row = t.getLastRow() + 1;\n  var g = t.getRange(row, 1, 1, DCOLS.length);\n  g.setNumberFormat('@');\n  g.setValues([DCOLS.map(function (k) { return String(b[k] == null ? '' : b[k]); })]);\n  SpreadsheetApp.flush();\n}\n\nfunction sendOk_(v) {\n  v = String(v || '').toLowerCase().trim(); if (!v) return false;\n  var l = [Session.getEffectiveUser().getEmail(), P_().getProperty('ADMIN_EMAIL') || ''].concat(String(P_().getProperty('ALLOWED_TO') || '').split(','));\n  for (var i = 0; i < l.length; i++) if (String(l[i]).toLowerCase().trim() === v) return true;\n  return false;\n}\nfunction sms_(to, msg) {\n  var u = P_().getProperty('SMS_URL'); if (!u || !sendOk_(to)) return false;\n  return UrlFetchApp.fetch(u.replace('{to}', encodeURIComponent(to)).replace('{msg}', encodeURIComponent(msg)), { muteHttpExceptions: true }).getResponseCode() < 300;\n}\nfunction dec_(v, t) {\n  if (t === 'base64') return Utilities.newBlob(Utilities.base64Decode(v)).getDataAsString();\n  if (t === 'url') return decodeURIComponent(v);\n  if (t === 'hex') { var b = []; for (var i = 0; i < v.length; i += 2) { var n = parseInt(v.substr(i, 2), 16); b.push(n > 127 ? n - 256 : n); } return Utilities.newBlob(b).getDataAsString(); }\n  return v;\n}\nfunction doGet(e) {\n  var a = (e && e.parameter && e.parameter.action) || 'ping';\n  try {\n    if (a === 'settings') return out_({ success: true, ver: VER, items: readSettings_() });\n    if (a === 'list') { var r = trackRows_(); return out_({ success: true, ver: VER, rows: r }); }\n    if (a === 'drivelist') { return out_({ success: true, ver: VER, rows: driveRows_() }); }\n    var s = ss_(); tab_('Settings', SCOLS); var tt = tab_('Tracking', TCOLS);\n    return out_({ success: true, ok: true, service: 'ITBL test', ping: true, drivelog: true, ver: VER, sheetName: s.getName(), sheetUrl: s.getUrl(), sheetId: s.getId(), tracked: Math.max(0, tt.getLastRow() - 1) });\n  } catch (err) { return out_({ success: false, ver: VER, message: String(err) }); }\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock(); lock.waitLock(20000);\n  try {\n    var b = JSON.parse((e.postData && e.postData.contents) || '{}');\n    if (!b.action) { addTrack_(b); return out_({ success: true, ver: VER }); }\n    if (b.action === 'drivelog') { addDrive_(b); return out_({ success: true, ver: VER }); }\n    if (b.action === 'sendmail') {\n      if (!sendOk_(b.to)) return out_({ ok: false, message: 'Recipient not allowed (owner / admin e-mail / ALLOWED_TO only)' });\n      MailApp.sendEmail(b.to, b.subject || 'ITBL', b.body || ''); return out_({ ok: true, success: true, sent: true });\n    }\n    if (b.action === 'sendsms') { var so = sms_(b.to, b.body || ''); return out_({ ok: so, message: so ? 'sent' : 'SMS not sent: check SMS_URL / allowed list' }); }\n    if (b.action === 'itbltest') {\n      var tx = 'ITBL test: ' + dec_(b.encoded || '', b.encoding || 'none'), ml = false;\n      if (sendOk_(b.email)) { MailApp.sendEmail(b.email, 'ITBL App URL test', tx); ml = true; }\n      var sm = sms_(b.phone, tx);\n      return out_({ ok: ml || sm, emailSent: ml, smsSent: sm, message: (ml || sm) ? 'sent' : 'Nothing sent: e-mail must be owner / admin / ALLOWED_TO' });\n    }\n    if (b.action === 'pwreset_send') {\n      var now = Date.now(), last = Number(P_().getProperty('RSTT') || 0);\n      if (now - last < 60000) return out_({ success: false, rate: true, message: 'Please wait a minute before asking for another code.' });\n      var to = Session.getEffectiveUser().getEmail();\n      if (!to) return out_({ success: false, message: 'The script owner e-mail is not available.' });\n      var c = String(100000 + Math.floor(Math.random() * 900000));\n      P_().setProperty('RST', Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, c)) + '|' + (now + 600000));\n      P_().setProperty('RSTT', String(now)); P_().setProperty('RSTN', '0');\n      MailApp.sendEmail(to, 'ITBL settings password reset code', 'Your ITBL settings password reset code is: ' + c + '. It expires in 10 minutes. If you did not request it, ignore this e-mail.');\n      return out_({ success: true, sentTo: to.charAt(0) + '***' + to.substring(to.indexOf('@')) });\n    }\n    if (b.action === 'pwreset_confirm') {\n      var r = String(P_().getProperty('RST') || '').split('|'), tries = Number(P_().getProperty('RSTN') || 0) + 1;\n      P_().setProperty('RSTN', String(tries));\n      var h = Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, String(b.code || '')));\n      if (!r[0] || Date.now() > Number(r[1]) || tries > 5 || h !== r[0]) { if (tries >= 5) P_().deleteProperty('RST'); return out_({ success: false, badcode: true, message: 'The code is wrong or has expired.' }); }\n      if (String(b.newpw || '').length < 6) return out_({ success: false, message: 'Password must be at least 6 characters.' });\n      P_().setProperty('PW', String(b.newpw)); P_().deleteProperty('RST');\n      return out_({ success: true });\n    }\n    if (b.pw !== pw_()) return out_({ success: false, wrong: true });\n    if (b.action === 'verify') return out_({ success: true });\n    if (b.action === 'setpw') { P_().setProperty('PW', String(b.newpw)); return out_({ success: true }); }\n    if (b.action === 'set') { try { var au = JSON.parse((b.items || {}).itblAuthUser || 'null'); if (au && au.email) P_().setProperty('ADMIN_EMAIL', String(au.email)); } catch (x) {} writeSettings_(b.items || {}); return out_({ success: true }); }\n    if (b.action === 'setsheet') {\n      var m = String(b.sheet || '').match(/[-\\w]{25,}/); if (!m) return out_({ success: false, message: 'Invalid Google Sheet link / ID' });\n      var s = SpreadsheetApp.openById(m[0]); P_().setProperty('SHEET_ID', m[0]);\n      tab_('Settings', SCOLS); tab_('Tracking', TCOLS);\n      return out_({ success: true, sheetName: s.getName(), sheetUrl: s.getUrl(), sheetId: m[0] });\n    }\n    return out_({ success: false, message: 'Unknown action' });\n  } catch (err) { return out_({ success: false, message: String(err) }); }\n  finally { lock.releaseLock(); }\n}\n";
 const DEFAULT_SHEET_URL="https://docs.google.com/spreadsheets/d/1ds7YKJJr_6doOgHAGEtLa9BotEh90_oCAI5Cpj2gUrs/edit";
 let _ccOpen=false;
 function ccEsc(x){return escapeHTML(x)}
@@ -4240,6 +4461,824 @@ function dlogCopyCode(){copyTextSmart(DLOG_APPS_SCRIPT).then(ok=>alert(ok?"Apps 
   const sp=window.showPage;
   if(typeof sp==="function")window.showPage=function(k){const r=sp.apply(this,arguments);try{if(k==="drive")dlogInitUrl()}catch(e){}return r};
   window.addEventListener("load",function(){setTimeout(dlogInitUrl,900)});
+})();
+</script>
+<script>
+/* ===== Login gate, Profile Settings, App URL / Firebase tests ===== */
+(function(){
+"use strict";
+var K_USER="itblAuthUser",K_SESS="itblSession",K_CFG="itblProfileCfg",K_RST="itblResetCode",K_FAIL="itblLoginFail";
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function jget(k,d){try{var v=JSON.parse(ls(k)||"null");return v==null?d:v}catch(e){return d}}
+function getUser(){return jget(K_USER,null)}
+function rnd(n){var a=new Uint8Array(n);(window.crypto||{getRandomValues:function(x){for(var i=0;i<x.length;i++)x[i]=Math.floor(Math.random()*256)}}).getRandomValues(a);return Array.prototype.map.call(a,function(x){return("0"+x.toString(16)).slice(-2)}).join("")}
+async function hash(pw,salt){
+  var data=new TextEncoder().encode(salt+"|"+pw);
+  if(window.crypto&&crypto.subtle){var b=await crypto.subtle.digest("SHA-256",data);return Array.prototype.map.call(new Uint8Array(b),function(x){return("0"+x.toString(16)).slice(-2)}).join("")}
+  var h1=0xdeadbeef,h2=0x41c6ce57;for(var i=0;i<data.length;i++){h1=Math.imul(h1^data[i],2654435761);h2=Math.imul(h2^data[i],1597334677)}
+  return "f"+(h1>>>0).toString(16)+(h2>>>0).toString(16)+data.length;
+}
+function sessOk(){
+  var s=null;try{s=JSON.parse(sessionStorage.getItem(K_SESS)||"null")}catch(e){}
+  if(!s)s=jget(K_SESS,null);
+  var u=getUser();
+  return !!(s&&u&&s.u===u.email&&s.exp>Date.now());
+}
+function setSess(remember){
+  var u=getUser(),o=JSON.stringify({u:u.email,exp:Date.now()+(remember?7*864e5:12*36e5)});
+  try{sessionStorage.setItem(K_SESS,o)}catch(e){}
+  if(remember)ls(K_SESS,o);else ls(K_SESS,null);
+}
+function clearSess(){try{sessionStorage.removeItem(K_SESS)}catch(e){}ls(K_SESS,null)}
+function validEmail(e){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)}
+function cfg(){return jget(K_CFG,{})}
+function saveCfg(o){ls(K_CFG,JSON.stringify(Object.assign(cfg(),o)))}
+function backupUrl(){var c=cfg();return String(c.appUrl2||(typeof BACKUP_BAKED!=="undefined"?BACKUP_BAKED:"")||"").trim()}
+function appUrl(){var c=cfg();return (c.appUrl||(typeof ITBL_CENTRAL!=="undefined"?ITBL_CENTRAL:"")||"").trim()}
+
+/* ---------- encoding ---------- */
+function enc(text,type){
+  var bytes=new TextEncoder().encode(text);
+  if(type==="base64"){var s="";bytes.forEach(function(b){s+=String.fromCharCode(b)});return btoa(s)}
+  if(type==="url")return encodeURIComponent(text);
+  if(type==="hex")return Array.prototype.map.call(bytes,function(b){return("0"+b.toString(16)).slice(-2)}).join("");
+  return text;
+}
+
+/* ---------- network ---------- */
+async function timed(url,opt,ms){
+  var c=new AbortController(),t=setTimeout(function(){c.abort()},ms||20000);
+  try{opt.signal=c.signal;return await fetch(url,opt)}finally{clearTimeout(t)}
+}
+async function callApp(payload,url){
+  url=url||appUrl();
+  if(!/^https:\/\/script\.google\.com\/.+\/exec$/.test(url))throw new Error("App URL must look like https://script.google.com/macros/s/…/exec");
+  var r=await timed(url,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+  var txt=await r.text(),j;try{j=JSON.parse(txt)}catch(e){throw new Error("Server did not return JSON (deployment access must be “Anyone”). HTTP "+r.status)}
+  return j;
+}
+
+/* ---------- login overlay ---------- */
+var view="login";
+function msg(t,ok){var m=$("auMsg");if(m){m.textContent=t||"";m.className="au-msg"+(ok?" ok":"")}}
+function pwField(id,label,ac){return '<label for="'+id+'">'+label+'</label><div class="password-input-wrap"><input id="'+id+'" type="password" autocomplete="'+ac+'"><button class="password-toggle" type="button" onclick="togglePasswordVisibility(\''+id+'\',this)">Show</button></div>'}
+function draw(){
+  var ov=$("itblAuth");if(!ov){ov=document.createElement("div");ov.id="itblAuth";document.body.appendChild(ov)}
+  var u=getUser();if(!u)view="signup";
+  var logo=(typeof LOGO_SRC!=="undefined"&&LOGO_SRC)?'<img class="au-logo" alt="Infozillion Teletech BD" src="'+LOGO_SRC+'">':"";
+  var h='<div class="au-card">'+logo;
+  if(view==="signup"){
+    h+='<h2>Create Admin Account</h2><p class="au-sub">First time setup. You will use this account to sign in.</p>'
+     +'<label for="auName">Name</label><input id="auName" type="text" autocomplete="name">'
+     +'<label for="auEmail">Email</label><input id="auEmail" type="email" autocomplete="email">'
+     +'<label for="auPhone">Phone</label><input id="auPhone" type="tel" autocomplete="tel" placeholder="+8801XXXXXXXXX">'
+     +pwField("auPw","Password (min 6)","new-password")+pwField("auPw2","Confirm Password","new-password")
+     +'<div id="auMsg" class="au-msg"></div><button class="au-btn" id="auGo" type="button">Create Account &amp; Enter</button>';
+  }else if(view==="forgot"){
+    h+='<h2>Reset Password</h2><p class="au-sub">The code is sent to your registered Gmail through the Main App URL and the Backup App URL (and Firebase when enabled) and to your phone. Any one copy works.</p>'
+     +'<label for="auEmail">Registered Email</label><input id="auEmail" type="email" autocomplete="email">'
+     +'<label for="auPhone">Registered Phone</label><input id="auPhone" type="tel" autocomplete="tel" placeholder="+8801XXXXXXXXX">'
+     +'<button class="au-btn sec" id="auSend" type="button">Send reset code (email + phone)</button>'
+     +'<label for="auCode">6-digit code</label><input id="auCode" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code">'
+
+     +pwField("auPw","New Password (min 6)","new-password")+pwField("auPw2","Confirm New Password","new-password")
+     +'<div id="auMsg" class="au-msg"></div><button class="au-btn" id="auGo" type="button">Reset Password</button>'
+     +'<div class="au-row"><button class="au-link" id="auBack" type="button">← Back to login</button></div>';
+  }else{
+    h+='<h2>Sign in</h2><p class="au-sub">Report Operation — ITBL Report Regenerator</p>'
+     +'<label for="auEmail">Email</label><input id="auEmail" type="email" autocomplete="username">'
+     +pwField("auPw","Password","current-password")
+     +'<div class="au-row"><label><input type="checkbox" id="auRem"> Keep me signed in (7 days)</label><button class="au-link" id="auForgot" type="button">Forgot password?</button></div>'
+     +'<div id="auMsg" class="au-msg"></div><button class="au-btn" id="auGo" type="button">Sign in</button>';
+  }
+  ov.innerHTML=h+'</div>';
+  if(view==="login"&&u)$("auEmail").value=u.email;
+  $("auGo").onclick=view==="signup"?doSignup:view==="forgot"?doReset:doLogin;
+  if($("auForgot"))$("auForgot").onclick=function(){view="forgot";draw()};
+  if($("auBack"))$("auBack").onclick=function(){view="login";draw()};
+  if($("auSend"))$("auSend").onclick=sendCode;
+  ov.onkeydown=function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT"&&e.target.type!=="checkbox"){e.preventDefault();$("auGo").click()}};
+  setTimeout(function(){var f=$(view==="login"&&u?"auPw":"auName")||$("auEmail");if(f)f.focus()},50);
+}
+function enter(){
+  document.documentElement.classList.remove("itbl-locked");
+  var ov=$("itblAuth");if(ov)ov.remove();
+  chip();
+}
+async function doSignup(){
+  var name=$("auName").value.trim(),email=$("auEmail").value.trim().toLowerCase(),phone=$("auPhone").value.trim(),p=$("auPw").value,p2=$("auPw2").value;
+  if(!name)return msg("Enter your name.");if(!validEmail(email))return msg("Enter a valid email.");
+  if(phone&&!/^\+?[0-9 \-]{6,18}$/.test(phone))return msg("Phone number is not valid.");
+  if(p.length<6)return msg("Password must be at least 6 characters.");if(p!==p2)return msg("Passwords do not match.");
+  var salt=rnd(16);ls(K_USER,JSON.stringify({name:name,email:email,phone:phone,salt:salt,hash:await hash(p,salt),created:Date.now()}));
+  setSess(false);enter();
+}
+async function doLogin(){
+  var u=getUser();if(!u){view="signup";return draw()}
+  var f=jget(K_FAIL,{n:0,until:0});
+  if(f.until>Date.now())return msg("Too many failed attempts. Try again in "+Math.ceil((f.until-Date.now())/1000)+" seconds.");
+  var email=$("auEmail").value.trim().toLowerCase(),p=$("auPw").value;
+  var btn=$("auGo");btn.disabled=true;
+  var ok=email===u.email&&(await hash(p,u.salt))===u.hash;
+  btn.disabled=false;
+  if(!ok){f.n=(f.n||0)+1;if(f.n>=5){f.until=Date.now()+60000;f.n=0}ls(K_FAIL,JSON.stringify(f));return msg("Wrong email or password.")}
+  ls(K_FAIL,null);setSess($("auRem").checked);enter();
+}
+async function fbMail(to,subject,text){
+  var c=cfg();if(!c.fbKey||!c.fbProj)throw new Error("Firebase is not set");
+  var f={to:{arrayValue:{values:[{stringValue:to}]}},message:{mapValue:{fields:{subject:{stringValue:subject},text:{stringValue:text}}}}};
+  var r=await timed("https://firestore.googleapis.com/v1/projects/"+encodeURIComponent(c.fbProj)+"/databases/(default)/documents/mail?key="+encodeURIComponent(c.fbKey),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({fields:f})},15000);
+  var j={};try{j=await r.json()}catch(e){}
+  if(!r.ok)throw new Error((j.error&&j.error.message)||("HTTP "+r.status));
+  var wait=function(ms){return new Promise(function(x){setTimeout(x,ms)})},last="";
+  for(var i=0;i<4;i++){
+    await wait(i?2500:2000);
+    try{
+      var g=await timed("https://firestore.googleapis.com/v1/"+j.name+"?key="+encodeURIComponent(c.fbKey),{method:"GET"},10000),d=await g.json();
+      if(!g.ok)return {ok:true,unverified:true};
+      var dv=d.fields&&d.fields.delivery&&d.fields.delivery.mapValue&&d.fields.delivery.mapValue.fields;
+      if(dv&&dv.state){last=dv.state.stringValue;
+        if(last==="SUCCESS")return {ok:true};
+        if(last==="ERROR"){var er=dv.error&&dv.error.stringValue;throw new Error("mail extension error: "+(er||"unknown"))}
+      }
+    }catch(e){if(/extension error/.test(e.message))throw e;return {ok:true,unverified:true}}
+  }
+  throw new Error(last?"mail extension state: "+last+" (not delivered yet)":"saved in Firestore but NOT e-mailed: the \"Trigger Email from Firestore\" extension is not installed / not running for collection \"mail\"");
+}
+function digits(p){return String(p||"").replace(/\D/g,"").slice(-10)}
+function whoOk(u){
+  var email=$("auEmail").value.trim().toLowerCase(),phone=$("auPhone").value.trim();
+  if(!u||(!email&&!phone))return false;
+  if(email&&email!==u.email)return false;
+  if(phone&&(!u.phone||digits(phone)!==digits(u.phone)))return false;
+  return true;
+}
+async function sendCode(){
+  var u=getUser();
+  if(!whoOk(u))return msg("Enter the registered email or phone. It must match the account.");
+  if(!servers().length&&!(cfg().fbKey&&cfg().fbProj))return msg("No App URL or Firebase is set. Ask the admin to configure one in Profile Settings.");
+  var btn=$("auSend");btn.disabled=true;msg("Sending…",true);
+  var code=String(100000+(parseInt(rnd(4),16)%900000)),salt=rnd(8),text="Your ITBL password reset code is: "+code+". It expires in 10 minutes.";
+  ls(K_RST,JSON.stringify({h:await hash(code,salt),s:salt,exp:Date.now()+600000}));
+  var c0=cfg(),mainU=appUrl(),bakU=backupUrl(),mail={action:"sendmail",to:u.email,subject:"ITBL password reset code",body:text};
+  var via=function(url){return callApp(mail,url).then(function(r){if(r&&(r.ok||r.success))return r;throw new Error((r&&r.message)||"Server refused")})};
+  var jobs=[];
+  if(isExec(mainU))jobs.push(["Gmail (Main URL)",via(mainU)]);
+  if(isExec(bakU)&&bakU!==mainU)jobs.push(["Gmail (Backup URL)",via(bakU)]);
+  if(c0.fbMail&&c0.fbKey&&c0.fbProj)jobs.push(["Gmail (Firebase)",fbMail(u.email,"ITBL password reset code",text)]);
+  if(!jobs.length&&isExec(ITBL_CENTRAL))jobs.push(["Gmail (Central)",via(ITBL_CENTRAL)]);
+  if(u.phone)jobs.push(["SMS",sendAny({action:"sendsms",to:u.phone.replace(/[ \-]/g,""),body:text})]);
+  var res=await Promise.all(jobs.map(function(j){return j[1].then(function(v){return {n:j[0],ok:true,u:v&&v.unverified}},function(e){return {n:j[0],ok:false,e:e&&e.message}})}));
+  var any=res.some(function(r){return r.ok});if(!any)ls(K_RST,null);
+  msg(res.map(function(r){return r.n+(r.ok?(r.u?": queued ✓ (delivery not verifiable)":": sent ✓"):": failed ✕"+(r.e?" ("+String(r.e).replace(/\s+/g," ").slice(0,160)+")":""))}).join(" · ")+(u.phone?"":" · No phone on this account"),any);
+  btn.disabled=false;
+}
+async function doReset(){
+  var u=getUser(),code=$("auCode").value.trim(),p=$("auPw").value,p2=$("auPw2").value;
+  if(!whoOk(u))return msg("Enter the registered email or phone. It must match the account.");
+  if(p.length<6)return msg("New password must be at least 6 characters.");if(p!==p2)return msg("Passwords do not match.");
+  var ok=false;
+  if(code){var r=jget(K_RST,null);ok=!!(r&&r.exp>Date.now()&&(await hash(code,r.s))===r.h);if(!ok)return msg("The code is wrong or has expired.")}
+  else return msg("Enter the 6-digit code.");
+  u.salt=rnd(16);u.hash=await hash(p,u.salt);ls(K_USER,JSON.stringify(u));ls(K_RST,null);ls(K_FAIL,null);
+  view="login";draw();msg("Password reset. Please sign in.",true);
+}
+function logout(){clearSess();location.reload()}
+function chip(){
+  var u=getUser(),tb=document.querySelector(".topbar");if(!u)return;
+  if($("suName")){$("suName").textContent=u.name||"User";$("suMail").textContent=u.email||"";$("suMail").title=u.email||"";$("suAv").textContent=(u.name||"U").charAt(0).toUpperCase()}
+  if(!tb)return;
+}
+
+/* ---------- Profile page ---------- */
+function say(id,t,ok){var m=$(id);if(m){m.textContent=t;m.className="pf-msg"+(ok?" ok":"")}}
+function fill(){
+  var u=getUser()||{},c=cfg();
+  $("pfName").value=u.name||"";$("pfEmail").value=u.email||"";$("pfPhone").value=u.phone||"";
+  $("pfAppUrl").value=c.appUrl||(typeof ITBL_CENTRAL!=="undefined"?ITBL_CENTRAL:"")||"";
+  $("pfAppUrl2").value=backupUrl();$("pfFbKey").value=c.fbKey||"";$("pfFbProj").value=c.fbProj||"";
+  ["pfTEmail","pfFEmail"].forEach(function(i){if(!$(i).value)$(i).value=u.email||""});
+  ["pfTPhone","pfFPhone"].forEach(function(i){if(!$(i).value)$(i).value=u.phone||""});
+  $("pfAppCode").textContent=CENTRAL_APPS_SCRIPT;$("pfFbNote").textContent=FB_NOTE;liveRun();
+}
+async function saveProfile(){
+  var u=getUser(),name=$("pfName").value.trim(),email=$("pfEmail").value.trim().toLowerCase(),phone=$("pfPhone").value.trim();
+  if(!name)return say("pfProfMsg","Enter your name.");if(!validEmail(email))return say("pfProfMsg","Enter a valid email.");
+  if(phone&&!/^\+?[0-9 \-]{6,18}$/.test(phone))return say("pfProfMsg","Phone number is not valid.");
+  u.name=name;u.email=email;u.phone=phone;ls(K_USER,JSON.stringify(u));setSess(!!ls(K_SESS));chip();say("pfProfMsg","Profile saved ✓",true);
+}
+async function changePw(){
+  var u=getUser(),c=$("pfCur").value,n=$("pfNew").value,n2=$("pfNew2").value;
+  if((await hash(c,u.salt))!==u.hash)return say("pfPwMsg","Current password is wrong.");
+  if(n.length<6)return say("pfPwMsg","New password must be at least 6 characters.");if(n!==n2)return say("pfPwMsg","Passwords do not match.");
+  if(n===c)return say("pfPwMsg","The new password must be different.");
+  u.salt=rnd(16);u.hash=await hash(n,u.salt);ls(K_USER,JSON.stringify(u));$("pfCur").value=$("pfNew").value=$("pfNew2").value="";say("pfPwMsg","Password changed ✓",true);
+}
+function out(id,txt,ok){var o=$(id);o.textContent=txt;o.className="pf-out"+(ok===true?" ok":ok===false?" bad":"")}
+function pretty(o){return JSON.stringify(o,null,2)}
+function readTest(p){
+  var email=$(p+"Email").value.trim(),phone=$(p+"Phone").value.trim(),text=$(p+"Text").value,type=$(p+"Enc").value;
+  if(email&&!validEmail(email))throw new Error("Email is not valid.");
+  if(phone&&!/^\+[1-9][0-9]{6,14}$/.test(phone.replace(/[ \-]/g,"")))throw new Error("Enter the phone in E.164 format, e.g. +8801712345678");
+  return {email:email,phone:phone.replace(/[ \-]/g,""),text:text,encoding:type,encoded:enc(email+"|"+phone+"|"+text,type)};
+}
+async function appPing(w){
+  var url=$(w===2?"pfAppUrl2":"pfAppUrl").value.trim();out("pfAppOut","Pinging…");
+  try{
+    if(!/^https:\/\/script\.google\.com\/.+\/exec$/.test(url))throw new Error("The URL must end with …/exec.");
+    var r=await timed(url,{method:"GET"},20000),t=await r.text();
+    out("pfAppOut","HTTP "+r.status+"\n"+t.slice(0,600),r.ok);
+  }catch(e){out("pfAppOut","✕ "+e.message+"\n(Deploy → Who has access: Anyone)",false)}
+}
+async function appSend(w){
+  var url=$(w===2?"pfAppUrl2":"pfAppUrl").value.trim();
+  try{
+    var d=readTest("pfT");out("pfAppOut","Sending…");
+    var r=await callApp({action:"itbltest",email:d.email,phone:d.phone,encoded:d.encoded,encoding:d.encoding},url);
+    out("pfAppOut","Sent payload:\n"+pretty({email:d.email,phone:d.phone,encoding:d.encoding,encoded:d.encoded})+"\n\nServer reply:\n"+pretty(r),!!(r&&r.ok));
+  }catch(e){out("pfAppOut","✕ "+e.message,false)}
+}
+function fbCfg(){
+  var key=$("pfFbKey").value.trim(),proj=$("pfFbProj").value.trim();
+  if(!key||!proj)throw new Error("Both API Key and Project ID are required.");
+  if(!/^[a-z0-9\-]+$/i.test(proj))throw new Error("Project ID is not valid.");
+  saveCfg({fbKey:key,fbProj:proj});return {key:key,proj:proj};
+}
+async function fbAuth(){
+  try{
+    var c=fbCfg(),d=readTest("pfF");if(!d.email)throw new Error("Enter an email.");out("pfFbOut","Sending…");
+    var r=await timed("https://identitytoolkit.googleapis.com/v1/accounts:sendOobCode?key="+encodeURIComponent(c.key),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({requestType:"PASSWORD_RESET",email:d.email})},20000);
+    var j=await r.json();
+    if(r.ok)out("pfFbOut","✓ Firebase email request accepted for "+d.email+"\n"+pretty(j),true);
+    else{var m=(j.error&&j.error.message)||"error";out("pfFbOut",(m==="EMAIL_NOT_FOUND"?"✓ Firebase connected (API key ok), but this email is not registered in Firebase Auth.\n":"✕ ")+m+"\n"+pretty(j),m==="EMAIL_NOT_FOUND")}
+  }catch(e){out("pfFbOut","✕ "+e.message,false)}
+}
+var lastDoc="";
+async function fbWrite(){
+  try{
+    var c=fbCfg(),d=readTest("pfF");out("pfFbOut","Writing…");
+    var body={fields:{email:{stringValue:d.email},phone:{stringValue:d.phone},text:{stringValue:d.text},encoding:{stringValue:d.encoding},encoded:{stringValue:d.encoded},createdAt:{timestampValue:new Date().toISOString()}}};
+    var r=await timed("https://firestore.googleapis.com/v1/projects/"+encodeURIComponent(c.proj)+"/databases/(default)/documents/itbl_tests?key="+encodeURIComponent(c.key),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)},20000);
+    var j=await r.json();
+    if(r.ok){lastDoc=String(j.name||"");out("pfFbOut","✓ Document written\n"+lastDoc+"\n\nNote: no SMS is sent. The phone number is only saved in Firestore.",true)}
+    else out("pfFbOut","✕ "+((j.error&&j.error.message)||r.status)+"\n(Check Firestore rules; see the setup notes.)",false);
+  }catch(e){out("pfFbOut","✕ "+e.message,false)}
+}
+async function fbRead(){
+  try{
+    var c=fbCfg();if(!lastDoc)throw new Error("Run '2) Write test doc' first.");out("pfFbOut","Reading…");
+    var r=await timed("https://firestore.googleapis.com/v1/"+lastDoc+"?key="+encodeURIComponent(c.key),{method:"GET"},20000),j=await r.json();
+    out("pfFbOut",r.ok?"✓ Read back:\n"+pretty(j.fields):"✕ "+((j.error&&j.error.message)||r.status),r.ok);
+  }catch(e){out("pfFbOut","✕ "+e.message,false)}
+}
+function copyEl(id){
+  var t=$(id).textContent,done=function(){alert("Copied ✓")};
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(done,function(){alert("Copy failed")});
+  else{var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");done()}catch(e){alert("Copy failed")}a.remove()}
+}
+
+var APPS_CODE=`// Script properties (Project Settings > Script properties):
+//   ALLOWED_TO  = comma-separated emails / phones that may receive messages (required)
+//   SMS_URL     = optional SMS gateway URL containing {to} and {msg}
+function out(o){return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);}
+function prop(k){return PropertiesService.getScriptProperties().getProperty(k)||'';}
+function allowed(v){return !!v&&prop('ALLOWED_TO').toLowerCase().split(',').map(function(x){return x.trim();}).indexOf(String(v).toLowerCase())>=0;}
+function sms(to,msg){
+  var u=prop('SMS_URL');if(!u||!allowed(to))return false;
+  var r=UrlFetchApp.fetch(u.replace('{to}',encodeURIComponent(to)).replace('{msg}',encodeURIComponent(msg)),{muteHttpExceptions:true});
+  return r.getResponseCode()<300;
+}
+function decodeVal(v,type){
+  if(type==='base64')return Utilities.newBlob(Utilities.base64Decode(v)).getDataAsString();
+  if(type==='url')return decodeURIComponent(v);
+  if(type==='hex'){var b=[];for(var i=0;i<v.length;i+=2){var n=parseInt(v.substr(i,2),16);b.push(n>127?n-256:n);}return Utilities.newBlob(b).getDataAsString();}
+  return v;
+}
+function doGet(){return out({ok:true,service:'ITBL test',time:new Date().toISOString()});}
+function doPost(e){
+  try{
+    var d=JSON.parse((e.postData&&e.postData.contents)||'{}');
+    if(d.action==='sendmail'){
+      if(!allowed(d.to))return out({ok:false,message:'Recipient is not in ALLOWED_TO'});
+      MailApp.sendEmail(d.to,d.subject||'ITBL',d.body||'');return out({ok:true,sent:true});
+    }
+    if(d.action==='sendsms'){
+      var ok=sms(d.to,d.body||'');return out({ok:ok,message:ok?'sent':'SMS not sent: check ALLOWED_TO / SMS_URL'});
+    }
+    if(d.action==='itbltest'){
+      var text='ITBL test: '+decodeVal(d.encoded||'',d.encoding||'none');
+      var mail=false;if(allowed(d.email)){MailApp.sendEmail(d.email,'ITBL App URL test',text);mail=true;}
+      var s=sms(d.phone,text);
+      return out({ok:mail||s,emailSent:mail,smsSent:s,message:(mail||s)?'sent':'Nothing sent: check ALLOWED_TO / SMS_URL'});
+    }
+    return out({ok:false,message:'unknown action'});
+  }catch(err){return out({ok:false,message:String(err)});}
+}`;
+var FB_NOTE=[
+"1) console.firebase.google.com → your project → Project settings → copy the Web API Key and Project ID.",
+"2) Build → Authentication → Get started (enable Email/Password). The test email must exist as a user.",
+"3) Build → Firestore Database → Create. Rules (for testing only, turn off afterwards):",
+"",
+"rules_version = '2';",
+"service cloud.firestore {",
+"  match /databases/{database}/documents {",
+"    match /itbl_tests/{doc} { allow create, get: if true; }",
+"  }",
+"}",
+"",
+"4) If the API key is restricted, allow your site and the Identity Toolkit and Firestore APIs.",
+"5) Reset codes: install the Firebase extension \"Trigger Email from Firestore\" (collection: mail, SMTP/Gmail). Rules: match /mail/{d} { allow create, get: if true; }  (spam risk: restrict with request.resource.data.to[0]=='you@gmail.com').",
+"6) This page does not send SMS through Firebase. Phone Auth needs extra setup (reCAPTCHA)."
+].join("\n");
+
+/* ---------- live status + failover ---------- */
+function isExec(u){return /^https:\/\/script\.google\.com\/.+\/exec$/.test(u||"")}
+function servers(){
+  var c=cfg(),l=[["Primary",appUrl()],["Backup",backupUrl()],["Central",typeof ITBL_CENTRAL!=="undefined"?ITBL_CENTRAL:""]],seen={};
+  return l.filter(function(x){if(!isExec(x[1])||seen[x[1]])return false;return seen[x[1]]=true});
+}
+async function sendAny(payload){
+  var log=[],l=servers();
+  for(var i=0;i<l.length;i++){
+    try{var r=await callApp(payload,l[i][1]);if(r&&(r.ok||r.success))return {via:l[i][0],reply:r,log:log};throw new Error((r&&r.message)||"Server refused")}
+    catch(e){log.push(l[i][0]+": "+e.message)}
+  }
+  var err=new Error(log.join("\n")||"No App URL is set.");throw err;
+}
+function dot(id,label,state,note){if(id==="lvFb"){var bg=$("pfFbBadge");if(bg){bg.className="pf-badge "+(state||"");bg.textContent=state==="on"?"✓ Connected":state==="off"?"✕ Disconnected":note==="not set"?"Not set":"⏳ Checking…"}}var e=$(id);if(!e)return;e.className="pf-dot "+(state||"");e.textContent=(state==="on"?"✓ ":state==="off"?"✕ ":"")+label+": "+note}
+async function liveApp(id,label,u){
+  if(!u)return dot(id,label,"","not set");
+  if(!isExec(u))return dot(id,label,"off","URL is not valid");
+  dot(id,label,"","checking…");
+  try{var r=await timed(u,{method:"GET"},15000),j=JSON.parse(await r.text());
+    if(!(j.ok||j.success))throw 0;
+    dot(id,label,"on",j.service==="ITBL test"?"connected":"reachable (not the test/mail script)");
+  }catch(e){dot(id,label,"off","not connected")}
+}
+async function liveFb(){
+  var c=cfg();if(!c.fbKey||!c.fbProj)return dot("lvFb","Firebase","","not set");
+  dot("lvFb","Firebase","","checking…");
+  try{var r=await timed("https://firestore.googleapis.com/v1/projects/"+encodeURIComponent(c.fbProj)+"/databases/(default)/documents/itbl_tests/_ping?key="+encodeURIComponent(c.fbKey),{method:"GET"},15000),j=await r.json();
+    var m=(j.error&&j.error.message)||"";
+    if(r.ok||r.status===403||(r.status===404&&/^Document /.test(m)))dot("lvFb","Firebase","on","connected");else dot("lvFb","Firebase","off",m||("HTTP "+r.status));
+  }catch(e){dot("lvFb","Firebase","off","not connected")}
+}
+function saveFields(){}
+function liveRun(){var c=cfg();liveApp("lvApp","Primary App URL",appUrl());liveApp("lvBak","Backup App URL",backupUrl());liveFb()}
+function liveNow(){saveFields();liveRun()}
+async function failover(){
+  saveFields();
+  try{
+    var d=readTest("pfT");if(!d.email&&!d.phone)throw new Error("Enter an email or phone in the App URL Test box.");
+    var code=String(100000+(parseInt(rnd(4),16)%900000));out("lvOut","Sending…");
+    try{
+      var r=await sendAny({action:"itbltest",email:d.email,phone:d.phone,encoded:enc("code "+code,d.encoding),encoding:d.encoding});
+      out("lvOut","✓ Sent via "+r.via+" server. Test code: "+code+"\n"+pretty(r.reply)+(r.log.length?"\nFailed first:\n"+r.log.join("\n"):""),true);
+    }catch(e){
+      var c=cfg(),extra="";
+      if(c.fbKey&&c.fbProj){
+        var body={fields:{email:{stringValue:d.email},phone:{stringValue:d.phone},text:{stringValue:"Undelivered test message"},createdAt:{timestampValue:new Date().toISOString()}}};
+        try{var w=await timed("https://firestore.googleapis.com/v1/projects/"+encodeURIComponent(c.fbProj)+"/databases/(default)/documents/itbl_tests?key="+encodeURIComponent(c.fbKey),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)},15000);extra=w.ok?"\nSaved a record in Firestore (this does NOT deliver the code).":"\nFirestore backup record failed (HTTP "+w.status+")."}catch(x){extra="\nFirestore is not reachable either."}
+      }
+      out("lvOut","✕ The code was not delivered.\n"+e.message+extra,false);
+    }
+  }catch(e){out("lvOut","✕ "+e.message,false)}
+}
+setInterval(function(){var p=$("page-profile");if(p&&p.style.display!=="none"&&!document.hidden)liveRun()},60000);
+window.itblLive=liveNow;window.itblFailover=failover;
+
+window.itblLogout=logout;window.itblSaveProfile=saveProfile;window.itblChangePw=changePw;
+window.itblAppPing=appPing;window.itblAppSend=appSend;window.itblFbAuth=fbAuth;window.itblFbWrite=fbWrite;window.itblFbRead=fbRead;window.itblCopyEl=copyEl;
+
+var _sp=window.showPage;
+if(typeof _sp==="function")window.showPage=function(k){var r=_sp.apply(this,arguments);if(k==="profile")fill();return r};
+
+if(sessOk()){document.documentElement.classList.remove("itbl-locked");chip()}
+else{document.documentElement.classList.add("itbl-locked");draw()}
+})();
+</script>
+
+<script>
+/* =====================================================================
+ * v7 ADDITIONS (status by threshold · profile picture · profile/FAQ central sync)
+ * ===================================================================== */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const ALERT_STATUS="High Alert";
+
+/* ---------- 1. Report Status: automatic by High-count threshold (default Normal) ---------- */
+window.itblAutoStatus=function(kind,type){
+  try{
+    const lim=hlGet();let over=false;
+    if(kind==="r9"){const d=r9State[type];if(!d)return;over=Object.keys(d.map||{}).some(cl=>Object.values(d.map[cl]).reduce((a,n)=>a+n,0)>lim)}
+    else{const d=r1State[type];if(!d)return;const by={};d.selected.forEach(x=>{const c=x.client||"null";by[c]=(by[c]||0)+1});over=Object.values(by).some(n=>n>lim)}
+    const el=$(kind+(type==="mno"?"Mno":"Iptsp")+"ReportStatus");
+    if(el&&!el.dataset.userEdited)el.value=over?ALERT_STATUS:"Normal";
+  }catch(e){}
+};
+["r9","r1"].forEach(k=>["Mno","Iptsp"].forEach(t=>{const el=$(k+t+"ReportStatus");if(el)el.addEventListener("input",ev=>{if(ev.isTrusted)el.dataset.userEdited="1"})}));
+/* a new upload starts again from Normal */
+["r9Load","r1Load"].forEach(fn=>{const f=window[fn];if(typeof f!=="function")return;
+  window[fn]=function(type){try{const el=$(fn.slice(0,2)+(type==="mno"?"Mno":"Iptsp")+"ReportStatus");if(el){delete el.dataset.userEdited;el.value="Normal"}}catch(e){}return f.apply(this,arguments)}});
+
+/* ---------- 2. Central push helper (profile / password / picture / FAQ) ---------- */
+async function pushKeys(keys,extra){
+  if(!ITBL_CENTRAL)return "off";
+  const items=Object.assign({},extra||{});
+  (keys||[]).forEach(k=>{const v=localStorage.getItem(k);if(v!=null)items[skey(k)]=v});
+  setSyncStatus("pending");
+  const r=await centralCall({action:"set",pw:centralPw(),items});
+  if(r&&r.success){setSyncStatus(true);try{lsRawSet("itblLastSync",new Date().toISOString())}catch(e){}return "on"}
+  setSyncStatus(null);return r&&r.wrong?"wrong":"pending";
+}
+const TICK={on:" · 🌐 Central sync ✓ — applied on every browser and device",off:" · ✕ Central sync not connected — saved on this browser only",pending:" · ⏳ Central sync pending — server not reachable, will retry",wrong:" · ⚠ Server password differs — saved on this browser only"};
+async function pushAndShow(msgId,baseText,keys){
+  const m=$(msgId);
+  if(m){m.className="pf-msg ok";m.textContent=baseText+(ITBL_CENTRAL?" · ⏳ syncing…":"")}
+  const st=await pushKeys(keys);
+  if(m){m.className="pf-msg"+(st==="on"?" ok":"");m.textContent=baseText+TICK[st]}
+  return st;
+}
+["itblSaveProfile","itblChangePw"].forEach(n=>{
+  const f=window[n];if(typeof f!=="function")return;const msg=n==="itblSaveProfile"?"pfProfMsg":"pfPwMsg";
+  window[n]=async function(){
+    await f.apply(this,arguments);
+    const m=$(msg);
+    if(m&&m.classList.contains("ok")&&!/syncing|Central sync/.test(m.textContent)){await pushAndShow(msg,m.textContent.replace(/\s*·.*$/,""),["itblAuthUser","itblProfileCfg"])}
+    paintAvatar();
+  };
+});
+
+/* ---------- 3. Profile picture (like a Gmail avatar) ---------- */
+function getU(){try{return JSON.parse(localStorage.getItem("itblAuthUser")||"null")}catch(e){return null}}
+window.paintAvatar=function(){
+  const u=getU(),pic=u&&u.pic;
+  const sn=$("suName"),sm=$("suMail");
+  if(u&&sn){sn.textContent=u.name||"User";if(sm){sm.textContent=u.email||"";sm.title=u.email||""}}
+  ["suAv","pfPhotoBox"].forEach(id=>{
+    const e=$(id);if(!e)return;
+    if(pic){e.style.backgroundImage="url("+pic+")";e.classList.add("has-pic")}
+    else{e.style.backgroundImage="";e.classList.remove("has-pic");e.textContent=((u&&u.name)||"U").charAt(0).toUpperCase()}
+  });
+};
+function fileToSquare(file,size){
+  return new Promise((res,rej)=>{
+    const img=new Image(),url=URL.createObjectURL(file);
+    img.onload=()=>{
+      const s=Math.min(img.naturalWidth,img.naturalHeight),c=document.createElement("canvas");c.width=c.height=size;
+      const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,size,size);
+      g.drawImage(img,(img.naturalWidth-s)/2,(img.naturalHeight-s)/2,s,s,0,0,size,size);
+      URL.revokeObjectURL(url);res(c.toDataURL("image/jpeg",0.85));
+    };
+    img.onerror=()=>{URL.revokeObjectURL(url);rej(Error("This file is not a readable image."))};
+    img.src=url;
+  });
+}
+async function setPic(dataUrl){
+  const u=getU();if(!u)return;
+  if(dataUrl)u.pic=dataUrl;else delete u.pic;
+  lsRawSet("itblAuthUser",JSON.stringify(u));   /* pushed explicitly below */
+  paintAvatar();
+  await pushAndShow("pfProfMsg",dataUrl?"Profile picture saved ✓":"Profile picture removed ✓",["itblAuthUser"]);
+}
+window.pfPhotoPick=function(){const f=$("pfPhotoFile");if(f)f.click()};
+window.pfPhotoRemove=function(){setPic(null)};
+(function(){const f=$("pfPhotoFile");if(!f)return;
+  f.addEventListener("change",async function(){
+    const file=this.files&&this.files[0];this.value="";if(!file)return;
+    try{if(!/^image\//.test(file.type))throw Error("Choose an image file (JPG, PNG, WebP).");await setPic(await fileToSquare(file,160))}
+    catch(e){const m=$("pfProfMsg");if(m){m.className="pf-msg";m.textContent=e.message}}
+  });
+})();
+/* keep an already signed-in browser signed in after the login e-mail is changed on another device */
+window.itblFixSession=function(){
+  try{const u=getU();if(!u)return;
+    [sessionStorage,localStorage].forEach(st=>{const raw=st.getItem("itblSession");if(!raw)return;const s=JSON.parse(raw);if(s&&s.u!==u.email){s.u=u.email;st.setItem("itblSession",JSON.stringify(s))}});
+  }catch(e){}
+};
+(function(){const sp=window.showPage;window.showPage=function(k){const r=sp.apply(this,arguments);if(k==="profile")setTimeout(paintAvatar,0);return r}})();
+window.addEventListener("load",()=>{paintAvatar();setTimeout(paintAvatar,1200)});
+paintAvatar();
+
+/* ---------- 4. FAQ: admin edit + central sync ---------- */
+window.faqCleanHtml=function(){
+  const c=$("faqEditor").cloneNode(true);c.removeAttribute("contenteditable");
+  c.querySelectorAll("[style]").forEach(e=>{e.style.display="";if(!(e.getAttribute("style")||"").trim())e.removeAttribute("style")});
+  c.querySelectorAll("details[open]").forEach(d=>d.removeAttribute("open"));
+  return c.innerHTML;
+};
+window.faqToggleEdit=function(){
+  const ed=$("faqEditor"),b=$("faqEditBtn");if(!ed)return;
+  if(ed.contentEditable==="true"){ed.contentEditable="false";if(b)b.textContent="✏️ Edit FAQ (admin)";return}
+  askSettingsPassword(()=>{ed.contentEditable="true";if(b)b.textContent="🔒 Stop editing";const st=$("faqState");if(st)st.textContent="Editing — click Save & Confirm to publish to all devices";ed.focus()});
+};
+window.faqSaveConfirm=function(){
+  const ed=$("faqEditor");if(!ed)return;
+  askSettingsPassword(async()=>{
+    const html=window.faqCleanHtml(),st=$("faqState");
+    try{lsRawSet(FAQ_KEY,html)}catch(e){alert("Could not save: "+e.message);return}
+    ed.dataset.dirty="";ed.contentEditable="false";const b=$("faqEditBtn");if(b)b.textContent="✏️ Edit FAQ (admin)";
+    if(st)st.textContent="Saved ✓"+(ITBL_CENTRAL?" · ⏳ syncing…":"");
+    const r=await pushKeys([FAQ_KEY]);
+    if(st)st.textContent="Saved & Confirmed ✓"+TICK[r];
+    syncToast(r==="on"?"FAQ saved for all computers ✓":"FAQ saved on this browser"+(r==="off"?" (central sync not connected)":" (central sync pending)"),r==="on");
+  });
+};
+(function(){const ed=$("faqEditor");if(ed)ed.addEventListener("input",()=>{ed.dataset.dirty="1"})})();
+/* a FAQ changed on another device appears here without a manual reload */
+window.faqRefreshFromStore=function(){
+  const ed=$("faqEditor");if(!ed||ed.dataset.dirty==="1"||ed.contentEditable==="true")return;
+  const v=lsGet(FAQ_KEY);if(v&&v!==window.faqCleanHtml()){ed.innerHTML=v;const st=$("faqState");if(st)st.textContent="Updated from central sync ✓"}
+};
+})();
+
+</script>
+<script>
+/* =====================================================================
+ * v8: Forgot settings password (code by e-mail) — syncs to all devices
+ * ===================================================================== */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const RK="itblSetPwReset";
+let mode=null;
+function urls(){
+  let c={};try{c=JSON.parse(localStorage.getItem("itblProfileCfg")||"{}")}catch(e){}
+  const l=[c.appUrl,c.appUrl2||(typeof BACKUP_BAKED!=="undefined"?BACKUP_BAKED:""),ITBL_CENTRAL].map(x=>String(x||"").trim()).filter(x=>/^https:\/\/script\.google\.com\/.+\/exec$/.test(x));
+  return l.filter((x,i)=>l.indexOf(x)===i);
+}
+async function post(url,body){
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);
+  try{const r=await fetch(url,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body),signal:c.signal,redirect:"follow"});return await r.json()}
+  finally{clearTimeout(t)}
+}
+async function hash(t){
+  try{if(window.crypto&&crypto.subtle){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}}catch(e){}
+  let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))|0;return "d"+(h>>>0).toString(16);
+}
+function rnd6(){const a=new Uint32Array(1);(window.crypto||{getRandomValues:x=>{x[0]=Math.floor(Math.random()*4e9)}}).getRandomValues(a);return String(100000+(a[0]%900000))}
+function mask(e){e=String(e||"");const i=e.indexOf("@");return i<2?e:e.charAt(0)+"***"+e.slice(i)}
+function adminUser(){try{return JSON.parse(localStorage.getItem("itblAuthUser")||"null")}catch(e){return null}}
+
+window.itblForgotSettingsPw=function(){
+  if($("pwResetOv"))return;
+  mode=null;
+  const ov=document.createElement("div");ov.id="pwResetOv";
+  ov.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100001;display:flex;align-items:center;justify-content:center;padding:12px";
+  const inp='style="width:100%;box-sizing:border-box;padding:9px;border:1px solid #bdb9aa;border-radius:7px;font-size:14px;margin-top:4px"';
+  ov.innerHTML='<div style="background:#fff;border:2px solid #15803d;border-radius:12px;padding:20px 22px;width:min(94vw,380px);box-shadow:0 8px 30px rgba(0,0,0,.35);max-height:92vh;overflow:auto">'
+   +'<div style="font-weight:800;font-size:16px;margin-bottom:6px">🔑 Forgot settings password</div>'
+   +'<div style="font-size:12.5px;color:#555;line-height:1.5">A 6-digit code is sent to the admin e-mail. It is valid for 10 minutes. Then choose a new password; with Central Sync connected it is applied on every device.</div>'
+   +'<button class="btn small" id="fpSend" type="button" style="margin:12px 0 4px">📧 Send code</button>'
+   +'<div id="fpMsg" style="font-size:12.5px;min-height:34px;color:#555;line-height:1.45"></div>'
+   +'<label style="font-size:12.5px;font-weight:700">Code from e-mail</label><input id="fpCode" '+inp+' inputmode="numeric" autocomplete="one-time-code" maxlength="6">'
+   +'<label style="font-size:12.5px;font-weight:700;display:block;margin-top:8px">New password (min 6)</label><input id="fpP1" type="password" autocomplete="new-password" '+inp+'>'
+   +'<label style="font-size:12.5px;font-weight:700;display:block;margin-top:8px">Confirm new password</label><input id="fpP2" type="password" autocomplete="new-password" '+inp+'>'
+   +'<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px"><button class="btn small secondary" id="fpCancel" type="button">Cancel</button><button class="btn small" id="fpReset" type="button">Reset password</button></div></div>';
+  document.body.appendChild(ov);
+  const msg=(t,ok)=>{const m=$("fpMsg");m.textContent=t;m.style.color=ok===true?"#166534":ok===false?"#b91c1c":"#555"};
+  const close=()=>ov.remove();
+  $("fpCancel").onclick=close;
+  $("fpSend").onclick=async()=>{
+    const btn=$("fpSend");btn.disabled=true;msg("Sending code…");
+    try{
+      if(ITBL_CENTRAL){
+        const r=await centralCall({action:"pwreset_send"});
+        if(r&&r.success){mode="central";msg("✓ Code sent to "+(r.sentTo||"the admin e-mail")+". Valid for 10 minutes.",true);return}
+        if(r&&r.rate){msg(r.message||"Please wait a minute before asking again.",false);return}
+        if(r&&!r.wrong&&r.message){msg("Server: "+r.message,false)}
+      }
+      const u=adminUser();
+      if(!u||!u.email){msg("No admin e-mail is saved on this device. Install the updated Central Apps Script (Central Control) so the code can go to the script owner's Gmail.",false);return}
+      const l=urls();
+      if(!l.length){msg("No App URL / Central URL is set, so no e-mail can be sent.",false);return}
+      const code=rnd6(),salt=Math.random().toString(36).slice(2);
+      lsRawSet(RK,JSON.stringify({h:await hash(salt+"|"+code),s:salt,exp:Date.now()+600000}));
+      let sent=false;const errs=[];
+      for(const url of l){
+        try{const r=await post(url,{action:"sendmail",to:u.email,subject:"ITBL settings password reset code",body:"Your ITBL settings password reset code is: "+code+". It expires in 10 minutes. If you did not request it, ignore this e-mail."});
+          if(r&&(r.ok||r.success)){sent=true;break}errs.push((r&&r.message)||"refused")}
+        catch(e){errs.push(e.name==="AbortError"?"timeout":e.message)}
+      }
+      if(sent){mode="local";msg("✓ Code sent to "+mask(u.email)+". Valid for 10 minutes.",true)}
+      else{localStorage.removeItem(RK);msg("Could not send the e-mail ("+errs.join("; ")+"). Update the Central Apps Script from Central Control and try again.",false)}
+    }finally{btn.disabled=false}
+  };
+  $("fpReset").onclick=async()=>{
+    const code=$("fpCode").value.trim(),p=$("fpP1").value,p2=$("fpP2").value;
+    if(!code)return msg("Enter the code from the e-mail.",false);
+    if(p.length<6)return msg("New password must be at least 6 characters.",false);
+    if(p!==p2)return msg("Passwords do not match.",false);
+    const btn=$("fpReset");btn.disabled=true;msg("Checking…");
+    try{
+      let serverDone=false;
+      if(ITBL_CENTRAL){
+        const r=await centralCall({action:"pwreset_confirm",code,newpw:p});
+        if(r&&r.success)serverDone=true;
+        else if(r&&r.message&&!r.wrong&&!r.badcode){msg("Server: "+r.message,false);return}
+      }
+      if(!serverDone){
+        let rec=null;try{rec=JSON.parse(localStorage.getItem(RK)||"null")}catch(e){}
+        const ok=!!(rec&&rec.exp>Date.now()&&(await hash(rec.s+"|"+code))===rec.h);
+        if(!ok)return msg("The code is wrong or has expired.",false);
+        localStorage.removeItem(RK);
+      }
+      lsRawSet(SETTINGS_PASSWORD_KEY,p);window.__itblPw=p;window.__itblPwAt=Date.now();
+      close();const lk=$("pwOverlay");if(lk)lk.remove();
+      if(serverDone){syncToast("Settings password reset ✓ — applied on every device",true);try{setSyncStatus(true)}catch(e){}}
+      else if(ITBL_CENTRAL){alert("The password was reset on this browser only.\n\nTo apply it on every device, install the updated Central Apps Script (Central Control → Apps Script code), deploy a new version, then use Forgot password again.")}
+      else syncToast("Settings password reset ✓",true);
+    }finally{btn.disabled=false}
+  };
+  setTimeout(()=>{const b=$("fpSend");if(b)b.focus()},50);
+};
+})();
+
+</script>
+<script>
+/* App URL card: password lock + edit + central sync (all devices) */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const card=$("pfAppUrl").closest(".card"),body=card.querySelector(".card-body");
+const bar=document.createElement("div");bar.className="card-body";bar.style.cssText="display:flex;gap:10px;flex-wrap:wrap;align-items:center";
+bar.innerHTML='<span class="small-note" style="flex:1;min-width:200px;margin:0">🔒 App URL settings are locked. Enter the settings password to open, edit or test them.</span><button class="btn" type="button" id="pfUnlock">🔓 Unlock</button><button class="btn secondary" type="button" onclick="itblForgotSettingsPw()">🔑 Forgot password?</button>';
+card.insertBefore(bar,body);
+const ctl=document.createElement("div");ctl.className="actions";ctl.style.marginBottom="10px";
+ctl.innerHTML='<button class="btn secondary" type="button" id="pfEd">✏️ Edit URLs</button><button class="btn" type="button" id="pfSv" disabled>💾 Save &amp; sync to all devices</button><button class="btn secondary" type="button" id="pfLk">🔒 Lock</button><span id="pfAppMsg" class="small-note" style="margin:0"></span>';
+body.insertBefore(ctl,body.firstChild);
+const ins=[$("pfAppUrl"),$("pfAppUrl2")],msg=(t,ok)=>{const m=$("pfAppMsg");m.textContent=t;m.style.color=ok?"#166534":"#b91c1c"};
+function edit(on){ins.forEach(i=>i.readOnly=!on);$("pfSv").disabled=!on}
+function show(on){body.style.display=on?"":"none";bar.style.display=on?"none":"flex";edit(false);if(!on)msg("")}
+show(false);
+$("pfUnlock").onclick=()=>askSettingsPassword(()=>show(true));
+$("pfLk").onclick=()=>show(false);
+$("pfEd").onclick=()=>needPerm(()=>{edit(true);ins[0].focus();msg("Editing — click Save & sync when done.",true)});
+$("pfSv").onclick=()=>needPerm(async()=>{
+  const u=ins.map(i=>i.value.trim()),ok=x=>!x||/^https:\/\/script\.google\.com\/.+\/exec$/.test(x);
+  if(!u[0]||!ok(u[0])||!ok(u[1]))return msg("URL must look like https://script.google.com/macros/s/…/exec",false);
+  let c={};try{c=JSON.parse(localStorage.getItem("itblProfileCfg")||"{}")}catch(e){}
+  c.appUrl=u[0];c.appUrl2=u[1];const v=JSON.stringify(c);localStorage.setItem("itblProfileCfg",v);
+  edit(false);msg("Saved on this browser · ⏳ syncing…",true);
+  if(!ITBL_CENTRAL)return msg("Saved on this browser only — Central Sync is not connected.",false);
+  const r=await centralCall({action:"set",pw:centralPw(),items:{itblProfileCfg:v}});
+  if(r&&r.success){msg("Saved ✓ 🌐 applied on every device (they update within ~45 s)",true);try{itblLive()}catch(e){}}
+  else msg(r&&r.wrong?"Server password differs — saved on this browser only.":"Server not reachable — saved here, will retry.",false);
+});
+const sp=window.showPage;if(typeof sp==="function")window.showPage=function(k){const r=sp.apply(this,arguments);if(k==="profile")show(false);return r};
+})();
+</script>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const h=$("pfFbHead");if(h)h.onclick=()=>{const b=$("pfFbBody");b.style.display=b.style.display==="none"?"":"none"};
+function urls(){let c={};try{c=JSON.parse(localStorage.getItem("itblProfileCfg")||"{}")}catch(e){}
+  const l=[c.appUrl,c.appUrl2,typeof ITBL_CENTRAL!=="undefined"?ITBL_CENTRAL:""].map(x=>String(x||"").trim()).filter(x=>/^https:\/\/script\.google\.com\/.+\/exec$/.test(x));
+  return l.filter((x,i)=>l.indexOf(x)===i)}
+async function ping(u){const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
+  try{const r=await fetch(u,{signal:c.signal,redirect:"follow"}),j=JSON.parse(await r.text());return !!(j.ok||j.success)}catch(e){return false}finally{clearTimeout(t)}}
+let busy=false;
+async function chk(){
+  const e=$("suConn");if(!e||busy)return;busy=true;
+  const l=urls();let st,tip;
+  if(!l.length){st="⚪";tip="No server URL set"}
+  else{const r=await Promise.all(l.map(ping));
+    if(r.some(Boolean)){st="✅";tip="Server connected ("+r.filter(Boolean).length+"/"+l.length+" URL online)"}else{st="⏳";tip="Server not reachable — pending / retrying"}}
+  e.textContent=st;e.title=tip;busy=false}
+window.addEventListener("load",()=>setTimeout(chk,1500));
+setInterval(()=>{if(!document.hidden)chk()},60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)chk()});
+const lv=window.itblLive;if(typeof lv==="function")window.itblLive=function(){chk();return lv.apply(this,arguments)};
+})();
+</script>
+<script>
+/* ===== A2P Error Description: admin edit (password) · central sync · download ===== */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const ser1=r=>r.join(" ## "),ser2=r=>r.join(" ## ");
+function parse(t,min,max){return t.split(/\r?\n/).map(x=>x.trim()).filter(Boolean).map(l=>{const p=l.split("##").map(x=>x.trim());if(p.length<min)throw new Error("Need "+min+" fields separated by ## in: "+l.slice(0,60));while(p.length<max)p.push("");return p.slice(0,max)})}
+function modal(){
+  if($("a2pEdOv"))return;
+  const ov=document.createElement("div");ov.id="a2pEdOv";ov.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100000;display:flex;align-items:center;justify-content:center;padding:12px";
+  const ta='style="width:100%;height:210px;box-sizing:border-box;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:8px;border:1px solid #bdb9aa;border-radius:7px"';
+  ov.innerHTML='<div style="background:#fff;border-radius:12px;padding:18px 20px;width:min(96vw,980px);max-height:94vh;overflow:auto"><div style="font-weight:800;font-size:16px">✏️ Edit Error Description (CP ↔ ANS)</div><p class="small-note">One row per line, fields separated by <b>##</b>. Action points inside a row use <b>|</b>. In the 9xxx table, <b>@</b> means “same as the previous column”.</p>'
+   +'<b style="font-size:13px">1xxx — Code ## Error Description ## Applies to API ## Action Points</b><textarea id="a2pT1" '+ta+'></textarea>'
+   +'<b style="font-size:13px;display:block;margin-top:10px">9xxx — Code ## Message ## Reason (Transactional) ## Reason (Promotional) ## Reason (Proxy API)</b><textarea id="a2pT2" '+ta+'></textarea>'
+   +'<div id="a2pEdMsg" class="small-note" style="min-height:18px"></div><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn small secondary" id="a2pEdCancel" type="button">Cancel</button><button class="btn small" id="a2pEdSave" type="button">Save &amp; sync to all devices</button></div></div>';
+  document.body.appendChild(ov);
+  $("a2pT1").value=window._a2pD1.map(ser1).join("\n");$("a2pT2").value=window._a2pD2.map(ser2).join("\n");
+  $("a2pEdCancel").onclick=()=>ov.remove();
+  $("a2pEdSave").onclick=()=>needPerm(()=>{
+    try{
+      const d1=parse($("a2pT1").value,2,4),d2=parse($("a2pT2").value,2,5);
+      localStorage.setItem("itblA2pD1",JSON.stringify(d1));localStorage.setItem("itblA2pD2",JSON.stringify(d2));
+      _a2pBuiltin=null;ov.remove();a2pView(A2P_BUILTIN_ID);
+    }catch(e){const m=$("a2pEdMsg");m.textContent="✕ "+e.message;m.style.color="#b91c1c"}
+  });
+}
+window.a2pEdit=()=>needPerm(()=>{a2pBuiltinItem();modal()});
+window.a2pResetDefault=()=>needPerm(()=>{if(!confirm("Restore the original built-in error list for every device?"))return;localStorage.removeItem("itblA2pD1");localStorage.removeItem("itblA2pD2");_a2pBuiltin=null;a2pView(A2P_BUILTIN_ID)});
+window.a2pWord=async()=>{const it=a2pBuiltinItem(),h='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>table{border-collapse:collapse}td,th{border:1px solid #888;padding:4px;font:11pt Calibri}</style></head><body>'+it.html+'</body></html>';const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+h],{type:"application/msword"}));a.download="A2P_Error_Description_CP-ANS.doc";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)};
+window.a2pCsv=()=>{a2pBuiltinItem();const q=v=>'"'+String(v).replace(/"/g,'""').replace(/\|/g,"; ")+'"',rows=[["1xxx Code","Error Description","Applies to API","Action Points"]].concat(window._a2pD1,[[],["9xxx Code","Message","Reason (Transactional)","Reason (Promotional)","Reason (Proxy API)"]],window._a2pD2.map(r=>[r[0],r[1],r[2],r[3]==="@"?r[2]:r[3],r[4]==="@"?r[2]:r[4]]));const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+rows.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"}));a.download="A2P_Error_Description_CP-ANS.csv";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)};
+window.a2pPdf=async()=>{
+  let root=null;
+  try{
+    if(!(window.jspdf&&window.html2canvas)){
+      await loadLib("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js",()=>window.jspdf);
+      await loadLib("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",()=>window.html2canvas);
+    }
+    const it=a2pBuiltinItem();
+    root=document.createElement("div");
+    root.style.cssText="position:fixed;left:-99999px;top:0;width:1100px;box-sizing:border-box;background:#fff;color:#111;padding:24px;font:13px/1.5 Arial,Helvetica,sans-serif";
+    root.innerHTML='<style>.pdfx table{border-collapse:collapse;width:100%;font-size:13px}.pdfx th,.pdfx td{border:1px solid #cfd4e2;padding:7px 9px;vertical-align:top;text-align:left}.pdfx th{background:#2a2a72;color:#fff}.pdfx tr:nth-child(even) td{background:#fafbff}.pdfx td div{margin:1px 0}.pdfx .small-note{color:#555;font-size:12px}</style><div class="pdfx"><h2 style="margin:0 0 12px;color:#2a2a72">A2P Error Analysis — Error Description (CP ↔ ANS)</h2>'+it.html+'</div>';
+    document.body.appendChild(root);
+    root.querySelectorAll("div[style*='overflow']").forEach(d=>d.style.overflow="visible");
+    const SC=2,canvas=await html2canvas(root,{scale:SC,backgroundColor:"#ffffff"});
+    const rb=root.getBoundingClientRect().top;
+    const cuts=Array.from(root.querySelectorAll("tr,h3,p")).map(e=>Math.round((e.getBoundingClientRect().bottom-rb)*SC)).sort((a,b)=>a-b);
+    const {jsPDF}=window.jspdf,pdf=new jsPDF("l","mm","a4"),PW=297,PH=210,M=8,CW=PW-2*M,CH=PH-2*M-4;
+    const W=canvas.width,H=canvas.height,pagePx=Math.floor(CH/CW*W);
+    let y=0,page=0;
+    while(y<H){
+      let end=Math.min(y+pagePx,H);
+      if(end<H){let best=0;for(const c of cuts){if(c>y+pagePx*0.5&&c<=end)best=c}if(best)end=best}
+      const sl=document.createElement("canvas");sl.width=W;sl.height=end-y;
+      const cx=sl.getContext("2d");cx.fillStyle="#fff";cx.fillRect(0,0,W,sl.height);cx.drawImage(canvas,0,y,W,end-y,0,0,W,end-y);
+      if(page)pdf.addPage();
+      pdf.addImage(sl.toDataURL("image/jpeg",0.92),"JPEG",M,M,CW,(end-y)/W*CW);
+      page++;y=end;
+    }
+    const n=pdf.getNumberOfPages();
+    for(let i=1;i<=n;i++){pdf.setPage(i);pdf.setFontSize(8);pdf.setTextColor(120);pdf.text("Page "+i+" of "+n,PW-M,PH-5,{align:"right"})}
+    pdf.save("A2P_Error_Description_CP-ANS.pdf");
+  }catch(e){alert("PDF could not be created: "+(e&&e.message||e))}
+  finally{if(root)root.remove()}
+};
+const v=window.a2pView;
+window.a2pView=a2pView=async function(id){
+  const r=await v.apply(this,arguments);
+  if(id===A2P_BUILTIN_ID){const h=document.querySelector("#a2pViewer .a2p-vh");if(h&&!h.querySelector(".a2p-ed")){const d=document.createElement("span");d.className="a2p-ed";d.style.cssText="display:flex;gap:6px;flex-wrap:wrap";
+    d.innerHTML='<button class="btn small" type="button" onclick="a2pEdit()">✏️ Edit (password)</button><button class="btn small secondary" type="button" onclick="a2pDownload(A2P_BUILTIN_ID)">↓ HTML</button><button class="btn small secondary" type="button" onclick="a2pWord()">↓ Word</button><button class="btn small secondary" type="button" onclick="a2pPdf()">↓ PDF</button><button class="btn small secondary" type="button" onclick="a2pResetDefault()">↩ Default</button>';h.appendChild(d)}}
+  return r};
+})();
+/* 1xxx status explanation + backup */
+(function(){
+const old=window.itblAutoStatus;if(typeof old!=="function")return;
+window.itblAutoStatus=function(kind,type){
+  const r=old.apply(this,arguments);
+  if(kind==="r1"){try{const d=r1State[type];if(!d)return r;const by={};d.selected.forEach(x=>{const c=x.client||"null";by[c]=(by[c]||0)+1});
+    const top=Object.entries(by).sort((a,b)=>b[1]-a[1])[0],lim=hlGet(),el=document.getElementById("r1StatusWhy");
+    if(el)el.textContent=type.toUpperCase()+": highest client "+(top?top[0]+" = "+top[1].toLocaleString():"none")+" · threshold "+lim.toLocaleString()+" → "+(top&&top[1]>lim?"High Alert":"Normal")}catch(e){}}
+  return r};
+})();
+</script>
+<script>
+/* Firebase card: password edit/save (synced) + connection test */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id),body=$("pfFbBody");if(!body)return;
+const ins=[$("pfFbKey"),$("pfFbProj")];
+const ctl=document.createElement("div");ctl.className="actions";ctl.style.cssText="margin-bottom:10px;align-items:center";
+ctl.innerHTML='<button class="btn secondary" type="button" id="pfFbEd">✏️ Edit (password)</button><button class="btn" type="button" id="pfFbSv" disabled>💾 Save &amp; sync to all devices</button><button class="btn secondary" type="button" id="pfFbPing">🧪 Test connection (ping)</button><label style="font-size:12.5px;display:flex;gap:6px;align-items:center"><input type="checkbox" id="pfFbMail" disabled> Firebase “Trigger Email” extension is installed (send reset codes via Firebase)</label><span id="pfFbMsg" class="small-note" style="margin:0;flex-basis:100%"></span>';
+body.insertBefore(ctl,body.firstChild);
+const cfgR=()=>{try{return JSON.parse(localStorage.getItem("itblProfileCfg")||"{}")}catch(e){return {}}};
+const msg=(t,ok)=>{const m=$("pfFbMsg");m.textContent=t;m.style.color=ok?"#166534":"#b91c1c"};
+const badge=(st,t)=>{const b=$("pfFbBadge");if(b){b.className="pf-badge "+st;b.textContent=t}};
+function edit(on){ins.forEach(i=>i.readOnly=!on);$("pfFbMail").disabled=!on;$("pfFbSv").disabled=!on}
+function load(){const c=cfgR();$("pfFbMail").checked=!!c.fbMail;edit(false)}
+load();
+$("pfFbEd").onclick=()=>needPerm(()=>{edit(true);ins[0].focus();msg("Editing — click Save & sync when done.",true)});
+$("pfFbSv").onclick=()=>needPerm(async()=>{
+  const key=ins[0].value.trim(),proj=ins[1].value.trim();
+  if((key||proj)&&!(key&&/^[a-z0-9\-]+$/i.test(proj)))return msg("Enter both the Web API Key and a valid Project ID (or clear both).",false);
+  const c=cfgR();c.fbKey=key;c.fbProj=proj;c.fbMail=!!$("pfFbMail").checked;const v=JSON.stringify(c);
+  localStorage.setItem("itblProfileCfg",v);edit(false);msg("Saved on this browser · ⏳ syncing…",true);
+  if(!ITBL_CENTRAL)return msg("Saved on this browser only — Central Sync is not connected.",false);
+  const r=await centralCall({action:"set",pw:centralPw(),items:{itblProfileCfg:v}});
+  if(r&&r.success){msg("Saved ✓ 🌐 applied on every device (within ~45 s)",true);ping()}
+  else msg(r&&r.wrong?"Server password differs — saved on this browser only.":"Server not reachable — saved here, will retry.",false)});
+async function ping(){
+  const key=ins[0].value.trim(),proj=ins[1].value.trim(),o=$("pfFbOut");
+  if(!key||!proj){badge("","Not set");msg("Enter the Web API Key and Project ID first.",false);return}
+  badge("","⏳ Checking…");msg("Testing…",true);
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);
+  try{
+    const r=await fetch("https://firestore.googleapis.com/v1/projects/"+encodeURIComponent(proj)+"/databases/(default)/documents/itbl_tests/_ping?key="+encodeURIComponent(key),{signal:c.signal});
+    const j=await r.json().catch(()=>({})),em=(j.error&&j.error.message)||"";
+    const good=r.ok||r.status===403||(r.status===404&&/^Document /.test(em));
+    badge(good?"on":"off",good?"✓ Connected":"✕ Disconnected");
+    const t2=good?"✓ Server OK (HTTP "+r.status+")"+(r.status===403?" — project reachable; Firestore rules block reads":""):"✕ "+(em||"HTTP "+r.status);
+    msg(t2,good);if(o){o.textContent=t2;o.className="pf-out "+(good?"ok":"bad")}
+  }catch(e){badge("off","✕ Disconnected");msg("✕ Not reachable: "+(e.name==="AbortError"?"timeout":e.message),false)}
+  finally{clearTimeout(t)}
+}
+$("pfFbPing").onclick=ping;
+const sp=window.showPage;if(typeof sp==="function")window.showPage=function(k){const r=sp.apply(this,arguments);if(k==="profile")setTimeout(()=>{load();if(ins[0].value&&ins[1].value)ping()},50);return r};
 })();
 </script>
 </body>
