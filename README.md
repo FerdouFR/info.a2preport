@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+/* on-screen diagnostics: shows the first JS error / Jekyll wrapping so a blank page can be explained without F12 */
+(function(){var shown=false;function bar(t){if(shown)return;shown=true;function put(){var d=document.createElement("div");d.id="itblDiag";d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#7f1d1d;color:#fff;font:12px/1.4 monospace;padding:8px 12px;white-space:pre-wrap;max-height:40vh;overflow:auto";d.textContent=t+"\n(tap to close)";d.onclick=function(){d.remove()};document.body.appendChild(d)}if(document.body)put();else document.addEventListener("DOMContentLoaded",put)}
+window.addEventListener("error",function(e){bar("JS ERROR: "+(e.message||"")+"\n"+(e.filename||"").split("/").pop()+":"+(e.lineno||"")+":"+(e.colno||""))});
+window.addEventListener("unhandledrejection",function(e){bar("PROMISE ERROR: "+((e.reason&&e.reason.message)||e.reason))});
+window.addEventListener("load",function(){var g=document.querySelector('meta[name="generator"]');var need=["reportContent","httpReportSection","mnoFile","httpFile","a2pViewer"],miss=need.filter(function(i){return !document.getElementById(i)});
+if(miss.length||(g&&/jekyll/i.test(g.content)))bar("PAGE STRUCTURE PROBLEM — missing: "+(miss.join(", ")||"none")+(g?"\nJekyll is processing this file: name it index.html, remove any front matter, add an empty .nojekyll file.":""))})})();
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Report Operation - ITBL Report Regenerator</title>
