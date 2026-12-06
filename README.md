@@ -7,7 +7,7 @@
 window.addEventListener("error",function(e){bar("JS ERROR: "+(e.message||"")+"\n"+(e.filename||"").split("/").pop()+":"+(e.lineno||"")+":"+(e.colno||""))});
 window.addEventListener("unhandledrejection",function(e){bar("PROMISE ERROR: "+((e.reason&&e.reason.message)||e.reason))});
 window.addEventListener("load",function(){var g=document.querySelector('meta[name="generator"]');var need=["reportContent","httpReportSection","mnoFile","httpFile","a2pViewer"],miss=need.filter(function(i){return !document.getElementById(i)});
-if(miss.length||(g&&/jekyll/i.test(g.content)))bar("PAGE STRUCTURE PROBLEM — missing: "+(miss.join(", ")||"none")+(g?"\nJekyll is processing this file: name it index.html, remove any front matter, add an empty .nojekyll file.":""))})})();
+if(miss.length)bar("PAGE STRUCTURE PROBLEM — missing: "+(miss.join(", ")||"none")+(g?"\nJekyll is processing this file: name it index.html, remove any front matter, add an empty .nojekyll file.":""))})})();
 </script>
 
 <meta charset="UTF-8">
@@ -977,8 +977,9 @@ mark{background:#fde68a}
     <div class="card-title">📡 Live Drive Activity <span class="livedot">● LIVE</span></div>
     <div class="card-body">
       <div class="field" style="margin:0 0 10px"><label>Live Activity Web App URL (separate Apps Script)</label>
-        <input id="dlogUrl" type="url" placeholder="https://script.google.com/macros/s/…/exec">
-        <div class="actions" style="margin-top:6px"><button class="btn small" onclick="dlogSaveUrl()">Save URL</button><button class="btn small secondary" onclick="dlogTest()">🧪 Test Web App</button><button class="btn small secondary" onclick="dlogClearUrl()">Disconnect</button><span id="dlogUrlMsg" class="small-note" style="margin:0"></span></div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px"><span id="dlogBadge" class="pf-badge">⏳ Checking…</span><span class="small-note sync-status" style="margin:0;font-weight:700"></span></div>
+        <input id="dlogUrl" type="url" readonly placeholder="https://script.google.com/macros/s/…/exec">
+        <div class="actions" style="margin-top:6px"><button class="btn small secondary" onclick="dlogEditUrl()">✏️ Edit URL 🔒</button><button class="btn small" onclick="dlogSaveUrl()">Save URL</button><button class="btn small secondary" onclick="dlogTest()">🧪 Test Web App</button><button class="btn small secondary" onclick="dlogClearUrl()">Disconnect</button><span id="dlogUrlMsg" class="small-note" style="margin:0"></span></div>
         <p class="small-note">A permanent URL is built into this file. Changing it needs the settings password, and the change is applied to all devices automatically (Central Sync). To use a separate app: copy the code below, deploy it as a Web App (Execute as: Me, Access: Anyone), paste the /exec URL here and click Test.</p>
         <details><summary class="small-note" style="cursor:pointer;font-weight:700">Apps Script code for this URL</summary>
           <textarea id="dlogCode" readonly style="width:100%;height:150px;font:12px ui-monospace,Menlo,Consolas,monospace;margin-top:6px"></textarea>
@@ -1654,6 +1655,8 @@ const FAQ_V3=`<div class="faq-section-title">Getting Started</div>
 <details class="faq-item"><summary>How do I change the Central Control Web App URL or Google Sheet?</summary><div class="faq-answer"><ol><li>Open <b>Central Control</b> (settings password).</li><li>Click <b>✏️ Edit URL</b> or <b>✏️ Edit Sheet</b> and enter the password again to unlock the field.</li><li>Paste the new link and click <b>Save</b>. The new Web App URL is tested first; if it works, it is pushed to the old server too, so every other device switches automatically.</li></ol><p>To give a brand-new browser the URL instantly, use <b>Copy hard-code line</b> and replace <b>CENTRAL_BAKED</b> in the HTML once.</p></div></details>
 <details class="faq-item"><summary>Can I edit and test the Drive folder link and Web App URL?</summary><div class="faq-answer"><p>Yes. Unlock Drive Settings, edit the folder link and the ITBL Auto-Upload Web App URL, then use <b>🧪 Test Web App</b> or <b>🧪 Test Folder Link</b>. Saving needs the settings password twice, and the saved links sync to all devices; the status line shows whether sync worked.</p></div></details>
 <details class="faq-item"><summary>Why does the sign-in page show only “Report Operations”?</summary><div class="faq-answer"><p>The sign-in page now shows the company logo and the title <b>Report Operations</b>. On a new device the account is fetched from Central Sync first, so you only ever see the final sign-in view.</p></div></details>
+<details class="faq-item"><summary>How do I change the Live Activity Web App URL?</summary><div class="faq-answer"><p>Open <b>Drive Tool → Live Drive Activity</b>. The URL field is locked: click <b>✏️ Edit URL</b>, enter the settings password, paste the new /exec URL and click <b>Save URL</b> (password again). It is tested, saved and synced to all devices. The badge shows <b>✓ Connected</b> or <b>✕ Disconnected</b> for the server.</p></div></details>
+<details class="faq-item"><summary>Why was data missing from some 4xx/5xx or DLR files?</summary><div class="faq-answer"><p>A stray double-quote inside an unquoted log line used to make the CSV reader skip the rows after it. The reader now treats such quotes as plain text, so every row is read. Re-upload the file and generate again.</p></div></details>
 <div class="faq-section-title">❓ FAQ</div>
 <details class="faq-item"><summary>Who can edit this FAQ, and does it sync to other devices?</summary><div class="faq-answer"><p>Only the admin. Click <b>Edit FAQ (admin)</b>, enter the settings password, edit, then click <b>Save &amp; Confirm</b>. When Central Sync shows <b>✓ connected</b>, the FAQ is saved for every browser and device; pages that are already open refresh on the next sync.</p></div></details>
 <details class="faq-item"><summary>Can I search, edit, save or export this FAQ?</summary><div class="faq-answer"><ul><li><b>Search</b> – type in the search box; <b>Expand All / Collapse All</b> opens or closes every topic.</li><li><b>Edit</b> – the FAQ text is editable; changes stay temporary until you click <b>Save &amp; Confirm</b> and enter the password.</li><li><b>↓ Download Word</b> exports a separate copy.</li></ul></div></details>
@@ -1667,7 +1670,7 @@ const FAQ_V3=`<div class="faq-section-title">Getting Started</div>
 <details class="faq-item"><summary>What is the Live Tracking card on the Dashboard?</summary><div class="faq-answer"><p>It shows the last 5 visits, total visits and unique IPs in the last 72 hours, and refreshes every 30 seconds. A green <b>\u2713 Connected</b> means the central history from all devices is being read. Open the <b>Tracking</b> page for the full list and CSV export.</p></div></details>
 <details class="faq-item"><summary>The preview is too small or too large – what can I do?</summary><div class="faq-answer"><p>Use the zoom controls in the preview title (− / 100% / + / ⛶) or double-click the preview. Click <b>100%</b> to return to normal size.</p></div></details>
 `;
-const FAQ_VER="v19";
+const FAQ_VER="v20";
 function faqInit(){
   const ed=document.getElementById("faqEditor");if(!ed)return;
   let content=lsGet(FAQ_KEY);
@@ -2034,7 +2037,11 @@ function parseCSV(text){
     for(let i=0;i<text.length;i++){
         const ch=text[i];
         if(ch==='"'&&quoted&&text[i+1]==='"'){cell+='"';i++;}
-        else if(ch==='"'){quoted=!quoted;}
+        else if(ch==='"'){
+            if(quoted){const n=text[i+1];if(n===undefined||n===delimiter||n==="\n"||n==="\r")quoted=false;else cell+=ch;}
+            else if(cell==="")quoted=true;
+            else cell+=ch;
+        }
         else if(ch===delimiter&&!quoted){row.push(cell);cell="";}
         else if((ch==="\n"||ch==="\r")&&!quoted){
             if(ch==="\r"&&text[i+1]==="\n")i++;
@@ -2736,7 +2743,7 @@ function r9ParseCSV(text){
  const rows=[];let row=[],cell='',q=false;
  for(let i=0;i<text.length;i++){let c=text[i],n=text[i+1];
   if(c==='"'&&q&&n==='"'){cell+='"';i++}
-  else if(c==='"')q=!q;
+  else if(c==='"'){if(q){if(n===undefined||n===delim||n==='\n'||n==='\r')q=false;else cell+=c}else if(cell==='')q=true;else cell+=c}
   else if(c===delim&&!q){row.push(cell);cell=''}
   else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&n==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell=''}
   else cell+=c;
@@ -4489,7 +4496,12 @@ function dlogRender(){
 /* ---- Live Drive Activity: separate Web App URL (save / test / disconnect / code) ---- */
 function dlogMsg(cls,t){const m=document.getElementById("dlogUrlMsg");if(m){m.className="small-note "+cls;m.textContent=t}}
 function dlogInitUrl(){const i=document.getElementById("dlogUrl"),c=document.getElementById("dlogCode");if(i&&document.activeElement!==i)i.value=dlogOwnUrl();if(c&&!c.value)c.value=DLOG_APPS_SCRIPT}
+let _dlogEdit=false;
+function dlogEditUrl(){askSettingsPassword(function(){_dlogEdit=true;const i=document.getElementById("dlogUrl");i.readOnly=false;i.focus();i.select();dlogMsg("","\u270f\ufe0f Unlocked \u2014 paste the new URL, then click Save URL.")})}
+function dlogLockUrl(){_dlogEdit=false;const i=document.getElementById("dlogUrl");if(i)i.readOnly=true}
+function dlogBadge(state,t){const b=document.getElementById("dlogBadge");if(!b)return;b.className="pf-badge "+(state||"");b.textContent=state==="on"?"\u2713 Connected":state==="off"?"\u2715 Disconnected":"\u23f3 "+(t||"Checking\u2026")}
 function dlogSaveUrl(){
+  if(!_dlogEdit)return dlogMsg("cc-bad","\ud83d\udd12 Click \u270f\ufe0f Edit URL first (settings password required).");
   const u=(document.getElementById("dlogUrl").value||"").trim();
   if(!ccValidUrl(u))return dlogMsg("cc-bad","\u2715 Enter a valid Apps Script /exec URL.");
   needPerm(async function(){
@@ -4499,7 +4511,7 @@ function dlogSaveUrl(){
     const ok=await dlogTest();
     if(ok)dlogMsg("cc-ok",shared?"\u2713 Saved for ALL devices (they update within ~1 minute) \u00b7 Web App works":"\u2713 Saved on this browser only (Central Sync not reachable) \u00b7 Web App works");
     else if(shared)dlogMsg("cc-bad","\u26a0 Saved for all devices, but the test failed \u2014 see the reason, fix the Apps Script, redeploy as New version.");
-    dlogRefresh(true);
+    dlogLockUrl();dlogRefresh(true);
   });
 }
 function dlogClearUrl(){
@@ -4514,6 +4526,11 @@ function dlogClearUrl(){
   });
 }
 async function dlogTest(){
+  dlogBadge("","Testing\u2026");
+  let ok=false;try{ok=await dlogTest0()}catch(e){}
+  dlogBadge(ok?"on":"off");return ok;
+}
+async function dlogTest0(){
   const u=(document.getElementById("dlogUrl").value||dlogUrl()||"").trim();
   if(!u)return dlogMsg("cc-bad","\u2715 Paste the Web App URL first (or connect Central Sync).");
   if(!ccValidUrl(u))return dlogMsg("cc-bad","\u2715 URL must look like https://script.google.com/macros/s/\u2026/exec");
@@ -5444,5 +5461,18 @@ if(typeof rp==="function")window.resetCurrentPage=async function(){
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();
 })();
 </script>
+<script>
+/* Live Activity URL: light ping (no test rows written) after load and every 90 s while Drive Tool is open */
+async function dlogPing(){
+  var u=dlogUrl();if(!u||!ccValidUrl(u)){dlogBadge("off");return}
+  try{var c=new AbortController(),t=setTimeout(function(){c.abort()},12000);
+    var r=await fetch(u+(u.indexOf("?")>0?"&":"?")+"action=ping",{redirect:"follow",signal:c.signal});clearTimeout(t);
+    var j=await r.json();dlogBadge(j&&j.success?"on":"off");
+  }catch(e){dlogBadge("off")}
+}
+window.addEventListener("load",function(){setTimeout(function(){try{dlogPing()}catch(e){}},3000)});
+setInterval(function(){try{var p=document.getElementById("page-drive");if(p&&p.style.display!=="none"&&!document.hidden)dlogPing()}catch(e){}},90000);
+</script>
+
 </body>
 </html>
